@@ -1,0 +1,484 @@
+{
+  "slug": "claude-edit-dont-followup",
+  "lang": "en",
+  "style": "neobrutalist",
+  "showCaptions": true,
+  "brandHandle": "@Aawadallah",
+  "brandBadge": "A",
+  "commentKeyword": "EDIT",
+  "terminalCommand": "Click Edit on your original prompt → Save",
+  "hookBadge": "STOP SAYING 'NO, FIX IT'",
+  "chaosTitle": "Claude · Stacking Dead Context",
+  "chaosTag": "Burning 80% more tokens",
+  "messyTabs": [
+    "no fix it",
+    "try again",
+    "not that",
+    "still wrong",
+    "redo it",
+    "forget prev",
+    "context 92%",
+    "rate limit",
+    "token burn",
+    "bad output",
+    "retry #4",
+    "retry #5",
+    "slow reply",
+    "chat bloat"
+  ],
+  "rawCsvRows": [
+    "msg 1: original prompt (1k tokens)",
+    "msg 2: wrong output (3k tokens)",
+    "msg 3: 'no, fix it' -> resends 4k",
+    "msg 4: wrong again (3k tokens)",
+    "msg 5: 'try again' -> resends 7k",
+    "msg 6: dead context keeps growing",
+    "msg 7: hit limit before finishing"
+  ],
+  "stepLabel": "Do This Instead",
+  "actionBadge": "AI",
+  "fileName": "Edit Original Prompt",
+  "actionSubtitle": "Replaces bad output · Zero dead context",
+  "promptBanner": "⏸ SAVE THIS CLAUDE HABIT",
+  "promptTitle": "Edit, Don't Follow Up",
+  "promptLines": [
+    "Hover your original prompt & click Edit",
+    "Add the missing detail or constraint",
+    "Click Save to overwrite the bad branch"
+  ],
+  "resultTitle": "Clean Chat, Fewer Tokens",
+  "resultBadge": "Save Up to 80% Tokens",
+  "resultRows": [
+    {
+      "label": "Dead Replies",
+      "value": "0 stacked in history",
+      "status": "ok"
+    },
+    {
+      "label": "Token Waste",
+      "value": "Cut dramatically",
+      "status": "ok"
+    },
+    {
+      "label": "Model Focus",
+      "value": "Fresh, clean context",
+      "status": "ok"
+    },
+    {
+      "label": "Follow-Up Trap",
+      "value": "No more 'no, fix it'",
+      "status": "warn"
+    }
+  ],
+  "ctaTitle": "Edit first. Stop stacking dead context.",
+  "ctaSubtitle": "Follow @Aawadallah for daily AI shortcuts",
+  "voiceoverScript": "Stop typing no, fix it in Claude. It's burning up to 80 percent of your tokens. Every time you send a follow-up to correct a bad answer, Claude re-reads the entire conversation—including the wrong output you didn't want. That dead context stacks up fast and wrecks both your quota and answer quality. Instead, hover over your original prompt, click Edit, add the missing constraint, and hit Save. That replaces the bad output with a clean branch—zero wasted history. Comment EDIT for more Claude habits, and follow for daily AI tips.",
+  "youtube": {
+    "title": "Stop Typing 'No, Fix It' in Claude (Edit Instead!) #shorts",
+    "description": "Every time you reply 'no, fix it' in Claude, it resends the entire wrong conversation—burning up to 80% of your tokens on dead context.\nInstead, click Edit on your original prompt, add the missing detail, and hit Save to replace the bad output cleanly.\n\n#shorts #claude #aitips #promptengineering #productivity",
+    "tags": [
+      "shorts",
+      "claude",
+      "ai tips",
+      "prompt engineering",
+      "save tokens",
+      "claude code",
+      "ai workflow",
+      "productivity"
+    ]
+  },
+  "durationInSeconds": 24.45,
+  "captions": [
+    {
+      "text": "Stop",
+      "startMs": 260,
+      "endMs": 330
+    },
+    {
+      "text": "typing",
+      "startMs": 330,
+      "endMs": 650
+    },
+    {
+      "text": "no,",
+      "startMs": 650,
+      "endMs": 910
+    },
+    {
+      "text": "fix",
+      "startMs": 910,
+      "endMs": 1180
+    },
+    {
+      "text": "it",
+      "startMs": 1180,
+      "endMs": 1290
+    },
+    {
+      "text": "in",
+      "startMs": 1290,
+      "endMs": 1370
+    },
+    {
+      "text": "Claude.",
+      "startMs": 1370,
+      "endMs": 2120
+    },
+    {
+      "text": "It's",
+      "startMs": 2120,
+      "endMs": 2280
+    },
+    {
+      "text": "burning",
+      "startMs": 2280,
+      "endMs": 2690
+    },
+    {
+      "text": "up",
+      "startMs": 2690,
+      "endMs": 2880
+    },
+    {
+      "text": "to",
+      "startMs": 2880,
+      "endMs": 2930
+    },
+    {
+      "text": "80%",
+      "startMs": 2930,
+      "endMs": 3370
+    },
+    {
+      "text": "of",
+      "startMs": 3370,
+      "endMs": 3490
+    },
+    {
+      "text": "your",
+      "startMs": 3490,
+      "endMs": 3740
+    },
+    {
+      "text": "tokens.",
+      "startMs": 3740,
+      "endMs": 4340
+    },
+    {
+      "text": "Every",
+      "startMs": 4340,
+      "endMs": 4660
+    },
+    {
+      "text": "time",
+      "startMs": 4660,
+      "endMs": 4910
+    },
+    {
+      "text": "you",
+      "startMs": 4910,
+      "endMs": 5060
+    },
+    {
+      "text": "send",
+      "startMs": 5060,
+      "endMs": 5300
+    },
+    {
+      "text": "a",
+      "startMs": 5300,
+      "endMs": 5360
+    },
+    {
+      "text": "follow-up",
+      "startMs": 5360,
+      "endMs": 5900
+    },
+    {
+      "text": "to",
+      "startMs": 5900,
+      "endMs": 6030
+    },
+    {
+      "text": "correct",
+      "startMs": 6030,
+      "endMs": 6460
+    },
+    {
+      "text": "a",
+      "startMs": 6460,
+      "endMs": 6520
+    },
+    {
+      "text": "bad",
+      "startMs": 6520,
+      "endMs": 6690
+    },
+    {
+      "text": "answer,",
+      "startMs": 6690,
+      "endMs": 7310
+    },
+    {
+      "text": "Claude",
+      "startMs": 7310,
+      "endMs": 7580
+    },
+    {
+      "text": "rereads",
+      "startMs": 7580,
+      "endMs": 8010
+    },
+    {
+      "text": "the",
+      "startMs": 8010,
+      "endMs": 8080
+    },
+    {
+      "text": "entire",
+      "startMs": 8080,
+      "endMs": 8340
+    },
+    {
+      "text": "conversation,",
+      "startMs": 8340,
+      "endMs": 9240
+    },
+    {
+      "text": "including",
+      "startMs": 9240,
+      "endMs": 9600
+    },
+    {
+      "text": "the",
+      "startMs": 9600,
+      "endMs": 9770
+    },
+    {
+      "text": "wrong",
+      "startMs": 9770,
+      "endMs": 10050
+    },
+    {
+      "text": "output",
+      "startMs": 10050,
+      "endMs": 10390
+    },
+    {
+      "text": "you",
+      "startMs": 10390,
+      "endMs": 10560
+    },
+    {
+      "text": "didn't",
+      "startMs": 10560,
+      "endMs": 10900
+    },
+    {
+      "text": "want.",
+      "startMs": 10900,
+      "endMs": 11180
+    },
+    {
+      "text": "That",
+      "startMs": 11180,
+      "endMs": 11510
+    },
+    {
+      "text": "dead",
+      "startMs": 11510,
+      "endMs": 11670
+    },
+    {
+      "text": "context",
+      "startMs": 11670,
+      "endMs": 12070
+    },
+    {
+      "text": "stacks",
+      "startMs": 12070,
+      "endMs": 12460
+    },
+    {
+      "text": "up",
+      "startMs": 12460,
+      "endMs": 12540
+    },
+    {
+      "text": "fast",
+      "startMs": 12540,
+      "endMs": 12910
+    },
+    {
+      "text": "and",
+      "startMs": 12910,
+      "endMs": 12960
+    },
+    {
+      "text": "wrecks",
+      "startMs": 12960,
+      "endMs": 13310
+    },
+    {
+      "text": "both",
+      "startMs": 13310,
+      "endMs": 13550
+    },
+    {
+      "text": "your",
+      "startMs": 13550,
+      "endMs": 13810
+    },
+    {
+      "text": "quota",
+      "startMs": 13810,
+      "endMs": 14080
+    },
+    {
+      "text": "and",
+      "startMs": 14080,
+      "endMs": 14260
+    },
+    {
+      "text": "answer",
+      "startMs": 14260,
+      "endMs": 14610
+    },
+    {
+      "text": "quality.",
+      "startMs": 14610,
+      "endMs": 15260
+    },
+    {
+      "text": "Instead,",
+      "startMs": 15260,
+      "endMs": 15760
+    },
+    {
+      "text": "hover",
+      "startMs": 15760,
+      "endMs": 16040
+    },
+    {
+      "text": "over",
+      "startMs": 16040,
+      "endMs": 16260
+    },
+    {
+      "text": "your",
+      "startMs": 16260,
+      "endMs": 16480
+    },
+    {
+      "text": "original",
+      "startMs": 16480,
+      "endMs": 16960
+    },
+    {
+      "text": "prompt,",
+      "startMs": 16960,
+      "endMs": 17380
+    },
+    {
+      "text": "click",
+      "startMs": 17380,
+      "endMs": 17640
+    },
+    {
+      "text": "Edit",
+      "startMs": 17640,
+      "endMs": 17860
+    },
+    {
+      "text": "Add",
+      "startMs": 17860,
+      "endMs": 18020
+    },
+    {
+      "text": "the",
+      "startMs": 18020,
+      "endMs": 18180
+    },
+    {
+      "text": "Missing",
+      "startMs": 18180,
+      "endMs": 18570
+    },
+    {
+      "text": "Constraint",
+      "startMs": 18570,
+      "endMs": 19110
+    },
+    {
+      "text": "and",
+      "startMs": 19110,
+      "endMs": 19270
+    },
+    {
+      "text": "hit",
+      "startMs": 19270,
+      "endMs": 19430
+    },
+    {
+      "text": "Save.",
+      "startMs": 19430,
+      "endMs": 19800
+    },
+    {
+      "text": "That",
+      "startMs": 19800,
+      "endMs": 20030
+    },
+    {
+      "text": "replaces",
+      "startMs": 20030,
+      "endMs": 20500
+    },
+    {
+      "text": "the",
+      "startMs": 20500,
+      "endMs": 20670
+    },
+    {
+      "text": "bad",
+      "startMs": 20670,
+      "endMs": 20840
+    },
+    {
+      "text": "output",
+      "startMs": 20840,
+      "endMs": 21190
+    },
+    {
+      "text": "with",
+      "startMs": 21190,
+      "endMs": 21470
+    },
+    {
+      "text": "a",
+      "startMs": 21470,
+      "endMs": 21490
+    },
+    {
+      "text": "clean",
+      "startMs": 21490,
+      "endMs": 21750
+    },
+    {
+      "text": "branch,",
+      "startMs": 21750,
+      "endMs": 22220
+    },
+    {
+      "text": "zero-wasted",
+      "startMs": 22220,
+      "endMs": 22830
+    },
+    {
+      "text": "history.",
+      "startMs": 22830,
+      "endMs": 23540
+    }
+  ],
+  "audioFile": "claude-edit-dont-followup.wav"
+}

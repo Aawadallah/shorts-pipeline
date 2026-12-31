@@ -1,0 +1,569 @@
+{
+  "slug": "dec-2026-offline-local-ai",
+  "lang": "en",
+  "style": "neobrutalist",
+  "showCaptions": true,
+  "brandHandle": "@Aawadallah",
+  "brandBadge": "A",
+  "commentKeyword": "LOCAL",
+  "terminalCommand": "ollama run gemma4:26b-a4b",
+  "hookBadge": "RUN FRONTIER AI WI-FI OFF",
+  "chaosTitle": "Cloud APIs · Monthly Token Bills",
+  "chaosTag": "Data leaves your Mac",
+  "messyTabs": [
+    "API bill $",
+    "rate limit",
+    "429 error",
+    "privacy?",
+    "cloud lag",
+    "no wi-fi",
+    "token cap",
+    "key leaked",
+    "sub #1 $20",
+    "sub #2 $20",
+    "sub #3 $20",
+    "downtime",
+    "wait queue",
+    "vendor lock"
+  ],
+  "rawCsvRows": [
+    "Paying per-token for every draft",
+    "Private code sent to third parties",
+    "Rate-limited mid-debugging session",
+    "Useless on a flight with no Wi-Fi",
+    "3 separate $20/mo subscriptions",
+    "Latency spikes during peak hours",
+    "You own zero of the stack"
+  ],
+  "stepLabel": "Local AI Grew Up",
+  "actionBadge": "MLX",
+  "fileName": "Local Open Weights",
+  "actionSubtitle": "Gemma 4 · Muse Glimmer 1.5 · Zero bills",
+  "promptBanner": "⏸ RUN LOCALLY ON APPLE SILICON",
+  "promptTitle": "Your Offline AI Stack",
+  "promptLines": [
+    "Meta Muse Glimmer 1.5 → Runs locally with Wi-Fi off",
+    "Gemma 4 26B A4B → MoE speed (4B active params)",
+    "LM Studio / Ollama → One-click local API server"
+  ],
+  "resultTitle": "Private. Fast. $0/Token.",
+  "resultBadge": "100% On-Device",
+  "resultRows": [
+    {
+      "label": "API Cost",
+      "value": "$0 per million tokens",
+      "status": "ok"
+    },
+    {
+      "label": "Privacy",
+      "value": "Never leaves your Mac",
+      "status": "ok"
+    },
+    {
+      "label": "Offline Mode",
+      "value": "Works on any flight",
+      "status": "ok"
+    },
+    {
+      "label": "Best Combo",
+      "value": "LM Studio + MoE",
+      "status": "warn"
+    }
+  ],
+  "ctaTitle": "Comment LOCAL for my exact Mac setup.",
+  "ctaSubtitle": "Follow @Aawadallah for daily AI dev shortcuts",
+  "voiceoverScript": "You don't need cloud API bills for every AI task anymore. Local, open-weight AI finally grew up. Models like Meta's Muse Glimmer 1.5 and Google's Gemma 4 26B Mixture-of-Experts run directly on a modern MacBook with the Wi-Fi completely turned off. Because MoE models only activate about four billion parameters per token, they fly on Apple Silicon unified memory. Pair them with LM Studio or Ollama for a private, zero-cost local API—no rate limits, no leaked code, and works on any flight. Comment LOCAL for my exact setup, and follow for daily AI tips.",
+  "youtube": {
+    "title": "Run Frontier-Style AI Locally with Wi-Fi OFF (Zero API Bills) #shorts",
+    "description": "Local AI finally grew up! Open-weight models like Meta Muse Glimmer 1.5 and Gemma 4 26B A4B MoE run fast on Apple Silicon with Wi-Fi completely off.\n• $0 per token — no rate limits\n• 100% private — your code never leaves your Mac\n• One-click local server via LM Studio or Ollama\n\n#shorts #localai #gemma4 #lmstudio #opensourceai",
+    "tags": [
+      "shorts",
+      "local ai",
+      "gemma 4",
+      "muse glimmer 1.5",
+      "lm studio",
+      "ollama",
+      "apple silicon",
+      "open source ai"
+    ]
+  },
+  "durationInSeconds": 41.74,
+  "captions": [
+    {
+      "text": "You",
+      "startMs": 240,
+      "endMs": 300
+    },
+    {
+      "text": "don't",
+      "startMs": 300,
+      "endMs": 630
+    },
+    {
+      "text": "need",
+      "startMs": 630,
+      "endMs": 950
+    },
+    {
+      "text": "cloud",
+      "startMs": 950,
+      "endMs": 1340
+    },
+    {
+      "text": "API",
+      "startMs": 1340,
+      "endMs": 1580
+    },
+    {
+      "text": "bills",
+      "startMs": 1580,
+      "endMs": 2040
+    },
+    {
+      "text": "for",
+      "startMs": 2040,
+      "endMs": 2240
+    },
+    {
+      "text": "every",
+      "startMs": 2240,
+      "endMs": 2640
+    },
+    {
+      "text": "AI",
+      "startMs": 2640,
+      "endMs": 2800
+    },
+    {
+      "text": "task",
+      "startMs": 2800,
+      "endMs": 3120
+    },
+    {
+      "text": "anymore.",
+      "startMs": 3120,
+      "endMs": 3940
+    },
+    {
+      "text": "Local,",
+      "startMs": 3940,
+      "endMs": 4820
+    },
+    {
+      "text": "open-weight",
+      "startMs": 4820,
+      "endMs": 5770
+    },
+    {
+      "text": "AI",
+      "startMs": 5770,
+      "endMs": 6000
+    },
+    {
+      "text": "finally",
+      "startMs": 6000,
+      "endMs": 6670
+    },
+    {
+      "text": "grew",
+      "startMs": 6670,
+      "endMs": 6970
+    },
+    {
+      "text": "up.",
+      "startMs": 6970,
+      "endMs": 7640
+    },
+    {
+      "text": "Models",
+      "startMs": 7640,
+      "endMs": 8140
+    },
+    {
+      "text": "like",
+      "startMs": 8140,
+      "endMs": 8470
+    },
+    {
+      "text": "Meta's",
+      "startMs": 8470,
+      "endMs": 8960
+    },
+    {
+      "text": "Muse",
+      "startMs": 8960,
+      "endMs": 9290
+    },
+    {
+      "text": "Glimmer",
+      "startMs": 9290,
+      "endMs": 9870
+    },
+    {
+      "text": "1.5",
+      "startMs": 9870,
+      "endMs": 10680
+    },
+    {
+      "text": "and",
+      "startMs": 10680,
+      "endMs": 10970
+    },
+    {
+      "text": "Google's",
+      "startMs": 10970,
+      "endMs": 11740
+    },
+    {
+      "text": "Gemma",
+      "startMs": 11740,
+      "endMs": 12220
+    },
+    {
+      "text": "426B",
+      "startMs": 12220,
+      "endMs": 13200
+    },
+    {
+      "text": "mixture",
+      "startMs": 13200,
+      "endMs": 13380
+    },
+    {
+      "text": "of",
+      "startMs": 13380,
+      "endMs": 13520
+    },
+    {
+      "text": "experts",
+      "startMs": 13520,
+      "endMs": 13980
+    },
+    {
+      "text": "run",
+      "startMs": 13980,
+      "endMs": 14220
+    },
+    {
+      "text": "directly",
+      "startMs": 14220,
+      "endMs": 14870
+    },
+    {
+      "text": "on",
+      "startMs": 14870,
+      "endMs": 15030
+    },
+    {
+      "text": "a",
+      "startMs": 15030,
+      "endMs": 15110
+    },
+    {
+      "text": "modern",
+      "startMs": 15110,
+      "endMs": 15590
+    },
+    {
+      "text": "MacBook",
+      "startMs": 15590,
+      "endMs": 16180
+    },
+    {
+      "text": "with",
+      "startMs": 16180,
+      "endMs": 16540
+    },
+    {
+      "text": "the",
+      "startMs": 16540,
+      "endMs": 16860
+    },
+    {
+      "text": "Wi-Fi",
+      "startMs": 16860,
+      "endMs": 17260
+    },
+    {
+      "text": "completely",
+      "startMs": 17260,
+      "endMs": 18080
+    },
+    {
+      "text": "turned",
+      "startMs": 18080,
+      "endMs": 19020
+    },
+    {
+      "text": "off.",
+      "startMs": 19020,
+      "endMs": 19080
+    },
+    {
+      "text": "Because",
+      "startMs": 19080,
+      "endMs": 19650
+    },
+    {
+      "text": "Mo-E",
+      "startMs": 19650,
+      "endMs": 19970
+    },
+    {
+      "text": "models",
+      "startMs": 19970,
+      "endMs": 20470
+    },
+    {
+      "text": "only",
+      "startMs": 20470,
+      "endMs": 20680
+    },
+    {
+      "text": "activate",
+      "startMs": 20680,
+      "endMs": 21080
+    },
+    {
+      "text": "about",
+      "startMs": 21080,
+      "endMs": 21360
+    },
+    {
+      "text": "4",
+      "startMs": 21360,
+      "endMs": 21590
+    },
+    {
+      "text": "billion",
+      "startMs": 21590,
+      "endMs": 22120
+    },
+    {
+      "text": "parameters",
+      "startMs": 22120,
+      "endMs": 22710
+    },
+    {
+      "text": "per",
+      "startMs": 22710,
+      "endMs": 23030
+    },
+    {
+      "text": "token,",
+      "startMs": 23030,
+      "endMs": 23580
+    },
+    {
+      "text": "they",
+      "startMs": 23580,
+      "endMs": 24020
+    },
+    {
+      "text": "fly",
+      "startMs": 24020,
+      "endMs": 24190
+    },
+    {
+      "text": "on",
+      "startMs": 24190,
+      "endMs": 24350
+    },
+    {
+      "text": "Apple's",
+      "startMs": 24350,
+      "endMs": 24970
+    },
+    {
+      "text": "silicon-unified",
+      "startMs": 24970,
+      "endMs": 26800
+    },
+    {
+      "text": "memory.",
+      "startMs": 26800,
+      "endMs": 27120
+    },
+    {
+      "text": "Pair",
+      "startMs": 27390,
+      "endMs": 27450
+    },
+    {
+      "text": "them",
+      "startMs": 27450,
+      "endMs": 27830
+    },
+    {
+      "text": "with",
+      "startMs": 27830,
+      "endMs": 28110
+    },
+    {
+      "text": "LM",
+      "startMs": 28110,
+      "endMs": 28270
+    },
+    {
+      "text": "Studio",
+      "startMs": 28270,
+      "endMs": 28770
+    },
+    {
+      "text": "or",
+      "startMs": 28770,
+      "endMs": 28930
+    },
+    {
+      "text": "Alama",
+      "startMs": 28930,
+      "endMs": 29340
+    },
+    {
+      "text": "for",
+      "startMs": 29340,
+      "endMs": 29590
+    },
+    {
+      "text": "a",
+      "startMs": 29590,
+      "endMs": 29670
+    },
+    {
+      "text": "private,",
+      "startMs": 29670,
+      "endMs": 30300
+    },
+    {
+      "text": "zero-cost",
+      "startMs": 30300,
+      "endMs": 31330
+    },
+    {
+      "text": "local",
+      "startMs": 31330,
+      "endMs": 31900
+    },
+    {
+      "text": "API,",
+      "startMs": 31900,
+      "endMs": 32500
+    },
+    {
+      "text": "no",
+      "startMs": 32500,
+      "endMs": 32730
+    },
+    {
+      "text": "rate",
+      "startMs": 32730,
+      "endMs": 33010
+    },
+    {
+      "text": "limits,",
+      "startMs": 33010,
+      "endMs": 33710
+    },
+    {
+      "text": "no",
+      "startMs": 33710,
+      "endMs": 33840
+    },
+    {
+      "text": "leaked",
+      "startMs": 33840,
+      "endMs": 34270
+    },
+    {
+      "text": "code,",
+      "startMs": 34270,
+      "endMs": 34560
+    },
+    {
+      "text": "and",
+      "startMs": 34560,
+      "endMs": 34830
+    },
+    {
+      "text": "works",
+      "startMs": 34830,
+      "endMs": 35400
+    },
+    {
+      "text": "on",
+      "startMs": 35400,
+      "endMs": 35460
+    },
+    {
+      "text": "any",
+      "startMs": 35460,
+      "endMs": 36270
+    },
+    {
+      "text": "flight.",
+      "startMs": 36270,
+      "endMs": 36560
+    },
+    {
+      "text": "Comment",
+      "startMs": 36560,
+      "endMs": 37100
+    },
+    {
+      "text": "local",
+      "startMs": 37100,
+      "endMs": 37510
+    },
+    {
+      "text": "for",
+      "startMs": 37510,
+      "endMs": 37710
+    },
+    {
+      "text": "my",
+      "startMs": 37710,
+      "endMs": 37860
+    },
+    {
+      "text": "exact",
+      "startMs": 37860,
+      "endMs": 38240
+    },
+    {
+      "text": "setup",
+      "startMs": 38240,
+      "endMs": 38860
+    },
+    {
+      "text": "and",
+      "startMs": 38860,
+      "endMs": 38930
+    },
+    {
+      "text": "follow",
+      "startMs": 38930,
+      "endMs": 39470
+    },
+    {
+      "text": "for",
+      "startMs": 39470,
+      "endMs": 39740
+    },
+    {
+      "text": "daily",
+      "startMs": 39740,
+      "endMs": 40190
+    },
+    {
+      "text": "AI",
+      "startMs": 40190,
+      "endMs": 40370
+    },
+    {
+      "text": "tips.",
+      "startMs": 40370,
+      "endMs": 41040
+    }
+  ],
+  "audioFile": "dec-2026-offline-local-ai.wav"
+}

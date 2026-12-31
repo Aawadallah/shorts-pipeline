@@ -1,0 +1,419 @@
+{
+  "slug": "v60-vs-aeropress",
+  "composition": "ComparisonShort",
+  "lang": "en",
+  "style": "neobrutalist",
+  "showCaptions": true,
+  "brandHandle": "@Aawadallah",
+  "brandBadge": "A",
+  "hookBadge": "V60 VS AEROPRESS: WHO WINS?",
+  "messyTabs": [],
+  "rawCsvRows": [],
+  "fileName": "V60 vs AeroPress",
+  "promptTitle": "Which One Belongs on Your Counter?",
+  "promptLines": [
+    "V60: Crisp, tea-like clarity & 3-min ritual",
+    "AeroPress: Bold body, 60-sec speed & travel",
+    "Cleanup: Rinse cone vs pop out puck"
+  ],
+  "resultTitle": "Final Verdict",
+  "resultBadge": "30-Second Showdown",
+  "resultRows": [
+    {
+      "label": "V60",
+      "value": "Clarity & ritual",
+      "status": "ok"
+    },
+    {
+      "label": "AeroPress",
+      "value": "Speed & body",
+      "status": "ok"
+    }
+  ],
+  "ctaTitle": "Comment V60 or AERO!",
+  "ctaSubtitle": "Follow @Aawadallah for more coffee & tech tips",
+  "voiceoverScript": "V60 versus AeroPress—which one should actually be on your counter? Pick the V60 if you love crisp, tea-like clarity and a calm three-minute pour-over ritual. It shines with light-roast, single-origin beans. Pick the AeroPress if you want speed, rich full body, and zero-mess cleanup. It brews in about sixty seconds, travels anywhere, and pops a clean coffee puck straight into the trash. So: slow clarity or fast bold body? Comment V60 or Aero, and follow for more coffee tips.",
+  "youtube": {
+    "title": "V60 vs AeroPress in 30 Seconds: Which Should You Buy? #shorts",
+    "description": "Which brewer actually belongs on your counter?\n• Hario V60: Crisp, tea-like clarity & a mindful 3-minute ritual (best for light roasts).\n• AeroPress: Rich, full body, ~60-second brew, travel-ready, and zero-mess puck cleanup.\n\nComment V60 or AERO below!\n\n#shorts #specialtycoffee #v60 #aeropress #pourover",
+    "tags": [
+      "shorts",
+      "v60",
+      "aeropress",
+      "v60 vs aeropress",
+      "specialty coffee",
+      "pour over",
+      "coffee tips",
+      "home barista"
+    ]
+  },
+  "durationInSeconds": 24.45,
+  "captions": [
+    {
+      "text": "V60",
+      "startMs": 110,
+      "endMs": 770
+    },
+    {
+      "text": "vs",
+      "startMs": 770,
+      "endMs": 1040
+    },
+    {
+      "text": "AeroPress,",
+      "startMs": 1040,
+      "endMs": 2210
+    },
+    {
+      "text": "which",
+      "startMs": 2210,
+      "endMs": 2330
+    },
+    {
+      "text": "one",
+      "startMs": 2330,
+      "endMs": 2440
+    },
+    {
+      "text": "should",
+      "startMs": 2440,
+      "endMs": 2710
+    },
+    {
+      "text": "actually",
+      "startMs": 2710,
+      "endMs": 3070
+    },
+    {
+      "text": "be",
+      "startMs": 3070,
+      "endMs": 3160
+    },
+    {
+      "text": "on",
+      "startMs": 3160,
+      "endMs": 3340
+    },
+    {
+      "text": "your",
+      "startMs": 3340,
+      "endMs": 3430
+    },
+    {
+      "text": "counter.",
+      "startMs": 3430,
+      "endMs": 4100
+    },
+    {
+      "text": "Pick",
+      "startMs": 4100,
+      "endMs": 4330
+    },
+    {
+      "text": "the",
+      "startMs": 4330,
+      "endMs": 4470
+    },
+    {
+      "text": "V60",
+      "startMs": 4470,
+      "endMs": 4860
+    },
+    {
+      "text": "if",
+      "startMs": 4860,
+      "endMs": 4940
+    },
+    {
+      "text": "you",
+      "startMs": 4940,
+      "endMs": 5100
+    },
+    {
+      "text": "love",
+      "startMs": 5100,
+      "endMs": 5430
+    },
+    {
+      "text": "crisp,",
+      "startMs": 5430,
+      "endMs": 5790
+    },
+    {
+      "text": "tea-like",
+      "startMs": 5790,
+      "endMs": 6100
+    },
+    {
+      "text": "clarity",
+      "startMs": 6100,
+      "endMs": 6560
+    },
+    {
+      "text": "in",
+      "startMs": 6560,
+      "endMs": 6680
+    },
+    {
+      "text": "a",
+      "startMs": 6680,
+      "endMs": 6760
+    },
+    {
+      "text": "calm",
+      "startMs": 6760,
+      "endMs": 7000
+    },
+    {
+      "text": "3-minute",
+      "startMs": 7000,
+      "endMs": 7660
+    },
+    {
+      "text": "pour-over",
+      "startMs": 7660,
+      "endMs": 8260
+    },
+    {
+      "text": "ritual.",
+      "startMs": 8260,
+      "endMs": 8900
+    },
+    {
+      "text": "It",
+      "startMs": 8900,
+      "endMs": 9020
+    },
+    {
+      "text": "shines",
+      "startMs": 9020,
+      "endMs": 9430
+    },
+    {
+      "text": "with",
+      "startMs": 9430,
+      "endMs": 9740
+    },
+    {
+      "text": "light",
+      "startMs": 9740,
+      "endMs": 10060
+    },
+    {
+      "text": "roast,",
+      "startMs": 10060,
+      "endMs": 10390
+    },
+    {
+      "text": "single",
+      "startMs": 10390,
+      "endMs": 10770
+    },
+    {
+      "text": "origin",
+      "startMs": 10770,
+      "endMs": 11140
+    },
+    {
+      "text": "beans.",
+      "startMs": 11140,
+      "endMs": 11700
+    },
+    {
+      "text": "Pick",
+      "startMs": 11700,
+      "endMs": 11930
+    },
+    {
+      "text": "the",
+      "startMs": 11930,
+      "endMs": 12100
+    },
+    {
+      "text": "AeroPress",
+      "startMs": 12100,
+      "endMs": 12620
+    },
+    {
+      "text": "if",
+      "startMs": 12620,
+      "endMs": 12730
+    },
+    {
+      "text": "you",
+      "startMs": 12730,
+      "endMs": 12920
+    },
+    {
+      "text": "want",
+      "startMs": 12920,
+      "endMs": 13130
+    },
+    {
+      "text": "speed,",
+      "startMs": 13130,
+      "endMs": 13530
+    },
+    {
+      "text": "rich",
+      "startMs": 13530,
+      "endMs": 13760
+    },
+    {
+      "text": "full-body",
+      "startMs": 13760,
+      "endMs": 14270
+    },
+    {
+      "text": "and",
+      "startMs": 14270,
+      "endMs": 14440
+    },
+    {
+      "text": "zero",
+      "startMs": 14440,
+      "endMs": 14670
+    },
+    {
+      "text": "mess",
+      "startMs": 14670,
+      "endMs": 14900
+    },
+    {
+      "text": "cleanup.",
+      "startMs": 14900,
+      "endMs": 15600
+    },
+    {
+      "text": "It",
+      "startMs": 15600,
+      "endMs": 15690
+    },
+    {
+      "text": "brews",
+      "startMs": 15690,
+      "endMs": 15920
+    },
+    {
+      "text": "in",
+      "startMs": 15920,
+      "endMs": 16010
+    },
+    {
+      "text": "about",
+      "startMs": 16010,
+      "endMs": 16230
+    },
+    {
+      "text": "60",
+      "startMs": 16230,
+      "endMs": 16520
+    },
+    {
+      "text": "seconds,",
+      "startMs": 16520,
+      "endMs": 17010
+    },
+    {
+      "text": "travels",
+      "startMs": 17010,
+      "endMs": 17270
+    },
+    {
+      "text": "anywhere",
+      "startMs": 17270,
+      "endMs": 17700
+    },
+    {
+      "text": "and",
+      "startMs": 17700,
+      "endMs": 17860
+    },
+    {
+      "text": "pops",
+      "startMs": 17860,
+      "endMs": 18080
+    },
+    {
+      "text": "a",
+      "startMs": 18080,
+      "endMs": 18170
+    },
+    {
+      "text": "clean",
+      "startMs": 18170,
+      "endMs": 18410
+    },
+    {
+      "text": "coffee",
+      "startMs": 18410,
+      "endMs": 18740
+    },
+    {
+      "text": "puck",
+      "startMs": 18740,
+      "endMs": 19010
+    },
+    {
+      "text": "straight",
+      "startMs": 19010,
+      "endMs": 19260
+    },
+    {
+      "text": "into",
+      "startMs": 19260,
+      "endMs": 19400
+    },
+    {
+      "text": "the",
+      "startMs": 19400,
+      "endMs": 19670
+    },
+    {
+      "text": "trash.",
+      "startMs": 19670,
+      "endMs": 20400
+    },
+    {
+      "text": "So,",
+      "startMs": 20400,
+      "endMs": 20810
+    },
+    {
+      "text": "slow",
+      "startMs": 20810,
+      "endMs": 21010
+    },
+    {
+      "text": "clarity",
+      "startMs": 21010,
+      "endMs": 21560
+    },
+    {
+      "text": "or",
+      "startMs": 21560,
+      "endMs": 21710
+    },
+    {
+      "text": "fast-bulb",
+      "startMs": 21710,
+      "endMs": 22390
+    },
+    {
+      "text": "body.",
+      "startMs": 22390,
+      "endMs": 23000
+    },
+    {
+      "text": "Comment",
+      "startMs": 23000,
+      "endMs": 23280
+    },
+    {
+      "text": "V60.",
+      "startMs": 23280,
+      "endMs": 23700
+    }
+  ],
+  "audioFile": "v60-vs-aeropress.wav"
+}

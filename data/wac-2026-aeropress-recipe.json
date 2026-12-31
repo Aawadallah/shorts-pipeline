@@ -1,0 +1,560 @@
+{
+  "slug": "wac-2026-aeropress-recipe",
+  "composition": "AeroPressRecipeShort",
+  "lang": "en",
+  "style": "neobrutalist",
+  "showCaptions": true,
+  "brandHandle": "@Aawadallah",
+  "brandBadge": "A",
+  "hookBadge": "2026 WINNING AEROPRESS RECIPE",
+  "messyTabs": [],
+  "rawCsvRows": [],
+  "fileName": "WAC 2026 Recipe",
+  "promptTitle": "Derlin Roa · Colombia",
+  "promptLines": [
+    "0:00 — Pour 60g at 90°C (15s)",
+    "0:30 — Pour 60g at 90°C",
+    "1:30 — Swirl · 1:45 — Press (10s)"
+  ],
+  "resultTitle": "Bypass & Serve",
+  "resultBadge": "1:55 Total Brew",
+  "resultRows": [
+    {
+      "label": "Dose",
+      "value": "19g Washed Gesha",
+      "status": "ok"
+    },
+    {
+      "label": "Bypass",
+      "value": "60g @ 70°C",
+      "status": "ok"
+    }
+  ],
+  "ctaTitle": "Pause to save this recipe!",
+  "ctaSubtitle": "Follow @Aawadallah for coffee & tech tips",
+  "voiceoverScript": "This is the 2026 World AeroPress Champion recipe by Derlin Roa from Colombia. Use 19 grams of washed Gesha, upright position, ground at 35 clicks on a Comandante C40, with a Flow Control cap and Sibarist Fast paper filter. Place a Hario Drip Assist on top. At zero seconds, pour 60 grams of 90-degree water over 15 seconds. At 30 seconds, pour another 60 grams. At 1:30, gently swirl. At 1:45, insert the plunger and press for 10 seconds. Finish with 60 grams of 70-degree bypass water and serve. Pause to save this recipe, and follow for more coffee tips.",
+  "youtube": {
+    "title": "2026 World AeroPress Champion Recipe (Derlin Roa, Colombia) #shorts",
+    "description": "Try the 2026 World AeroPress Championship winning recipe by Derlin Roa (@derlinroa), Colombia 🇨🇴!\n\nCoffee: Mexican Washed Gesha — Finca Pocitos, Carlos Cadena (1,400 MASL)\nSetup: Upright · 19g dose · Comandante C40 (35 clicks) · Flow Control Cap + 1x Sibarist FAST · Hario Drip Assist · 56 ppm water (90°C brew / 70°C bypass)\n\nMethod:\n0:00 — Pour 60g @ 90°C over 15s (center outwards)\n0:30 — Pour 60g @ 90°C\n1:30 — Gently swirl\n1:45 — Insert plunger & press gently (10s)\n1:55 — Add 60g bypass water @ 70°C & serve\n\n#shorts #aeropress #worldaeropresschampionship #specialtycoffee #coffeerecipe",
+    "tags": [
+      "shorts",
+      "aeropress",
+      "world aeropress championship",
+      "2026 aeropress recipe",
+      "derlin roa",
+      "specialty coffee",
+      "coffee recipe",
+      "gesha",
+      "home barista"
+    ]
+  },
+  "durationInSeconds": 42.64,
+  "captions": [
+    {
+      "text": "This",
+      "startMs": 290,
+      "endMs": 310
+    },
+    {
+      "text": "is",
+      "startMs": 310,
+      "endMs": 430
+    },
+    {
+      "text": "the",
+      "startMs": 430,
+      "endMs": 680
+    },
+    {
+      "text": "2026",
+      "startMs": 680,
+      "endMs": 1530
+    },
+    {
+      "text": "World",
+      "startMs": 1530,
+      "endMs": 1890
+    },
+    {
+      "text": "AeroPress",
+      "startMs": 1890,
+      "endMs": 2540
+    },
+    {
+      "text": "Champion",
+      "startMs": 2540,
+      "endMs": 3160
+    },
+    {
+      "text": "recipe",
+      "startMs": 3160,
+      "endMs": 3800
+    },
+    {
+      "text": "by",
+      "startMs": 3800,
+      "endMs": 3880
+    },
+    {
+      "text": "Durlan",
+      "startMs": 3880,
+      "endMs": 4280
+    },
+    {
+      "text": "Roa",
+      "startMs": 4280,
+      "endMs": 4520
+    },
+    {
+      "text": "from",
+      "startMs": 4520,
+      "endMs": 4880
+    },
+    {
+      "text": "Columbia.",
+      "startMs": 4880,
+      "endMs": 6000
+    },
+    {
+      "text": "Use",
+      "startMs": 6000,
+      "endMs": 6560
+    },
+    {
+      "text": "19",
+      "startMs": 6560,
+      "endMs": 6810
+    },
+    {
+      "text": "grams",
+      "startMs": 6810,
+      "endMs": 7260
+    },
+    {
+      "text": "of",
+      "startMs": 7260,
+      "endMs": 7440
+    },
+    {
+      "text": "washed",
+      "startMs": 7440,
+      "endMs": 7950
+    },
+    {
+      "text": "gesha,",
+      "startMs": 7950,
+      "endMs": 8820
+    },
+    {
+      "text": "upright",
+      "startMs": 8820,
+      "endMs": 9240
+    },
+    {
+      "text": "position,",
+      "startMs": 9240,
+      "endMs": 10130
+    },
+    {
+      "text": "ground",
+      "startMs": 10130,
+      "endMs": 10660
+    },
+    {
+      "text": "at",
+      "startMs": 10660,
+      "endMs": 10670
+    },
+    {
+      "text": "35",
+      "startMs": 10670,
+      "endMs": 11060
+    },
+    {
+      "text": "clicks",
+      "startMs": 11060,
+      "endMs": 11500
+    },
+    {
+      "text": "on",
+      "startMs": 11500,
+      "endMs": 11730
+    },
+    {
+      "text": "a",
+      "startMs": 11730,
+      "endMs": 11740
+    },
+    {
+      "text": "Comandante",
+      "startMs": 11740,
+      "endMs": 12470
+    },
+    {
+      "text": "C40,",
+      "startMs": 12470,
+      "endMs": 13000
+    },
+    {
+      "text": "with",
+      "startMs": 13000,
+      "endMs": 13400
+    },
+    {
+      "text": "a",
+      "startMs": 13400,
+      "endMs": 13400
+    },
+    {
+      "text": "flow",
+      "startMs": 13400,
+      "endMs": 13720
+    },
+    {
+      "text": "control",
+      "startMs": 13720,
+      "endMs": 14290
+    },
+    {
+      "text": "cap",
+      "startMs": 14290,
+      "endMs": 14530
+    },
+    {
+      "text": "and",
+      "startMs": 14530,
+      "endMs": 14770
+    },
+    {
+      "text": "Sybarist",
+      "startMs": 14770,
+      "endMs": 15410
+    },
+    {
+      "text": "fast-paper",
+      "startMs": 15410,
+      "endMs": 16690
+    },
+    {
+      "text": "filter.",
+      "startMs": 16690,
+      "endMs": 17000
+    },
+    {
+      "text": "Place",
+      "startMs": 17000,
+      "endMs": 17340
+    },
+    {
+      "text": "a",
+      "startMs": 17340,
+      "endMs": 17400
+    },
+    {
+      "text": "Hario",
+      "startMs": 17400,
+      "endMs": 17730
+    },
+    {
+      "text": "drip",
+      "startMs": 17730,
+      "endMs": 18000
+    },
+    {
+      "text": "assist",
+      "startMs": 18000,
+      "endMs": 18400
+    },
+    {
+      "text": "on",
+      "startMs": 18400,
+      "endMs": 18540
+    },
+    {
+      "text": "top.",
+      "startMs": 18540,
+      "endMs": 19000
+    },
+    {
+      "text": "At",
+      "startMs": 19000,
+      "endMs": 19700
+    },
+    {
+      "text": "0",
+      "startMs": 19700,
+      "endMs": 19750
+    },
+    {
+      "text": "seconds,",
+      "startMs": 19750,
+      "endMs": 21030
+    },
+    {
+      "text": "pour",
+      "startMs": 21030,
+      "endMs": 21270
+    },
+    {
+      "text": "60",
+      "startMs": 21270,
+      "endMs": 21680
+    },
+    {
+      "text": "grams",
+      "startMs": 21680,
+      "endMs": 22020
+    },
+    {
+      "text": "of",
+      "startMs": 22020,
+      "endMs": 22150
+    },
+    {
+      "text": "90",
+      "startMs": 22150,
+      "endMs": 22560
+    },
+    {
+      "text": "degree",
+      "startMs": 22560,
+      "endMs": 23000
+    },
+    {
+      "text": "water",
+      "startMs": 23000,
+      "endMs": 23450
+    },
+    {
+      "text": "over",
+      "startMs": 23450,
+      "endMs": 23810
+    },
+    {
+      "text": "15",
+      "startMs": 23810,
+      "endMs": 25000
+    },
+    {
+      "text": "seconds.",
+      "startMs": 25000,
+      "endMs": 25000
+    },
+    {
+      "text": "At",
+      "startMs": 25000,
+      "endMs": 25370
+    },
+    {
+      "text": "30",
+      "startMs": 25370,
+      "endMs": 25540
+    },
+    {
+      "text": "seconds,",
+      "startMs": 25540,
+      "endMs": 26290
+    },
+    {
+      "text": "pour",
+      "startMs": 26290,
+      "endMs": 26420
+    },
+    {
+      "text": "another",
+      "startMs": 26420,
+      "endMs": 26950
+    },
+    {
+      "text": "60",
+      "startMs": 26950,
+      "endMs": 27310
+    },
+    {
+      "text": "grams.",
+      "startMs": 27310,
+      "endMs": 27980
+    },
+    {
+      "text": "At",
+      "startMs": 27980,
+      "endMs": 28030
+    },
+    {
+      "text": "1.30,",
+      "startMs": 28030,
+      "endMs": 28920
+    },
+    {
+      "text": "gently",
+      "startMs": 28920,
+      "endMs": 29330
+    },
+    {
+      "text": "swirl.",
+      "startMs": 29330,
+      "endMs": 30070
+    },
+    {
+      "text": "At",
+      "startMs": 30070,
+      "endMs": 30120
+    },
+    {
+      "text": "1.45,",
+      "startMs": 30120,
+      "endMs": 31000
+    },
+    {
+      "text": "insert",
+      "startMs": 31000,
+      "endMs": 31370
+    },
+    {
+      "text": "the",
+      "startMs": 31370,
+      "endMs": 31590
+    },
+    {
+      "text": "plunger",
+      "startMs": 31590,
+      "endMs": 32000
+    },
+    {
+      "text": "and",
+      "startMs": 32000,
+      "endMs": 32220
+    },
+    {
+      "text": "press",
+      "startMs": 32220,
+      "endMs": 32600
+    },
+    {
+      "text": "for",
+      "startMs": 32600,
+      "endMs": 32810
+    },
+    {
+      "text": "10",
+      "startMs": 32810,
+      "endMs": 33250
+    },
+    {
+      "text": "seconds.",
+      "startMs": 33250,
+      "endMs": 34000
+    },
+    {
+      "text": "Finish",
+      "startMs": 34000,
+      "endMs": 34420
+    },
+    {
+      "text": "with",
+      "startMs": 34420,
+      "endMs": 34690
+    },
+    {
+      "text": "60",
+      "startMs": 34690,
+      "endMs": 35120
+    },
+    {
+      "text": "grams",
+      "startMs": 35120,
+      "endMs": 35470
+    },
+    {
+      "text": "of",
+      "startMs": 35470,
+      "endMs": 35610
+    },
+    {
+      "text": "70",
+      "startMs": 35610,
+      "endMs": 36030
+    },
+    {
+      "text": "degree",
+      "startMs": 36030,
+      "endMs": 36450
+    },
+    {
+      "text": "bypass",
+      "startMs": 36450,
+      "endMs": 36900
+    },
+    {
+      "text": "water",
+      "startMs": 36900,
+      "endMs": 37220
+    },
+    {
+      "text": "and",
+      "startMs": 37220,
+      "endMs": 37430
+    },
+    {
+      "text": "serve.",
+      "startMs": 37430,
+      "endMs": 38000
+    },
+    {
+      "text": "Pause",
+      "startMs": 38000,
+      "endMs": 38390
+    },
+    {
+      "text": "to",
+      "startMs": 38390,
+      "endMs": 38610
+    },
+    {
+      "text": "save",
+      "startMs": 38610,
+      "endMs": 38870
+    },
+    {
+      "text": "this",
+      "startMs": 38870,
+      "endMs": 39190
+    },
+    {
+      "text": "recipe",
+      "startMs": 39190,
+      "endMs": 39660
+    },
+    {
+      "text": "and",
+      "startMs": 39660,
+      "endMs": 39960
+    },
+    {
+      "text": "follow",
+      "startMs": 39960,
+      "endMs": 40370
+    },
+    {
+      "text": "for",
+      "startMs": 40370,
+      "endMs": 40600
+    },
+    {
+      "text": "more",
+      "startMs": 40600,
+      "endMs": 40940
+    },
+    {
+      "text": "coffee",
+      "startMs": 40940,
+      "endMs": 41400
+    },
+    {
+      "text": "tips.",
+      "startMs": 41400,
+      "endMs": 42000
+    }
+  ],
+  "audioFile": "wac-2026-aeropress-recipe.wav"
+}

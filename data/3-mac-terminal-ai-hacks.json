@@ -1,0 +1,494 @@
+{
+  "slug": "3-mac-terminal-ai-hacks",
+  "lang": "en",
+  "style": "neobrutalist",
+  "showCaptions": true,
+  "brandHandle": "@Aawadallah",
+  "brandBadge": "A",
+  "commentKeyword": "CLI",
+  "terminalCommand": "ollama list && du -sh ~/.ollama/models/*",
+  "hookBadge": "FREE GIGABYTES IN SECONDS",
+  "chaosTitle": "macOS · Hidden AI Cache Bloat",
+  "chaosTag": "10–40 GB quietly used",
+  "messyTabs": [
+    "~/.ollama",
+    "~/.cache/hf",
+    "node_modules",
+    "pip cache",
+    "brew cache",
+    "Whisper .bin",
+    "GGUF models",
+    "MLX weights",
+    "Storage Full",
+    "Terminal",
+    "du -sh",
+    "rm -rf",
+    "Disk Utility",
+    "AI Tools"
+  ],
+  "rawCsvRows": [
+    "~/.cache/huggingface -> 18.4 GB",
+    "~/.ollama/models -> 22.1 GB",
+    "~/Library/Caches/pip -> 4.2 GB",
+    "brew cleanup --dry-run -> 3.8 GB",
+    "Duplicate model downloads x3",
+    "Old Whisper checkpoints left behind",
+    "Manual Finder hunt takes 30 min"
+  ],
+  "stepLabel": "3 Mac AI Terminal Hacks",
+  "actionBadge": "ZSH",
+  "fileName": "macOS Terminal",
+  "actionSubtitle": "Reclaim disk space & move faster",
+  "promptBanner": "⏸ PAUSE TO COPY COMMANDS",
+  "promptTitle": "3 Space & Time AI Hacks",
+  "promptLines": [
+    "1. Audit AI caches: du -sh ~/.ollama ~/.cache/huggingface",
+    "2. Prune unused models: ollama rm <old-model>",
+    "3. Clean dev caches: brew cleanup && pip cache purge"
+  ],
+  "resultTitle": "Cleaner, Faster Mac",
+  "resultBadge": "Save GBs & Minutes Daily",
+  "resultRows": [
+    {
+      "label": "AI Model Audit",
+      "value": "See exact GB per cache",
+      "status": "ok"
+    },
+    {
+      "label": "Dead Models",
+      "value": "Removed in 1 command",
+      "status": "ok"
+    },
+    {
+      "label": "Dev Caches",
+      "value": "Brew & pip purged",
+      "status": "ok"
+    },
+    {
+      "label": "Finder Hunting",
+      "value": "Zero clicks needed",
+      "status": "warn"
+    }
+  ],
+  "ctaTitle": "Comment CLI for the full cheat sheet.",
+  "ctaSubtitle": "Follow @Aawadallah for daily AI dev shortcuts",
+  "voiceoverScript": "Local AI tools eat up your Mac storage silently. Here are three Mac Terminal hacks to save space and time in seconds. One: Run du dash s h on tilde slash .ollama and .cache slash huggingface to instantly see how many gigabytes your models are actually taking. Two: Run ollama list, then ollama rm on any old model you stopped using—no digging through hidden folders. Three: Run brew cleanup and pip cache purge to wipe leftover downloads automatically. Comment CLI for the cheat sheet, and follow for more Mac and AI shortcuts.",
+  "youtube": {
+    "title": "3 Mac Terminal Hacks to Save Space & Time with AI Tools #shorts",
+    "description": "Local AI tools quietly eat up gigabytes on your Mac. Use these 3 Terminal hacks to reclaim space and save time:\n1. Audit AI caches: du -sh ~/.ollama ~/.cache/huggingface\n2. Remove old models: ollama list && ollama rm MODEL_NAME\n3. Purge dev caches: brew cleanup && pip cache purge\n\n#shorts #macos #terminal #aitools #developerproductivity",
+    "tags": [
+      "shorts",
+      "macos",
+      "mac terminal",
+      "ai tools",
+      "ollama",
+      "disk space",
+      "developer productivity",
+      "mactips"
+    ]
+  },
+  "durationInSeconds": 24.6,
+  "captions": [
+    {
+      "text": "Local",
+      "startMs": 320,
+      "endMs": 380
+    },
+    {
+      "text": "AI",
+      "startMs": 380,
+      "endMs": 530
+    },
+    {
+      "text": "tools",
+      "startMs": 530,
+      "endMs": 910
+    },
+    {
+      "text": "eat",
+      "startMs": 910,
+      "endMs": 1140
+    },
+    {
+      "text": "up",
+      "startMs": 1140,
+      "endMs": 1290
+    },
+    {
+      "text": "your",
+      "startMs": 1290,
+      "endMs": 1610
+    },
+    {
+      "text": "max",
+      "startMs": 1610,
+      "endMs": 1820
+    },
+    {
+      "text": "storage",
+      "startMs": 1820,
+      "endMs": 2340
+    },
+    {
+      "text": "silently.",
+      "startMs": 2340,
+      "endMs": 3160
+    },
+    {
+      "text": "Here",
+      "startMs": 3160,
+      "endMs": 3400
+    },
+    {
+      "text": "are",
+      "startMs": 3400,
+      "endMs": 3540
+    },
+    {
+      "text": "three",
+      "startMs": 3540,
+      "endMs": 3810
+    },
+    {
+      "text": "Mac",
+      "startMs": 3810,
+      "endMs": 3960
+    },
+    {
+      "text": "terminal",
+      "startMs": 3960,
+      "endMs": 4410
+    },
+    {
+      "text": "hacks",
+      "startMs": 4410,
+      "endMs": 4760
+    },
+    {
+      "text": "to",
+      "startMs": 4760,
+      "endMs": 4820
+    },
+    {
+      "text": "save",
+      "startMs": 4820,
+      "endMs": 5000
+    },
+    {
+      "text": "space",
+      "startMs": 5000,
+      "endMs": 5400
+    },
+    {
+      "text": "and",
+      "startMs": 5400,
+      "endMs": 5640
+    },
+    {
+      "text": "time",
+      "startMs": 5640,
+      "endMs": 5940
+    },
+    {
+      "text": "in",
+      "startMs": 5940,
+      "endMs": 6090
+    },
+    {
+      "text": "seconds.",
+      "startMs": 6090,
+      "endMs": 6660
+    },
+    {
+      "text": "1.",
+      "startMs": 6660,
+      "endMs": 7660
+    },
+    {
+      "text": "Run",
+      "startMs": 7660,
+      "endMs": 7880
+    },
+    {
+      "text": "do",
+      "startMs": 7880,
+      "endMs": 8040
+    },
+    {
+      "text": "-sh",
+      "startMs": 8040,
+      "endMs": 8280
+    },
+    {
+      "text": "until",
+      "startMs": 8280,
+      "endMs": 8620
+    },
+    {
+      "text": "the",
+      "startMs": 8620,
+      "endMs": 8840
+    },
+    {
+      "text": "slash",
+      "startMs": 8840,
+      "endMs": 9240
+    },
+    {
+      "text": "a",
+      "startMs": 9240,
+      "endMs": 9330
+    },
+    {
+      "text": "llama",
+      "startMs": 9330,
+      "endMs": 9820
+    },
+    {
+      "text": "and",
+      "startMs": 9820,
+      "endMs": 10120
+    },
+    {
+      "text": "cache",
+      "startMs": 10120,
+      "endMs": 10300
+    },
+    {
+      "text": "slash",
+      "startMs": 10300,
+      "endMs": 10650
+    },
+    {
+      "text": "hugging",
+      "startMs": 10650,
+      "endMs": 10950
+    },
+    {
+      "text": "face",
+      "startMs": 10950,
+      "endMs": 11210
+    },
+    {
+      "text": "to",
+      "startMs": 11210,
+      "endMs": 11280
+    },
+    {
+      "text": "instantly",
+      "startMs": 11280,
+      "endMs": 11600
+    },
+    {
+      "text": "see",
+      "startMs": 11600,
+      "endMs": 11760
+    },
+    {
+      "text": "how",
+      "startMs": 11760,
+      "endMs": 11900
+    },
+    {
+      "text": "many",
+      "startMs": 11900,
+      "endMs": 12080
+    },
+    {
+      "text": "gigabytes",
+      "startMs": 12080,
+      "endMs": 12590
+    },
+    {
+      "text": "your",
+      "startMs": 12590,
+      "endMs": 12700
+    },
+    {
+      "text": "models",
+      "startMs": 12700,
+      "endMs": 13030
+    },
+    {
+      "text": "are",
+      "startMs": 13030,
+      "endMs": 13200
+    },
+    {
+      "text": "actually",
+      "startMs": 13200,
+      "endMs": 13780
+    },
+    {
+      "text": "taking.",
+      "startMs": 13780,
+      "endMs": 14160
+    },
+    {
+      "text": "2.",
+      "startMs": 14160,
+      "endMs": 14970
+    },
+    {
+      "text": "Run",
+      "startMs": 14970,
+      "endMs": 14970
+    },
+    {
+      "text": "a",
+      "startMs": 14970,
+      "endMs": 15060
+    },
+    {
+      "text": "llama",
+      "startMs": 15060,
+      "endMs": 15510
+    },
+    {
+      "text": "list,",
+      "startMs": 15510,
+      "endMs": 16030
+    },
+    {
+      "text": "then",
+      "startMs": 16030,
+      "endMs": 16250
+    },
+    {
+      "text": "a",
+      "startMs": 16250,
+      "endMs": 16300
+    },
+    {
+      "text": "llama",
+      "startMs": 16300,
+      "endMs": 16570
+    },
+    {
+      "text": "RM",
+      "startMs": 16570,
+      "endMs": 16680
+    },
+    {
+      "text": "on",
+      "startMs": 16680,
+      "endMs": 16790
+    },
+    {
+      "text": "any",
+      "startMs": 16790,
+      "endMs": 16950
+    },
+    {
+      "text": "old",
+      "startMs": 16950,
+      "endMs": 17110
+    },
+    {
+      "text": "model",
+      "startMs": 17110,
+      "endMs": 17380
+    },
+    {
+      "text": "you",
+      "startMs": 17380,
+      "endMs": 17540
+    },
+    {
+      "text": "stopped",
+      "startMs": 17540,
+      "endMs": 17920
+    },
+    {
+      "text": "using",
+      "startMs": 17920,
+      "endMs": 18190
+    },
+    {
+      "text": "no",
+      "startMs": 18190,
+      "endMs": 18300
+    },
+    {
+      "text": "digging",
+      "startMs": 18300,
+      "endMs": 18680
+    },
+    {
+      "text": "through",
+      "startMs": 18680,
+      "endMs": 19060
+    },
+    {
+      "text": "hidden",
+      "startMs": 19060,
+      "endMs": 19440
+    },
+    {
+      "text": "folders.",
+      "startMs": 19440,
+      "endMs": 20040
+    },
+    {
+      "text": "3.",
+      "startMs": 20040,
+      "endMs": 20480
+    },
+    {
+      "text": "Run",
+      "startMs": 20480,
+      "endMs": 20920
+    },
+    {
+      "text": "brew",
+      "startMs": 20920,
+      "endMs": 20990
+    },
+    {
+      "text": "cleanup",
+      "startMs": 20990,
+      "endMs": 21500
+    },
+    {
+      "text": "and",
+      "startMs": 21500,
+      "endMs": 21720
+    },
+    {
+      "text": "pip",
+      "startMs": 21720,
+      "endMs": 22070
+    },
+    {
+      "text": "cache",
+      "startMs": 22070,
+      "endMs": 22400
+    },
+    {
+      "text": "purge",
+      "startMs": 22400,
+      "endMs": 22680
+    },
+    {
+      "text": "to",
+      "startMs": 22680,
+      "endMs": 22820
+    },
+    {
+      "text": "wipe",
+      "startMs": 22820,
+      "endMs": 23110
+    },
+    {
+      "text": "leftover",
+      "startMs": 23110,
+      "endMs": 24040
+    },
+    {
+      "text": "down.",
+      "startMs": 24040,
+      "endMs": 24040
+    }
+  ],
+  "audioFile": "3-mac-terminal-ai-hacks.wav"
+}

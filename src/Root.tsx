@@ -1,0 +1,149 @@
+import React from 'react';
+import { Composition } from 'remotion';
+import defaultInput from '../data/script1_prompt_hack.json';
+import { AeroPressRecipeShort } from './compositions/AeroPressRecipeShort';
+import {
+  AiMoneyPipelinePropsSchema,
+  AiMoneyPipelineVideo,
+  type AiMoneyPipelineProps,
+} from './compositions/AiMoneyPipelineVideo';
+import { ClaudeTipsShort } from './compositions/ClaudeTipsShort';
+import { ComparisonShort } from './compositions/ComparisonShort';
+import { NeoBrutalistShort } from './compositions/NeoBrutalistShort';
+import { PromptHackShort } from './compositions/PromptHackShort';
+import { PromptHackPropsSchema, type PromptHackProps } from './types';
+
+const FPS = 30;
+
+export const RemotionRoot: React.FC = () => {
+  return (
+    <>
+      <Composition
+        id="PromptHackShort"
+        component={PromptHackShort}
+        schema={PromptHackPropsSchema}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={Math.ceil((defaultInput.durationInSeconds ?? 35) * FPS)}
+        defaultProps={defaultInput as PromptHackProps}
+        calculateMetadata={({ props }) => {
+          const seconds = Math.max(5, props.durationInSeconds || 35);
+          return {
+            durationInFrames: Math.ceil(seconds * FPS),
+          };
+        }}
+      />
+      <Composition
+        id="NeoBrutalistShort"
+        component={NeoBrutalistShort}
+        schema={PromptHackPropsSchema}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={Math.ceil((defaultInput.durationInSeconds ?? 35) * FPS)}
+        defaultProps={{
+          ...(defaultInput as PromptHackProps),
+          style: 'neobrutalist',
+          brandHandle: '@Aawadallah',
+          brandBadge: 'A',
+          showCaptions: true,
+        }}
+        calculateMetadata={({ props }) => {
+          const seconds = Math.max(5, props.durationInSeconds || 35);
+          return {
+            durationInFrames: Math.ceil(seconds * FPS),
+          };
+        }}
+      />
+      <Composition
+        id="ComparisonShort"
+        component={ComparisonShort}
+        schema={PromptHackPropsSchema}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={Math.ceil((defaultInput.durationInSeconds ?? 30) * FPS)}
+        defaultProps={{
+          ...(defaultInput as PromptHackProps),
+          style: 'neobrutalist',
+          brandHandle: '@Aawadallah',
+          brandBadge: 'A',
+          showCaptions: true,
+        }}
+        calculateMetadata={({ props }) => {
+          const seconds = Math.max(5, props.durationInSeconds || 30);
+          return {
+            durationInFrames: Math.ceil(seconds * FPS),
+          };
+        }}
+      />
+      <Composition
+        id="AeroPressRecipeShort"
+        component={AeroPressRecipeShort}
+        schema={PromptHackPropsSchema}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={Math.ceil((defaultInput.durationInSeconds ?? 35) * FPS)}
+        defaultProps={{
+          ...(defaultInput as PromptHackProps),
+          style: 'neobrutalist',
+          brandHandle: '@Aawadallah',
+          brandBadge: 'A',
+          showCaptions: true,
+        }}
+        calculateMetadata={({ props }) => {
+          const seconds = Math.max(5, props.durationInSeconds || 35);
+          return {
+            durationInFrames: Math.ceil(seconds * FPS),
+          };
+        }}
+      />
+      <Composition
+        id="ClaudeTipsShort"
+        component={ClaudeTipsShort}
+        schema={PromptHackPropsSchema}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={Math.ceil((defaultInput.durationInSeconds ?? 40) * FPS)}
+        defaultProps={{
+          ...(defaultInput as PromptHackProps),
+          style: 'neobrutalist',
+          brandHandle: '@Aawadallah',
+          brandBadge: 'A',
+          showCaptions: true,
+        }}
+        calculateMetadata={({ props }) => {
+          const seconds = Math.max(5, props.durationInSeconds || 40);
+          return {
+            durationInFrames: Math.ceil(seconds * FPS),
+          };
+        }}
+      />
+      <Composition
+        id="AiMoneyPipelineVideo"
+        component={AiMoneyPipelineVideo}
+        schema={AiMoneyPipelinePropsSchema}
+        width={1920}
+        height={1080}
+        fps={FPS}
+        durationInFrames={Math.ceil(230.65 * FPS)}
+        defaultProps={{
+          ...(defaultInput as AiMoneyPipelineProps),
+          style: 'neobrutalist',
+          brandHandle: '@Aawadallah',
+          brandBadge: 'A',
+          showCaptions: true,
+        }}
+        calculateMetadata={({ props }) => {
+          const seconds = Math.max(5, props.durationInSeconds || 195);
+          return {
+            durationInFrames: Math.ceil(seconds * FPS),
+          };
+        }}
+      />
+    </>
+  );
+};

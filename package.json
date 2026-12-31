@@ -1,0 +1,35 @@
+{
+  "name": "shorts-pipeline",
+  "version": "1.0.0",
+  "private": true,
+  "description": "100% local YouTube Shorts generator (Gemma 4 + Kokoro TTS + Whisper.cpp + Remotion + YouTube API)",
+  "scripts": {
+    "short": "node pipeline/create_short.mjs",
+    "studio": "remotion studio src/index.ts",
+    "build:short": "node pipeline/run.mjs",
+    "plan": "node pipeline/1_plan.mjs",
+    "voice": "node pipeline/2_voice.mjs",
+    "captions": "node pipeline/3_captions.mjs",
+    "render:short": "node pipeline/4_render.mjs",
+    "upload": "node pipeline/5_upload.mjs",
+    "setup:whisper": "node pipeline/setup_whisper.mjs"
+  },
+  "dependencies": {
+    "@remotion/captions": "^4.0.242",
+    "@remotion/cli": "^4.0.242",
+    "@remotion/install-whisper-cpp": "^4.0.242",
+    "@remotion/media-utils": "^4.0.242",
+    "googleapis": "^144.0.0",
+    "kokoro-js": "^1.2.0",
+    "msedge-tts": "^2.1.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.242",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^18.3.12",
+    "typescript": "^5.7.2"
+  }
+}

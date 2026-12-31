@@ -1,0 +1,568 @@
+{
+  "slug": "dec-2026-frontier-models",
+  "lang": "en",
+  "style": "neobrutalist",
+  "showCaptions": true,
+  "brandHandle": "@Aawadallah",
+  "brandBadge": "A",
+  "commentKeyword": "MODELS",
+  "terminalCommand": "route --speed gemini-helium --code claude-5.6",
+  "hookBadge": "3 MASSIVE AI DROPS THIS MONTH",
+  "chaosTitle": "Dec 2026 · Model Overload",
+  "chaosTag": "Which one wins?",
+  "messyTabs": [
+    "GPT-6.3",
+    "Astra 1M",
+    "Opus 5.6",
+    "Sonnet 5.6",
+    "Gemini Hel",
+    "Live Trans",
+    "ChatGPT",
+    "Claude",
+    "Benchmarks",
+    "Token Cost",
+    "Latency",
+    "Context 1M",
+    "Multimodal",
+    "Pick 1?"
+  ],
+  "rawCsvRows": [
+    "OpenAI dropped GPT-6.3 Astra",
+    "Google shipped Gemini Helium",
+    "Anthropic launched Opus & Sonnet 5.6",
+    "All pushing 1M+ token context",
+    "Everyone asking: which one to use?",
+    "Paying for 3 subs wastes money",
+    "Match the model to the task"
+  ],
+  "stepLabel": "The Quick Cheat Sheet",
+  "actionBadge": "AI",
+  "fileName": "Dec 2026 Big 3",
+  "actionSubtitle": "GPT-6.3 · Claude 5.6 · Gemini Helium",
+  "promptBanner": "⏸ PAUSE TO SAVE THIS GUIDE",
+  "promptTitle": "Which Frontier Model to Pick",
+  "promptLines": [
+    "GPT-6.3 Astra → 1M multimodal & low-latency audio/video",
+    "Claude Opus 5.6 → Deep refactoring & complex reasoning",
+    "Gemini Helium → Ultra-fast execution & 1M speed"
+  ],
+  "resultTitle": "Stop Guessing Models",
+  "resultBadge": "Right Model = Better Output",
+  "resultRows": [
+    {
+      "label": "GPT-6.3 Astra",
+      "value": "1M multimodal native",
+      "status": "ok"
+    },
+    {
+      "label": "Claude 5.6",
+      "value": "Coding & deep logic",
+      "status": "ok"
+    },
+    {
+      "label": "Gemini Helium",
+      "value": "Fastest 1M execution",
+      "status": "ok"
+    },
+    {
+      "label": "Pro Move",
+      "value": "Route by task type",
+      "status": "warn"
+    }
+  ],
+  "ctaTitle": "Comment MODELS for my routing cheat sheet.",
+  "ctaSubtitle": "Follow @Aawadallah for daily AI updates",
+  "voiceoverScript": "Three massive AI models dropped this month—here is the thirty-second cheat sheet so you stop guessing which one to use. First: OpenAI's GPT-6.3 Astra brings over a million tokens of context with native, low-latency visual and audio processing. Second: Anthropic's Claude Opus and Sonnet 5.6 focus on deep codebase refactoring and rock-solid reasoning. Third: Google's Gemini Helium is built for extreme execution speed across a million-token window. Stop paying blindly for every model—match the model to the job. Comment MODELS for my routing cheat sheet, and follow for daily AI updates.",
+  "youtube": {
+    "title": "GPT-6.3 Astra vs Claude 5.6 vs Gemini Helium in 30 Seconds #shorts",
+    "description": "December 2026 brought 3 huge frontier drops—here's which one fits your workflow:\n• GPT-6.3 Astra: 1M+ context with native, low-latency audio/video\n• Claude Opus & Sonnet 5.6: Deep coding & complex refactoring\n• Gemini Helium: Extreme speed & low latency across 1M context\n\n#shorts #ai #openai #claude #gemini",
+    "tags": [
+      "shorts",
+      "gpt 6.3 astra",
+      "claude opus 5.6",
+      "gemini helium",
+      "ai news",
+      "ai comparison",
+      "ai tools"
+    ]
+  },
+  "durationInSeconds": 43.95,
+  "captions": [
+    {
+      "text": "3",
+      "startMs": 240,
+      "endMs": 320
+    },
+    {
+      "text": "massive",
+      "startMs": 320,
+      "endMs": 800
+    },
+    {
+      "text": "AI",
+      "startMs": 800,
+      "endMs": 960
+    },
+    {
+      "text": "models",
+      "startMs": 960,
+      "endMs": 1440
+    },
+    {
+      "text": "dropped",
+      "startMs": 1440,
+      "endMs": 2000
+    },
+    {
+      "text": "this",
+      "startMs": 2000,
+      "endMs": 2320
+    },
+    {
+      "text": "month.",
+      "startMs": 2320,
+      "endMs": 2960
+    },
+    {
+      "text": "Here",
+      "startMs": 2960,
+      "endMs": 3190
+    },
+    {
+      "text": "is",
+      "startMs": 3190,
+      "endMs": 3300
+    },
+    {
+      "text": "the",
+      "startMs": 3300,
+      "endMs": 3560
+    },
+    {
+      "text": "30-second",
+      "startMs": 3560,
+      "endMs": 4200
+    },
+    {
+      "text": "cheat",
+      "startMs": 4200,
+      "endMs": 4480
+    },
+    {
+      "text": "sheet,",
+      "startMs": 4480,
+      "endMs": 4970
+    },
+    {
+      "text": "so",
+      "startMs": 4970,
+      "endMs": 5040
+    },
+    {
+      "text": "you",
+      "startMs": 5040,
+      "endMs": 5160
+    },
+    {
+      "text": "stop",
+      "startMs": 5160,
+      "endMs": 5440
+    },
+    {
+      "text": "guessing",
+      "startMs": 5440,
+      "endMs": 6000
+    },
+    {
+      "text": "which",
+      "startMs": 6000,
+      "endMs": 6390
+    },
+    {
+      "text": "one",
+      "startMs": 6390,
+      "endMs": 6610
+    },
+    {
+      "text": "to",
+      "startMs": 6610,
+      "endMs": 6750
+    },
+    {
+      "text": "use.",
+      "startMs": 6750,
+      "endMs": 7400
+    },
+    {
+      "text": "First,",
+      "startMs": 7400,
+      "endMs": 8560
+    },
+    {
+      "text": "OpenAI's",
+      "startMs": 8560,
+      "endMs": 9490
+    },
+    {
+      "text": "GPT",
+      "startMs": 9490,
+      "endMs": 9920
+    },
+    {
+      "text": "6.3",
+      "startMs": 9920,
+      "endMs": 11120
+    },
+    {
+      "text": "Astra",
+      "startMs": 11120,
+      "endMs": 12030
+    },
+    {
+      "text": "brings",
+      "startMs": 12030,
+      "endMs": 12190
+    },
+    {
+      "text": "over",
+      "startMs": 12190,
+      "endMs": 12400
+    },
+    {
+      "text": "a",
+      "startMs": 12400,
+      "endMs": 12450
+    },
+    {
+      "text": "million",
+      "startMs": 12450,
+      "endMs": 12790
+    },
+    {
+      "text": "tokens",
+      "startMs": 12790,
+      "endMs": 13300
+    },
+    {
+      "text": "of",
+      "startMs": 13300,
+      "endMs": 13470
+    },
+    {
+      "text": "context",
+      "startMs": 13470,
+      "endMs": 14380
+    },
+    {
+      "text": "with",
+      "startMs": 14380,
+      "endMs": 14500
+    },
+    {
+      "text": "native,",
+      "startMs": 14500,
+      "endMs": 15120
+    },
+    {
+      "text": "low-latency",
+      "startMs": 15120,
+      "endMs": 15760
+    },
+    {
+      "text": "visual",
+      "startMs": 15760,
+      "endMs": 16200
+    },
+    {
+      "text": "and",
+      "startMs": 16200,
+      "endMs": 16420
+    },
+    {
+      "text": "audio",
+      "startMs": 16420,
+      "endMs": 16800
+    },
+    {
+      "text": "processing.",
+      "startMs": 16800,
+      "endMs": 17800
+    },
+    {
+      "text": "Second,",
+      "startMs": 17800,
+      "endMs": 18620
+    },
+    {
+      "text": "Anthropix",
+      "startMs": 18620,
+      "endMs": 19540
+    },
+    {
+      "text": "Claude",
+      "startMs": 19540,
+      "endMs": 20160
+    },
+    {
+      "text": "Opus",
+      "startMs": 20160,
+      "endMs": 20750
+    },
+    {
+      "text": "and",
+      "startMs": 20750,
+      "endMs": 20830
+    },
+    {
+      "text": "Sonnet",
+      "startMs": 20830,
+      "endMs": 21290
+    },
+    {
+      "text": "5.6",
+      "startMs": 21290,
+      "endMs": 21980
+    },
+    {
+      "text": "focus",
+      "startMs": 21980,
+      "endMs": 22420
+    },
+    {
+      "text": "on",
+      "startMs": 22420,
+      "endMs": 22510
+    },
+    {
+      "text": "deep",
+      "startMs": 22510,
+      "endMs": 22810
+    },
+    {
+      "text": "codebase",
+      "startMs": 22810,
+      "endMs": 23410
+    },
+    {
+      "text": "refactoring",
+      "startMs": 23410,
+      "endMs": 24480
+    },
+    {
+      "text": "and",
+      "startMs": 24480,
+      "endMs": 24680
+    },
+    {
+      "text": "rock-solid",
+      "startMs": 24680,
+      "endMs": 25460
+    },
+    {
+      "text": "reasoning.",
+      "startMs": 25460,
+      "endMs": 26300
+    },
+    {
+      "text": "Third,",
+      "startMs": 26670,
+      "endMs": 26950
+    },
+    {
+      "text": "Google's",
+      "startMs": 26950,
+      "endMs": 27460
+    },
+    {
+      "text": "Gemini",
+      "startMs": 27460,
+      "endMs": 27860
+    },
+    {
+      "text": "Helium",
+      "startMs": 27860,
+      "endMs": 28270
+    },
+    {
+      "text": "is",
+      "startMs": 28270,
+      "endMs": 28420
+    },
+    {
+      "text": "built",
+      "startMs": 28420,
+      "endMs": 28780
+    },
+    {
+      "text": "for",
+      "startMs": 28780,
+      "endMs": 29060
+    },
+    {
+      "text": "extreme",
+      "startMs": 29060,
+      "endMs": 29520
+    },
+    {
+      "text": "execution",
+      "startMs": 29520,
+      "endMs": 30200
+    },
+    {
+      "text": "speed",
+      "startMs": 30200,
+      "endMs": 30550
+    },
+    {
+      "text": "across",
+      "startMs": 30550,
+      "endMs": 31060
+    },
+    {
+      "text": "a",
+      "startMs": 31060,
+      "endMs": 31090
+    },
+    {
+      "text": "million",
+      "startMs": 31090,
+      "endMs": 31580
+    },
+    {
+      "text": "token",
+      "startMs": 31580,
+      "endMs": 31950
+    },
+    {
+      "text": "window.",
+      "startMs": 31950,
+      "endMs": 32700
+    },
+    {
+      "text": "Stop",
+      "startMs": 32700,
+      "endMs": 33690
+    },
+    {
+      "text": "paying",
+      "startMs": 33690,
+      "endMs": 33710
+    },
+    {
+      "text": "blindly",
+      "startMs": 33710,
+      "endMs": 34380
+    },
+    {
+      "text": "for",
+      "startMs": 34380,
+      "endMs": 34680
+    },
+    {
+      "text": "every",
+      "startMs": 34680,
+      "endMs": 35180
+    },
+    {
+      "text": "model,",
+      "startMs": 35180,
+      "endMs": 36060
+    },
+    {
+      "text": "match",
+      "startMs": 36060,
+      "endMs": 36300
+    },
+    {
+      "text": "the",
+      "startMs": 36300,
+      "endMs": 36540
+    },
+    {
+      "text": "model",
+      "startMs": 36540,
+      "endMs": 36940
+    },
+    {
+      "text": "to",
+      "startMs": 36940,
+      "endMs": 37100
+    },
+    {
+      "text": "the",
+      "startMs": 37100,
+      "endMs": 37330
+    },
+    {
+      "text": "job.",
+      "startMs": 37330,
+      "endMs": 37600
+    },
+    {
+      "text": "Comment",
+      "startMs": 37600,
+      "endMs": 38570
+    },
+    {
+      "text": "models",
+      "startMs": 38570,
+      "endMs": 38740
+    },
+    {
+      "text": "for",
+      "startMs": 38740,
+      "endMs": 39000
+    },
+    {
+      "text": "my",
+      "startMs": 39000,
+      "endMs": 39170
+    },
+    {
+      "text": "routing",
+      "startMs": 39170,
+      "endMs": 39780
+    },
+    {
+      "text": "cheat",
+      "startMs": 39780,
+      "endMs": 40210
+    },
+    {
+      "text": "sheet",
+      "startMs": 40210,
+      "endMs": 40850
+    },
+    {
+      "text": "and",
+      "startMs": 40850,
+      "endMs": 40920
+    },
+    {
+      "text": "follow",
+      "startMs": 40920,
+      "endMs": 41450
+    },
+    {
+      "text": "for",
+      "startMs": 41450,
+      "endMs": 41710
+    },
+    {
+      "text": "daily",
+      "startMs": 41710,
+      "endMs": 42150
+    },
+    {
+      "text": "AI",
+      "startMs": 42150,
+      "endMs": 42320
+    },
+    {
+      "text": "updates.",
+      "startMs": 42320,
+      "endMs": 43100
+    }
+  ],
+  "audioFile": "dec-2026-frontier-models.wav"
+}

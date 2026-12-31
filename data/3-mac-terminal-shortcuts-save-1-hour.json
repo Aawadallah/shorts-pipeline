@@ -1,0 +1,441 @@
+{
+  "slug": "3-mac-terminal-shortcuts-save-1-hour",
+  "hookBadge": "STOP WASTING HOURS CLICKING",
+  "chaosTitle": "macOS Finder · 40 Manual Clicks",
+  "chaosTag": "1 hr/week wasted",
+  "messyTabs": [
+    "Finder...",
+    "Downloads",
+    "Screen Rec",
+    "Calendar",
+    "Screenshots",
+    "Terminal?",
+    "Google Drive",
+    "AirDrop",
+    "Trash",
+    "Preview.app",
+    "Disk Usage",
+    "Battery",
+    "Time Machine",
+    "WiFi Fix"
+  ],
+  "rawCsvRows": [
+    "IMG_2847.png -> rename manually",
+    "searching Downloads... 14 min",
+    "empty Trash: click, confirm",
+    "screenshot_847.png dup x3",
+    "check disk: 40 Finder clicks",
+    "WiFi dropped - restart modem",
+    "battery drain? guess the app"
+  ],
+  "stepLabel": "Step 1 · Open Mac Terminal",
+  "actionBadge": "ZSH",
+  "fileName": "macOS Terminal",
+  "actionSubtitle": "3 one-line commands · Instant results",
+  "promptBanner": "⏸ PAUSE TO COPY THESE COMMANDS",
+  "promptTitle": "3 Copy-Paste Terminal Wins",
+  "promptLines": [
+    "1. Empty Trash: rm -rf ~/.Trash",
+    "2. Find Hogs: du -sh ~/* | sort -hr",
+    "3. Fix WiFi: sudo dscacheutil -flushcache"
+  ],
+  "resultTitle": "1 Hour Saved Weekly",
+  "resultBadge": "Done in 8 seconds",
+  "resultRows": [
+    {
+      "label": "Trash",
+      "value": "2.4 GB freed",
+      "status": "alert"
+    },
+    {
+      "label": "Disk Hogs",
+      "value": "Top 5 found",
+      "status": "warn"
+    },
+    {
+      "label": "WiFi / DNS",
+      "value": "Fixed instantly",
+      "status": "ok"
+    },
+    {
+      "label": "Time Saved",
+      "value": "60 min / week",
+      "status": "ok"
+    }
+  ],
+  "ctaTitle": "Save This Before You Forget",
+  "ctaSubtitle": "Subscribe for 1 daily shortcut",
+  "voiceoverScript": "You are wasting an hour every week clicking around macOS. Stop. Use these three terminal commands instead. One: Empty your trash instantly with rm -r f tilde slash .Trash. No right-click, no confirm dialog. Two point four gigs gone in one second. Two: Find what's eating your disk with du dash s h tilde slash star, pipe sort dash h r. You see your five biggest folders immediately. No more guessing. Three: WiFi acting weird? Flush DNS with sudo dscacheutil flushcache. Fixed in seconds, no restart. Three commands. One hour saved. Copy them, paste them, done.",
+  "youtube": {
+    "title": "3 Mac Terminal Tricks That Save You 1 Hour Weekly #shorts",
+    "description": "Stop clicking around macOS — use these 3 terminal commands instead:\n1. Empty Trash: rm -rf ~/.Trash/*\n2. Find Disk Hogs: du -sh ~/* | sort -hr\n3. Flush DNS / Fix WiFi: sudo dscacheutil -flushcache\n\n#shorts #macos #terminal #mactips",
+    "tags": [
+      "shorts",
+      "macos",
+      "mac",
+      "terminal",
+      "mactips",
+      "productivity",
+      "techhacks"
+    ]
+  },
+  "durationInSeconds": 24.63,
+  "captions": [
+    {
+      "text": "We're",
+      "startMs": 120,
+      "endMs": 320
+    },
+    {
+      "text": "wasting",
+      "startMs": 320,
+      "endMs": 730
+    },
+    {
+      "text": "an",
+      "startMs": 730,
+      "endMs": 850
+    },
+    {
+      "text": "hour",
+      "startMs": 850,
+      "endMs": 1090
+    },
+    {
+      "text": "every",
+      "startMs": 1090,
+      "endMs": 1400
+    },
+    {
+      "text": "week",
+      "startMs": 1400,
+      "endMs": 1790
+    },
+    {
+      "text": "clicking",
+      "startMs": 1790,
+      "endMs": 2230
+    },
+    {
+      "text": "around",
+      "startMs": 2230,
+      "endMs": 2640
+    },
+    {
+      "text": "Mac",
+      "startMs": 2640,
+      "endMs": 2830
+    },
+    {
+      "text": "OS.",
+      "startMs": 2830,
+      "endMs": 3400
+    },
+    {
+      "text": "Stop.",
+      "startMs": 3400,
+      "endMs": 4200
+    },
+    {
+      "text": "Use",
+      "startMs": 4200,
+      "endMs": 4360
+    },
+    {
+      "text": "these",
+      "startMs": 4360,
+      "endMs": 4630
+    },
+    {
+      "text": "three",
+      "startMs": 4630,
+      "endMs": 4900
+    },
+    {
+      "text": "terminal",
+      "startMs": 4900,
+      "endMs": 5340
+    },
+    {
+      "text": "commands",
+      "startMs": 5340,
+      "endMs": 5780
+    },
+    {
+      "text": "instead.",
+      "startMs": 5780,
+      "endMs": 6200
+    },
+    {
+      "text": "One,",
+      "startMs": 6200,
+      "endMs": 6480
+    },
+    {
+      "text": "empty",
+      "startMs": 6480,
+      "endMs": 6810
+    },
+    {
+      "text": "your",
+      "startMs": 6810,
+      "endMs": 7020
+    },
+    {
+      "text": "trash",
+      "startMs": 7020,
+      "endMs": 7260
+    },
+    {
+      "text": "instantly",
+      "startMs": 7260,
+      "endMs": 7800
+    },
+    {
+      "text": "with",
+      "startMs": 7800,
+      "endMs": 7870
+    },
+    {
+      "text": "RMRF",
+      "startMs": 7870,
+      "endMs": 8290
+    },
+    {
+      "text": "tilde",
+      "startMs": 8290,
+      "endMs": 8860
+    },
+    {
+      "text": "slash",
+      "startMs": 8860,
+      "endMs": 9510
+    },
+    {
+      "text": "trash.",
+      "startMs": 9510,
+      "endMs": 10000
+    },
+    {
+      "text": "No",
+      "startMs": 10000,
+      "endMs": 10100
+    },
+    {
+      "text": "right-click,",
+      "startMs": 10100,
+      "endMs": 10790
+    },
+    {
+      "text": "no",
+      "startMs": 10790,
+      "endMs": 10890
+    },
+    {
+      "text": "confirmed",
+      "startMs": 10890,
+      "endMs": 11370
+    },
+    {
+      "text": "dialogue,",
+      "startMs": 11370,
+      "endMs": 11960
+    },
+    {
+      "text": "2.4",
+      "startMs": 11960,
+      "endMs": 12500
+    },
+    {
+      "text": "gigs",
+      "startMs": 12500,
+      "endMs": 12740
+    },
+    {
+      "text": "gone",
+      "startMs": 12740,
+      "endMs": 13000
+    },
+    {
+      "text": "in",
+      "startMs": 13000,
+      "endMs": 13180
+    },
+    {
+      "text": "one",
+      "startMs": 13180,
+      "endMs": 13440
+    },
+    {
+      "text": "second.",
+      "startMs": 13440,
+      "endMs": 14000
+    },
+    {
+      "text": "Two,",
+      "startMs": 14000,
+      "endMs": 14230
+    },
+    {
+      "text": "find",
+      "startMs": 14230,
+      "endMs": 14550
+    },
+    {
+      "text": "what's",
+      "startMs": 14550,
+      "endMs": 14700
+    },
+    {
+      "text": "eating",
+      "startMs": 14700,
+      "endMs": 14980
+    },
+    {
+      "text": "your",
+      "startMs": 14980,
+      "endMs": 15170
+    },
+    {
+      "text": "disk",
+      "startMs": 15170,
+      "endMs": 15460
+    },
+    {
+      "text": "with",
+      "startMs": 15460,
+      "endMs": 15670
+    },
+    {
+      "text": "do",
+      "startMs": 15670,
+      "endMs": 15810
+    },
+    {
+      "text": "dash",
+      "startMs": 15810,
+      "endMs": 16080
+    },
+    {
+      "text": "SH",
+      "startMs": 16080,
+      "endMs": 16240
+    },
+    {
+      "text": "tilde",
+      "startMs": 16240,
+      "endMs": 16560
+    },
+    {
+      "text": "slash",
+      "startMs": 16560,
+      "endMs": 16940
+    },
+    {
+      "text": "star",
+      "startMs": 16940,
+      "endMs": 17340
+    },
+    {
+      "text": "pipe",
+      "startMs": 17340,
+      "endMs": 17580
+    },
+    {
+      "text": "sort",
+      "startMs": 17580,
+      "endMs": 17830
+    },
+    {
+      "text": "dash",
+      "startMs": 17830,
+      "endMs": 18000
+    },
+    {
+      "text": "HR.",
+      "startMs": 18000,
+      "endMs": 18400
+    },
+    {
+      "text": "You",
+      "startMs": 18400,
+      "endMs": 18550
+    },
+    {
+      "text": "see",
+      "startMs": 18550,
+      "endMs": 18700
+    },
+    {
+      "text": "your",
+      "startMs": 18700,
+      "endMs": 18920
+    },
+    {
+      "text": "five",
+      "startMs": 18920,
+      "endMs": 19100
+    },
+    {
+      "text": "biggest",
+      "startMs": 19100,
+      "endMs": 19460
+    },
+    {
+      "text": "folders",
+      "startMs": 19460,
+      "endMs": 19820
+    },
+    {
+      "text": "immediately.",
+      "startMs": 19820,
+      "endMs": 20600
+    },
+    {
+      "text": "No",
+      "startMs": 20600,
+      "endMs": 20740
+    },
+    {
+      "text": "more",
+      "startMs": 20740,
+      "endMs": 21020
+    },
+    {
+      "text": "guessing.",
+      "startMs": 21020,
+      "endMs": 21600
+    },
+    {
+      "text": "Three,",
+      "startMs": 21600,
+      "endMs": 22100
+    },
+    {
+      "text": "Wi-Fi",
+      "startMs": 22100,
+      "endMs": 22440
+    },
+    {
+      "text": "acting",
+      "startMs": 22440,
+      "endMs": 22860
+    },
+    {
+      "text": "weird,",
+      "startMs": 22860,
+      "endMs": 23400
+    },
+    {
+      "text": "flushed",
+      "startMs": 23400,
+      "endMs": 23900
+    },
+    {
+      "text": "it.",
+      "startMs": 23900,
+      "endMs": 24200
+    }
+  ],
+  "audioFile": "3-mac-terminal-shortcuts-save-1-hour.wav"
+}

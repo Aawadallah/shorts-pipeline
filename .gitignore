@@ -1,0 +1,10 @@
+node_modules/
+output/
+public/*.wav
+public/*.mp3
+credentials/
+.env
+.whisper.cpp/
+.DS_Store
+tmp.json
+*.log

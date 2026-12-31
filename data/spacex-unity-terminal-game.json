@@ -1,0 +1,465 @@
+{
+  "slug": "spacex-unity-terminal-game",
+  "lang": "en",
+  "style": "neobrutalist",
+  "showCaptions": false,
+  "brandHandle": "@Aawadallah",
+  "brandBadge": "A",
+  "hookBadge": "PLAY GAMES IN TERMINAL",
+  "chaosTitle": "GitHub · 14 Messy Tabs",
+  "chaosTag": "Wasting Clicks Daily",
+  "messyTabs": [
+    "GitHub Search",
+    "Unity 3D",
+    "SpaceX Repo",
+    "Terminal.app",
+    "Level 1",
+    "Level 5",
+    "Score Rules",
+    "Fuel Timer",
+    "Collision FX",
+    "Finder",
+    "README.md",
+    "aatilio",
+    "TopGun",
+    "2D Hacking"
+  ],
+  "rawCsvRows": [
+    "Search GitHub manually",
+    "Open README page by page",
+    "Guess how score works",
+    "Check fuel rules separately",
+    "Scroll level descriptions",
+    "Find collision sounds list",
+    "Open Terminal separately"
+  ],
+  "stepLabel": "Step 1 · Open Terminal",
+  "actionBadge": "TERM",
+  "fileName": "SpaceX_Unity_3D",
+  "actionSubtitle": "5 levels · Mac Terminal game",
+  "promptBanner": "⏸ PAUSE TO SCREENSHOT",
+  "promptTitle": "3 Steps To Check It",
+  "promptLines": [
+    "Open Terminal on your Mac",
+    "Open github.com/aatilio/SpaceX_Unity_3D",
+    "Start Level 1 and watch score + fuel"
+  ],
+  "resultTitle": "SpaceX_Unity_3D At A Glance",
+  "resultBadge": "5 Levels Verified",
+  "resultRows": [
+    {
+      "label": "Levels",
+      "value": "5 scenes",
+      "status": "ok"
+    },
+    {
+      "label": "Score",
+      "value": "Hits reduce max · max 5",
+      "status": "warn"
+    },
+    {
+      "label": "Fuel",
+      "value": "Drains over time",
+      "status": "warn"
+    },
+    {
+      "label": "Sounds",
+      "value": "Fuel, obstacles, landing",
+      "status": "ok"
+    }
+  ],
+  "ctaTitle": "Save This Terminal Gem",
+  "ctaSubtitle": "Subscribe for 1 daily shortcut",
+  "voiceoverScript": "Stop treating Terminal like just text. This Mac Terminal game, SpaceX_Unity_3D by aatilio, packs five scenes or levels into one repo with an ethical hacking theme. Score builds as you play Level 1, but obstacle hits reduce your maximum, with up to five dangerous collisions allowed. Each level starts with fuel that drains over time, and upper levels add moving obstacles. Collision sounds trigger for fuel, obstacles, the floor, and the landing platform. Pause, screenshot the three steps, and check the verified GitHub page yourself.",
+  "youtube": {
+    "title": "This Mac Terminal Game Has 5 Levels #shorts",
+    "description": "SpaceX_Unity_3D is a Mac Terminal game with 5 levels, score, and fuel rules.\nSteps: Open Terminal, open the GitHub repo, start Level 1. #shorts #macterminal #unity3d #terminalgame",
+    "tags": [
+      "shorts",
+      "mac terminal",
+      "unity 3d",
+      "terminal game",
+      "github",
+      "ethical hacking"
+    ]
+  },
+  "durationInSeconds": 23.83,
+  "captions": [
+    {
+      "text": "Stop",
+      "startMs": 250,
+      "endMs": 330
+    },
+    {
+      "text": "treating",
+      "startMs": 330,
+      "endMs": 740
+    },
+    {
+      "text": "terminal",
+      "startMs": 740,
+      "endMs": 1230
+    },
+    {
+      "text": "like",
+      "startMs": 1230,
+      "endMs": 1480
+    },
+    {
+      "text": "just",
+      "startMs": 1480,
+      "endMs": 1730
+    },
+    {
+      "text": "text.",
+      "startMs": 1730,
+      "endMs": 2400
+    },
+    {
+      "text": "This",
+      "startMs": 2400,
+      "endMs": 2620
+    },
+    {
+      "text": "Mac",
+      "startMs": 2620,
+      "endMs": 2910
+    },
+    {
+      "text": "terminal",
+      "startMs": 2910,
+      "endMs": 3240
+    },
+    {
+      "text": "game,",
+      "startMs": 3240,
+      "endMs": 3600
+    },
+    {
+      "text": "Space",
+      "startMs": 3600,
+      "endMs": 3990
+    },
+    {
+      "text": "X",
+      "startMs": 3990,
+      "endMs": 4070
+    },
+    {
+      "text": "Unity",
+      "startMs": 4070,
+      "endMs": 4470
+    },
+    {
+      "text": "3D",
+      "startMs": 4470,
+      "endMs": 4770
+    },
+    {
+      "text": "by",
+      "startMs": 4770,
+      "endMs": 4930
+    },
+    {
+      "text": "Atilio,",
+      "startMs": 4930,
+      "endMs": 5600
+    },
+    {
+      "text": "packs",
+      "startMs": 5600,
+      "endMs": 5950
+    },
+    {
+      "text": "five",
+      "startMs": 5950,
+      "endMs": 6180
+    },
+    {
+      "text": "scenes",
+      "startMs": 6180,
+      "endMs": 6570
+    },
+    {
+      "text": "or",
+      "startMs": 6570,
+      "endMs": 6700
+    },
+    {
+      "text": "levels",
+      "startMs": 6700,
+      "endMs": 7100
+    },
+    {
+      "text": "into",
+      "startMs": 7100,
+      "endMs": 7300
+    },
+    {
+      "text": "one",
+      "startMs": 7300,
+      "endMs": 7510
+    },
+    {
+      "text": "repo",
+      "startMs": 7510,
+      "endMs": 7800
+    },
+    {
+      "text": "with",
+      "startMs": 7800,
+      "endMs": 8010
+    },
+    {
+      "text": "an",
+      "startMs": 8010,
+      "endMs": 8130
+    },
+    {
+      "text": "ethical",
+      "startMs": 8130,
+      "endMs": 8590
+    },
+    {
+      "text": "hacking",
+      "startMs": 8590,
+      "endMs": 9050
+    },
+    {
+      "text": "theme.",
+      "startMs": 9050,
+      "endMs": 9400
+    },
+    {
+      "text": "Score",
+      "startMs": 9400,
+      "endMs": 9750
+    },
+    {
+      "text": "builds",
+      "startMs": 9750,
+      "endMs": 10100
+    },
+    {
+      "text": "as",
+      "startMs": 10100,
+      "endMs": 10210
+    },
+    {
+      "text": "you",
+      "startMs": 10210,
+      "endMs": 10410
+    },
+    {
+      "text": "play",
+      "startMs": 10410,
+      "endMs": 10660
+    },
+    {
+      "text": "level",
+      "startMs": 10660,
+      "endMs": 10980
+    },
+    {
+      "text": "one",
+      "startMs": 10980,
+      "endMs": 11200
+    },
+    {
+      "text": "but",
+      "startMs": 11200,
+      "endMs": 11360
+    },
+    {
+      "text": "obstacle",
+      "startMs": 11360,
+      "endMs": 11780
+    },
+    {
+      "text": "hits",
+      "startMs": 11780,
+      "endMs": 12010
+    },
+    {
+      "text": "reduce",
+      "startMs": 12010,
+      "endMs": 12410
+    },
+    {
+      "text": "your",
+      "startMs": 12410,
+      "endMs": 12580
+    },
+    {
+      "text": "maximum",
+      "startMs": 12580,
+      "endMs": 12900
+    },
+    {
+      "text": "with",
+      "startMs": 12900,
+      "endMs": 13160
+    },
+    {
+      "text": "up",
+      "startMs": 13160,
+      "endMs": 13300
+    },
+    {
+      "text": "to",
+      "startMs": 13300,
+      "endMs": 13440
+    },
+    {
+      "text": "five",
+      "startMs": 13440,
+      "endMs": 13680
+    },
+    {
+      "text": "dangerous",
+      "startMs": 13680,
+      "endMs": 14270
+    },
+    {
+      "text": "collisions",
+      "startMs": 14270,
+      "endMs": 14910
+    },
+    {
+      "text": "allowed.",
+      "startMs": 14910,
+      "endMs": 15400
+    },
+    {
+      "text": "Each",
+      "startMs": 15400,
+      "endMs": 15610
+    },
+    {
+      "text": "level",
+      "startMs": 15610,
+      "endMs": 15870
+    },
+    {
+      "text": "starts",
+      "startMs": 15870,
+      "endMs": 16270
+    },
+    {
+      "text": "with",
+      "startMs": 16270,
+      "endMs": 16460
+    },
+    {
+      "text": "fuel",
+      "startMs": 16460,
+      "endMs": 16610
+    },
+    {
+      "text": "that",
+      "startMs": 16610,
+      "endMs": 16860
+    },
+    {
+      "text": "drains",
+      "startMs": 16860,
+      "endMs": 17140
+    },
+    {
+      "text": "over",
+      "startMs": 17140,
+      "endMs": 17380
+    },
+    {
+      "text": "time",
+      "startMs": 17380,
+      "endMs": 17600
+    },
+    {
+      "text": "and",
+      "startMs": 17600,
+      "endMs": 17750
+    },
+    {
+      "text": "upper",
+      "startMs": 17750,
+      "endMs": 17990
+    },
+    {
+      "text": "levels",
+      "startMs": 17990,
+      "endMs": 18310
+    },
+    {
+      "text": "add",
+      "startMs": 18310,
+      "endMs": 18500
+    },
+    {
+      "text": "moving",
+      "startMs": 18500,
+      "endMs": 18900
+    },
+    {
+      "text": "obstacles.",
+      "startMs": 18900,
+      "endMs": 19700
+    },
+    {
+      "text": "Collision",
+      "startMs": 19700,
+      "endMs": 20180
+    },
+    {
+      "text": "sounds",
+      "startMs": 20180,
+      "endMs": 20500
+    },
+    {
+      "text": "trigger",
+      "startMs": 20500,
+      "endMs": 20880
+    },
+    {
+      "text": "for",
+      "startMs": 20880,
+      "endMs": 21150
+    },
+    {
+      "text": "fuel,",
+      "startMs": 21150,
+      "endMs": 21400
+    },
+    {
+      "text": "obstacles,",
+      "startMs": 21400,
+      "endMs": 22000
+    },
+    {
+      "text": "the",
+      "startMs": 22000,
+      "endMs": 22320
+    },
+    {
+      "text": "floor,",
+      "startMs": 22320,
+      "endMs": 22780
+    },
+    {
+      "text": "and",
+      "startMs": 22780,
+      "endMs": 22900
+    },
+    {
+      "text": "the",
+      "startMs": 22900,
+      "endMs": 23260
+    },
+    {
+      "text": "length.",
+      "startMs": 23260,
+      "endMs": 23400
+    }
+  ],
+  "audioFile": "spacex-unity-terminal-game.wav"
+}

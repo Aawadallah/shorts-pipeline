@@ -1,0 +1,75 @@
+{
+  "slug": "3-mac-terminal-shortcuts-save-1-hour",
+  "hookBadge": "STOP MANUAL MAC CLEANUP",
+  "messyTabs": [
+    "Finder - Docs",
+    "Downloads",
+    "Terminal",
+    "Google Drive",
+    "Slack #general",
+    "Chrome - Tabs",
+    "Screenshots",
+    "Desktop",
+    "iCloud Photos",
+    "Mail - Inbox",
+    "VS Code",
+    "Battery",
+    "Disk Usage",
+    "Time Machine"
+  ],
+  "rawCsvRows": [
+    "drag: report_v2_FINAL.pdf -> Desktop",
+    "rename: IMG_4821.png -> screenshot_1",
+    "spotlight_search: 'file from Tuesday?'",
+    "settings: Battery > scroll > scroll",
+    "finder: right-click > Empty Trash",
+    "activity_monitor: scroll for disk hog",
+    "tabs_open: 12 tabs to check status"
+  ],
+  "fileName": "manual_mac_workflow.csv",
+  "promptTitle": "3 MAC TERMINAL SHORTCUTS",
+  "promptLines": [
+    "1. du -sh * | sort -hr | head -5",
+    "2. mv ~/Downloads/*.png ~/Pictures/",
+    "3. rm -rf ~/.Trash/* && brew cleanup"
+  ],
+  "resultTitle": "1 HOUR SAVED WEEKLY",
+  "resultBadge": "Done in 10 seconds",
+  "resultRows": [
+    {
+      "label": "Disk Hog Found",
+      "value": "Videos: 84 GB",
+      "status": "alert"
+    },
+    {
+      "label": "Downloads Mess",
+      "value": "127 files sorted",
+      "status": "warn"
+    },
+    {
+      "label": "Trash Cleared",
+      "value": "3.2 GB freed",
+      "status": "ok"
+    },
+    {
+      "label": "Time Saved",
+      "value": "1 hour / week",
+      "status": "ok"
+    }
+  ],
+  "ctaTitle": "Steal These 3 Shortcuts Now",
+  "ctaSubtitle": "Subscribe for 1 daily shortcut",
+  "voiceoverScript": "Stop wasting an hour every week dragging files and hunting through Finder. These three Mac terminal shortcuts do it in seconds. Number one: du dash s h star pipe sort h r pipe head. Instantly shows your five biggest folders. Number two: move all PNGs from Downloads to Pictures with one command. No more manual sorting. Number three: empty trash and clean Homebrew caches instantly. Copy these three, paste them once, and your Mac stays clean while you save a full hour every single week.",
+  "youtube": {
+    "title": "3 Mac Terminal Shortcuts That Save 1 HOUR Weekly #shorts",
+    "description": "Stop doing Mac cleanup manually.\nSteal these 3 terminal shortcuts and save 1 hour weekly. #shorts #aitools #productivity",
+    "tags": [
+      "shorts",
+      "aitools",
+      "productivity",
+      "techhacks"
+    ]
+  },
+  "durationInSeconds": 35,
+  "captions": []
+}

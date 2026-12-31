@@ -1,0 +1,552 @@
+{
+  "slug": "save-tokens-spannercg",
+  "lang": "ar",
+  "hookBadge": "توقف عن إهدار التوكنز",
+  "chaosTitle": "قراءة يدوية · 40 ملفاً",
+  "chaosTag": "إهدار آلاف التوكنز",
+  "messyTabs": [
+    "grep -r func",
+    "file_01.ts",
+    "file_02.ts",
+    "utils.ts",
+    "api.ts",
+    "index.js",
+    "search...",
+    "callers??",
+    "node_modules",
+    "README.md",
+    "test_01.ts",
+    "config.json",
+    "TODO.txt",
+    "blast???"
+  ],
+  "rawCsvRows": [
+    "grep -r 'loginUser' .",
+    "open src/auth.ts:42",
+    "open src/api.ts:18",
+    "open src/utils.ts:7",
+    "check 12 callers manually",
+    "open tests/auth.test.ts",
+    "guess blast radius"
+  ],
+  "stepLabel": "الخطوة 1 · افتح الطرفية",
+  "actionBadge": "CG",
+  "fileName": "SpannerCG",
+  "actionSubtitle": "جاهز للتشغيل في ثانية واحدة",
+  "promptBanner": "⏸ أوقف الآن والتقط لقطة",
+  "promptTitle": "ثلاثة أوامر توفّر التوكنز",
+  "promptLines": [
+    "spannercg setup",
+    "spannercg census",
+    "spannercg index"
+  ],
+  "resultTitle": "إجابة واحدة دقيقة",
+  "resultBadge": "تمّ في ثانية واحدة",
+  "resultRows": [
+    {
+      "label": "نطاق التأثير",
+      "value": "5 ملفات تتأثر",
+      "status": "alert"
+    },
+    {
+      "label": "مسار الاستدعاء",
+      "value": "3 خطوات واضحة",
+      "status": "warn"
+    },
+    {
+      "label": "المصدر الدقيق",
+      "value": "ملف وسطر واحد",
+      "status": "ok"
+    },
+    {
+      "label": "قراءة الملفات",
+      "value": "0 ملفات إضافية",
+      "status": "ok"
+    }
+  ],
+  "ctaTitle": "احفظ هذا وجرّبه اليوم",
+  "ctaSubtitle": "اشترك للحصول على اختصار يومي",
+  "voiceoverScript": "توقف عن إهدار التوكنز في قراءة عشرات الملفات. كل سؤال بسيط عن الكود يكلف وكيل الذكاء الاصطناعي عشرات الآلاف من التوكنز، لأنّه يفتح ملفاً بعد ملف بحثاً عن الاستدعاءات والتأثير. SpannerCG يغيّر ذلك. فريق المنصة يفهرس كل مستودع مرة واحدة فقط، وينشر رسم الكود في قاعدة Spanner المشتركة. ثم يقرأ وكيلك هذا الرسم مباشرة، دون فهرسة محلية أو إعداد لكل مستودع. اسأله كيف يعمل أي جزء، وستحصل في استدعاء واحد على المصدر الدقيق، ومسارات الاستدعاء، ونطاق التأثير. جرّب: spannercg setup ثم census ثم index. فهرسة واحدة، وتوفير كبير في كل سؤال.",
+  "youtube": {
+    "title": "وفّر التوكنز: SpannerCG يفهرس الكود مرة واحدة فقط #shorts",
+    "description": "SpannerCG يفهرس مستودعك مرة واحدة وينشر رسم الكود المشترك، فيجيب وكيلك في استدعاء واحد دون قراءة عشرات الملفات.\nالأوامر: spannercg setup · spannercg census · spannercg index\n#SpannerCG #توفير_التوكنز #وكيل_الذكاء_الاصطناعي #shorts",
+    "tags": [
+      "shorts",
+      "spannercg",
+      "توفير التوكنز",
+      "وكيل الذكاء الاصطناعي",
+      "رسم الكود",
+      "فهرسة الكود",
+      "جوجل سبانر",
+      "برمجة بالذكاء الاصطناعي"
+    ]
+  },
+  "durationInSeconds": 51.73,
+  "captions": [
+    {
+      "text": "توقف",
+      "startMs": 100,
+      "endMs": 470
+    },
+    {
+      "text": "عن",
+      "startMs": 470,
+      "endMs": 610
+    },
+    {
+      "text": "إهدار",
+      "startMs": 610,
+      "endMs": 1060
+    },
+    {
+      "text": "التوكينز",
+      "startMs": 1060,
+      "endMs": 1880
+    },
+    {
+      "text": "في",
+      "startMs": 1880,
+      "endMs": 2060
+    },
+    {
+      "text": "قراءة",
+      "startMs": 2060,
+      "endMs": 2480
+    },
+    {
+      "text": "عشرات",
+      "startMs": 2480,
+      "endMs": 2970
+    },
+    {
+      "text": "الملفات.",
+      "startMs": 2970,
+      "endMs": 4420
+    },
+    {
+      "text": "كل",
+      "startMs": 4420,
+      "endMs": 4610
+    },
+    {
+      "text": "سؤال",
+      "startMs": 4610,
+      "endMs": 4980
+    },
+    {
+      "text": "بسيط",
+      "startMs": 4980,
+      "endMs": 5340
+    },
+    {
+      "text": "عن",
+      "startMs": 5340,
+      "endMs": 5530
+    },
+    {
+      "text": "الكود",
+      "startMs": 5530,
+      "endMs": 6010
+    },
+    {
+      "text": "يكلف",
+      "startMs": 6010,
+      "endMs": 6380
+    },
+    {
+      "text": "وكيل",
+      "startMs": 6380,
+      "endMs": 6750
+    },
+    {
+      "text": "ذكاء",
+      "startMs": 6750,
+      "endMs": 7120
+    },
+    {
+      "text": "الاستناعي",
+      "startMs": 7120,
+      "endMs": 7970
+    },
+    {
+      "text": "عشرات",
+      "startMs": 7970,
+      "endMs": 8440
+    },
+    {
+      "text": "ال��لاف",
+      "startMs": 8440,
+      "endMs": 9000
+    },
+    {
+      "text": "من",
+      "startMs": 9000,
+      "endMs": 9190
+    },
+    {
+      "text": "التوكينز",
+      "startMs": 9190,
+      "endMs": 10160
+    },
+    {
+      "text": "لأنه",
+      "startMs": 10160,
+      "endMs": 10600
+    },
+    {
+      "text": "يفتح",
+      "startMs": 10600,
+      "endMs": 11090
+    },
+    {
+      "text": "ملفاً",
+      "startMs": 11090,
+      "endMs": 11590
+    },
+    {
+      "text": "بعد",
+      "startMs": 11590,
+      "endMs": 11930
+    },
+    {
+      "text": "ملف",
+      "startMs": 11930,
+      "endMs": 12260
+    },
+    {
+      "text": "بحفن",
+      "startMs": 12260,
+      "endMs": 12700
+    },
+    {
+      "text": "عن",
+      "startMs": 12700,
+      "endMs": 12930
+    },
+    {
+      "text": "الاستدعاءات",
+      "startMs": 12930,
+      "endMs": 14150
+    },
+    {
+      "text": "والتأثير.",
+      "startMs": 14150,
+      "endMs": 15240
+    },
+    {
+      "text": "سبانر",
+      "startMs": 15240,
+      "endMs": 16090
+    },
+    {
+      "text": "سيجي",
+      "startMs": 16090,
+      "endMs": 16770
+    },
+    {
+      "text": "يغير",
+      "startMs": 16770,
+      "endMs": 17450
+    },
+    {
+      "text": "ذلك.",
+      "startMs": 17450,
+      "endMs": 18080
+    },
+    {
+      "text": "فريق",
+      "startMs": 18080,
+      "endMs": 18560
+    },
+    {
+      "text": "المنصة",
+      "startMs": 18560,
+      "endMs": 19290
+    },
+    {
+      "text": "يفهرس",
+      "startMs": 19290,
+      "endMs": 19890
+    },
+    {
+      "text": "كل",
+      "startMs": 19890,
+      "endMs": 20130
+    },
+    {
+      "text": "مستودع",
+      "startMs": 20130,
+      "endMs": 20850
+    },
+    {
+      "text": "مرة",
+      "startMs": 20850,
+      "endMs": 21210
+    },
+    {
+      "text": "واحدة",
+      "startMs": 21210,
+      "endMs": 21810
+    },
+    {
+      "text": "فقط",
+      "startMs": 21810,
+      "endMs": 22320
+    },
+    {
+      "text": "وينشر",
+      "startMs": 22320,
+      "endMs": 22920
+    },
+    {
+      "text": "رسم",
+      "startMs": 22920,
+      "endMs": 23280
+    },
+    {
+      "text": "الكود",
+      "startMs": 23280,
+      "endMs": 23880
+    },
+    {
+      "text": "في",
+      "startMs": 23880,
+      "endMs": 24120
+    },
+    {
+      "text": "قاعدة",
+      "startMs": 24120,
+      "endMs": 24720
+    },
+    {
+      "text": "سبانر",
+      "startMs": 24720,
+      "endMs": 25320
+    },
+    {
+      "text": "المشتركة.",
+      "startMs": 25320,
+      "endMs": 26380
+    },
+    {
+      "text": "ثم",
+      "startMs": 26380,
+      "endMs": 26600
+    },
+    {
+      "text": "يقرأ",
+      "startMs": 26600,
+      "endMs": 27040
+    },
+    {
+      "text": "وكيلك",
+      "startMs": 27040,
+      "endMs": 27590
+    },
+    {
+      "text": "هذا",
+      "startMs": 27590,
+      "endMs": 27920
+    },
+    {
+      "text": "الرسم",
+      "startMs": 27920,
+      "endMs": 28470
+    },
+    {
+      "text": "مباشرة",
+      "startMs": 28470,
+      "endMs": 29180
+    },
+    {
+      "text": "دون",
+      "startMs": 29280,
+      "endMs": 29610
+    },
+    {
+      "text": "فهرسة",
+      "startMs": 29610,
+      "endMs": 30240
+    },
+    {
+      "text": "محلية",
+      "startMs": 30240,
+      "endMs": 30890
+    },
+    {
+      "text": "او",
+      "startMs": 30890,
+      "endMs": 31160
+    },
+    {
+      "text": "اعداد",
+      "startMs": 31160,
+      "endMs": 31820
+    },
+    {
+      "text": "لكل",
+      "startMs": 31820,
+      "endMs": 32230
+    },
+    {
+      "text": "مستودع.",
+      "startMs": 32230,
+      "endMs": 33180
+    },
+    {
+      "text": "اسأله",
+      "startMs": 33180,
+      "endMs": 33830
+    },
+    {
+      "text": "كيف",
+      "startMs": 33830,
+      "endMs": 34220
+    },
+    {
+      "text": "يعمل",
+      "startMs": 34220,
+      "endMs": 34740
+    },
+    {
+      "text": "اي",
+      "startMs": 34740,
+      "endMs": 35000
+    },
+    {
+      "text": "جسد",
+      "startMs": 35000,
+      "endMs": 35420
+    },
+    {
+      "text": "وسطحصل",
+      "startMs": 35420,
+      "endMs": 36030
+    },
+    {
+      "text": "في",
+      "startMs": 36030,
+      "endMs": 36170
+    },
+    {
+      "text": "استدعاء",
+      "startMs": 36170,
+      "endMs": 36820
+    },
+    {
+      "text": "واحدة",
+      "startMs": 36820,
+      "endMs": 37290
+    },
+    {
+      "text": "على",
+      "startMs": 37290,
+      "endMs": 37570
+    },
+    {
+      "text": "المصدر",
+      "startMs": 37570,
+      "endMs": 38120
+    },
+    {
+      "text": "الدقيق",
+      "startMs": 38120,
+      "endMs": 38780
+    },
+    {
+      "text": "ومسارات",
+      "startMs": 38780,
+      "endMs": 39590
+    },
+    {
+      "text": "الاستدعاء",
+      "startMs": 39590,
+      "endMs": 40740
+    },
+    {
+      "text": "ونتاق",
+      "startMs": 40740,
+      "endMs": 41480
+    },
+    {
+      "text": "التأثير.",
+      "startMs": 41480,
+      "endMs": 42720
+    },
+    {
+      "text": "جارب",
+      "startMs": 42720,
+      "endMs": 43560
+    },
+    {
+      "text": "سبانر",
+      "startMs": 43560,
+      "endMs": 44160
+    },
+    {
+      "text": "سيتب",
+      "startMs": 44160,
+      "endMs": 44720
+    },
+    {
+      "text": "ثم",
+      "startMs": 44720,
+      "endMs": 45000
+    },
+    {
+      "text": "سينسس",
+      "startMs": 45000,
+      "endMs": 45700
+    },
+    {
+      "text": "ثم",
+      "startMs": 45700,
+      "endMs": 46260
+    },
+    {
+      "text": "اندكس.",
+      "startMs": 46260,
+      "endMs": 46700
+    },
+    {
+      "text": "فهرسة",
+      "startMs": 46700,
+      "endMs": 47450
+    },
+    {
+      "text": "واحدة",
+      "startMs": 47450,
+      "endMs": 48330
+    },
+    {
+      "text": "وتوفير",
+      "startMs": 48330,
+      "endMs": 49070
+    },
+    {
+      "text": "كبير",
+      "startMs": 49070,
+      "endMs": 49590
+    },
+    {
+      "text": "في",
+      "startMs": 49590,
+      "endMs": 49830
+    },
+    {
+      "text": "كل",
+      "startMs": 49830,
+      "endMs": 50100
+    },
+    {
+      "text": "سؤال.",
+      "startMs": 50100,
+      "endMs": 50740
+    }
+  ],
+  "audioFile": "save-tokens-spannercg.wav",
+  "style": "neobrutalist",
+  "showCaptions": false,
+  "brandHandle": "@Aawadallah",
+  "brandBadge": "A"
+}

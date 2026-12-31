@@ -1,0 +1,629 @@
+{
+  "slug": "latest-claude-code-tips-2026",
+  "composition": "ClaudeTipsShort",
+  "lang": "en",
+  "style": "neobrutalist",
+  "showCaptions": true,
+  "brandHandle": "@Aawadallah",
+  "brandBadge": "A",
+  "hookBadge": "5 LATEST CLAUDE CODE TIPS",
+  "messyTabs": [],
+  "rawCsvRows": [],
+  "fileName": "Claude Code Tips",
+  "promptTitle": "5 Pro Habits",
+  "promptLines": [],
+  "resultTitle": "Save Tokens & Time",
+  "resultBadge": "Dec 2026 Edition",
+  "resultRows": [],
+  "ctaTitle": "Pause to save all 5 tips!",
+  "ctaSubtitle": "Follow @Aawadallah for daily AI dev shortcuts",
+  "voiceoverScript": "Five latest Claude Code tips that will immediately save you tokens and hours. One: Hit Shift plus Tab to enter Plan Mode first, so Claude maps your codebase before editing a single file. Two: Use slash effort—or Shift Up and Down—to drop to low for quick tweaks, and scale to max only for hard bugs. Three: Run slash rename on your session like a git branch, so you can jump back anytime with claude resume. Four: Keep CLAUDE.md under 200 lines and run slash compact between tasks to shrink dead context. Five: Always give Claude a test command to verify its own work. Pause to save all five, and follow for daily AI tips.",
+  "youtube": {
+    "title": "5 Latest Claude Code Tips to Save Tokens & Time (2026) #shorts",
+    "description": "Upgrade your Claude Code workflow with these 5 habits:\n1. Shift + Tab → Enter Plan Mode before touching files\n2. /effort (or Shift + Up/Down) → Match thinking depth to the task\n3. /rename + claude --resume → Treat sessions like git branches\n4. /compact, /clear & keep CLAUDE.md under 200 lines\n5. Always pass a test command so Claude verifies its own work\n\n#shorts #claude #claudecode #aitips #developerproductivity",
+    "tags": [
+      "shorts",
+      "claude",
+      "claude code",
+      "claude tips",
+      "ai coding",
+      "save tokens",
+      "prompt engineering",
+      "developer productivity"
+    ]
+  },
+  "durationInSeconds": 43.26,
+  "captions": [
+    {
+      "text": "5",
+      "startMs": 260,
+      "endMs": 320
+    },
+    {
+      "text": "latest",
+      "startMs": 320,
+      "endMs": 780
+    },
+    {
+      "text": "Claude",
+      "startMs": 780,
+      "endMs": 1290
+    },
+    {
+      "text": "code",
+      "startMs": 1290,
+      "endMs": 1670
+    },
+    {
+      "text": "tips",
+      "startMs": 1670,
+      "endMs": 2250
+    },
+    {
+      "text": "that",
+      "startMs": 2250,
+      "endMs": 2290
+    },
+    {
+      "text": "will",
+      "startMs": 2290,
+      "endMs": 2500
+    },
+    {
+      "text": "immediately",
+      "startMs": 2500,
+      "endMs": 3000
+    },
+    {
+      "text": "save",
+      "startMs": 3000,
+      "endMs": 3280
+    },
+    {
+      "text": "you",
+      "startMs": 3280,
+      "endMs": 3360
+    },
+    {
+      "text": "tokens",
+      "startMs": 3360,
+      "endMs": 4000
+    },
+    {
+      "text": "and",
+      "startMs": 4000,
+      "endMs": 4370
+    },
+    {
+      "text": "hours.",
+      "startMs": 4370,
+      "endMs": 5000
+    },
+    {
+      "text": "1.",
+      "startMs": 5000,
+      "endMs": 6000
+    },
+    {
+      "text": "Hit",
+      "startMs": 6000,
+      "endMs": 6280
+    },
+    {
+      "text": "shift",
+      "startMs": 6280,
+      "endMs": 6740
+    },
+    {
+      "text": "+",
+      "startMs": 6740,
+      "endMs": 6830
+    },
+    {
+      "text": "tab",
+      "startMs": 6830,
+      "endMs": 7110
+    },
+    {
+      "text": "to",
+      "startMs": 7110,
+      "endMs": 7290
+    },
+    {
+      "text": "enter",
+      "startMs": 7290,
+      "endMs": 7750
+    },
+    {
+      "text": "plan",
+      "startMs": 7750,
+      "endMs": 8160
+    },
+    {
+      "text": "mode",
+      "startMs": 8160,
+      "endMs": 8820
+    },
+    {
+      "text": "first,",
+      "startMs": 8820,
+      "endMs": 9080
+    },
+    {
+      "text": "so",
+      "startMs": 9080,
+      "endMs": 9160
+    },
+    {
+      "text": "Claude",
+      "startMs": 9160,
+      "endMs": 9410
+    },
+    {
+      "text": "maps",
+      "startMs": 9410,
+      "endMs": 9610
+    },
+    {
+      "text": "your",
+      "startMs": 9610,
+      "endMs": 9780
+    },
+    {
+      "text": "code",
+      "startMs": 9780,
+      "endMs": 9880
+    },
+    {
+      "text": "base",
+      "startMs": 9880,
+      "endMs": 10000
+    },
+    {
+      "text": "before",
+      "startMs": 10000,
+      "endMs": 10500
+    },
+    {
+      "text": "editing",
+      "startMs": 10500,
+      "endMs": 10800
+    },
+    {
+      "text": "a",
+      "startMs": 10800,
+      "endMs": 10900
+    },
+    {
+      "text": "single",
+      "startMs": 10900,
+      "endMs": 11550
+    },
+    {
+      "text": "file.",
+      "startMs": 11550,
+      "endMs": 12000
+    },
+    {
+      "text": "2.",
+      "startMs": 12000,
+      "endMs": 12690
+    },
+    {
+      "text": "Use",
+      "startMs": 12690,
+      "endMs": 12860
+    },
+    {
+      "text": "slash",
+      "startMs": 12860,
+      "endMs": 13080
+    },
+    {
+      "text": "effort,",
+      "startMs": 13080,
+      "endMs": 13670
+    },
+    {
+      "text": "or",
+      "startMs": 13670,
+      "endMs": 13840
+    },
+    {
+      "text": "shift",
+      "startMs": 13840,
+      "endMs": 14390
+    },
+    {
+      "text": "up",
+      "startMs": 14390,
+      "endMs": 14420
+    },
+    {
+      "text": "and",
+      "startMs": 14420,
+      "endMs": 14620
+    },
+    {
+      "text": "down",
+      "startMs": 14620,
+      "endMs": 14930
+    },
+    {
+      "text": "to",
+      "startMs": 14930,
+      "endMs": 15080
+    },
+    {
+      "text": "drop",
+      "startMs": 15080,
+      "endMs": 15380
+    },
+    {
+      "text": "to",
+      "startMs": 15380,
+      "endMs": 15770
+    },
+    {
+      "text": "low",
+      "startMs": 15770,
+      "endMs": 15800
+    },
+    {
+      "text": "for",
+      "startMs": 15800,
+      "endMs": 16000
+    },
+    {
+      "text": "quick",
+      "startMs": 16000,
+      "endMs": 16390
+    },
+    {
+      "text": "tweaks",
+      "startMs": 16390,
+      "endMs": 17000
+    },
+    {
+      "text": "and",
+      "startMs": 17000,
+      "endMs": 17370
+    },
+    {
+      "text": "scale",
+      "startMs": 17370,
+      "endMs": 18000
+    },
+    {
+      "text": "to",
+      "startMs": 18000,
+      "endMs": 18200
+    },
+    {
+      "text": "max",
+      "startMs": 18200,
+      "endMs": 18500
+    },
+    {
+      "text": "only",
+      "startMs": 18500,
+      "endMs": 18890
+    },
+    {
+      "text": "for",
+      "startMs": 18890,
+      "endMs": 19190
+    },
+    {
+      "text": "hard",
+      "startMs": 19190,
+      "endMs": 19390
+    },
+    {
+      "text": "bugs.",
+      "startMs": 19390,
+      "endMs": 20000
+    },
+    {
+      "text": "3.",
+      "startMs": 20000,
+      "endMs": 20520
+    },
+    {
+      "text": "Run",
+      "startMs": 20520,
+      "endMs": 20690
+    },
+    {
+      "text": "slash",
+      "startMs": 20690,
+      "endMs": 21080
+    },
+    {
+      "text": "rename",
+      "startMs": 21080,
+      "endMs": 21610
+    },
+    {
+      "text": "on",
+      "startMs": 21610,
+      "endMs": 21700
+    },
+    {
+      "text": "your",
+      "startMs": 21700,
+      "endMs": 22010
+    },
+    {
+      "text": "session",
+      "startMs": 22010,
+      "endMs": 22560
+    },
+    {
+      "text": "like",
+      "startMs": 22560,
+      "endMs": 22950
+    },
+    {
+      "text": "a",
+      "startMs": 22950,
+      "endMs": 23010
+    },
+    {
+      "text": "git",
+      "startMs": 23010,
+      "endMs": 23180
+    },
+    {
+      "text": "branch,",
+      "startMs": 23180,
+      "endMs": 23800
+    },
+    {
+      "text": "so",
+      "startMs": 23800,
+      "endMs": 23950
+    },
+    {
+      "text": "you",
+      "startMs": 23950,
+      "endMs": 24170
+    },
+    {
+      "text": "can",
+      "startMs": 24170,
+      "endMs": 24450
+    },
+    {
+      "text": "jump",
+      "startMs": 24450,
+      "endMs": 24720
+    },
+    {
+      "text": "back",
+      "startMs": 24720,
+      "endMs": 25030
+    },
+    {
+      "text": "anytime",
+      "startMs": 25030,
+      "endMs": 25580
+    },
+    {
+      "text": "with",
+      "startMs": 25580,
+      "endMs": 25870
+    },
+    {
+      "text": "Claude",
+      "startMs": 25870,
+      "endMs": 26350
+    },
+    {
+      "text": "Resume.",
+      "startMs": 26350,
+      "endMs": 27000
+    },
+    {
+      "text": "4.",
+      "startMs": 27230,
+      "endMs": 27460
+    },
+    {
+      "text": "Keep",
+      "startMs": 27460,
+      "endMs": 27760
+    },
+    {
+      "text": "Claude",
+      "startMs": 27760,
+      "endMs": 28220
+    },
+    {
+      "text": "MD",
+      "startMs": 28220,
+      "endMs": 28370
+    },
+    {
+      "text": "under",
+      "startMs": 28370,
+      "endMs": 28750
+    },
+    {
+      "text": "200",
+      "startMs": 28750,
+      "endMs": 29430
+    },
+    {
+      "text": "lines,",
+      "startMs": 29430,
+      "endMs": 29970
+    },
+    {
+      "text": "and",
+      "startMs": 29970,
+      "endMs": 30200
+    },
+    {
+      "text": "run",
+      "startMs": 30200,
+      "endMs": 30430
+    },
+    {
+      "text": "slash",
+      "startMs": 30430,
+      "endMs": 30810
+    },
+    {
+      "text": "compact",
+      "startMs": 30810,
+      "endMs": 31340
+    },
+    {
+      "text": "between",
+      "startMs": 31340,
+      "endMs": 31870
+    },
+    {
+      "text": "tasks",
+      "startMs": 31870,
+      "endMs": 32250
+    },
+    {
+      "text": "to",
+      "startMs": 32250,
+      "endMs": 32440
+    },
+    {
+      "text": "shrink",
+      "startMs": 32440,
+      "endMs": 32860
+    },
+    {
+      "text": "dead",
+      "startMs": 32860,
+      "endMs": 33140
+    },
+    {
+      "text": "context.",
+      "startMs": 33140,
+      "endMs": 34000
+    },
+    {
+      "text": "5.",
+      "startMs": 34000,
+      "endMs": 34490
+    },
+    {
+      "text": "Always",
+      "startMs": 34490,
+      "endMs": 34990
+    },
+    {
+      "text": "give",
+      "startMs": 34990,
+      "endMs": 35220
+    },
+    {
+      "text": "Claude",
+      "startMs": 35220,
+      "endMs": 35680
+    },
+    {
+      "text": "a",
+      "startMs": 35680,
+      "endMs": 35750
+    },
+    {
+      "text": "test",
+      "startMs": 35750,
+      "endMs": 36170
+    },
+    {
+      "text": "command",
+      "startMs": 36170,
+      "endMs": 36580
+    },
+    {
+      "text": "to",
+      "startMs": 36580,
+      "endMs": 36730
+    },
+    {
+      "text": "verify",
+      "startMs": 36730,
+      "endMs": 37200
+    },
+    {
+      "text": "its",
+      "startMs": 37200,
+      "endMs": 37420
+    },
+    {
+      "text": "own",
+      "startMs": 37420,
+      "endMs": 37640
+    },
+    {
+      "text": "work.",
+      "startMs": 37640,
+      "endMs": 38000
+    },
+    {
+      "text": "Pause",
+      "startMs": 38000,
+      "endMs": 38770
+    },
+    {
+      "text": "to",
+      "startMs": 38770,
+      "endMs": 38840
+    },
+    {
+      "text": "save",
+      "startMs": 38840,
+      "endMs": 39210
+    },
+    {
+      "text": "all",
+      "startMs": 39210,
+      "endMs": 39540
+    },
+    {
+      "text": "5,",
+      "startMs": 39540,
+      "endMs": 40090
+    },
+    {
+      "text": "and",
+      "startMs": 40090,
+      "endMs": 40430
+    },
+    {
+      "text": "follow",
+      "startMs": 40430,
+      "endMs": 41080
+    },
+    {
+      "text": "for",
+      "startMs": 41080,
+      "endMs": 41420
+    },
+    {
+      "text": "daily",
+      "startMs": 41420,
+      "endMs": 41960
+    },
+    {
+      "text": "AI",
+      "startMs": 41960,
+      "endMs": 42180
+    },
+    {
+      "text": "tips.",
+      "startMs": 42180,
+      "endMs": 43000
+    }
+  ],
+  "audioFile": "latest-claude-code-tips-2026.wav"
+}

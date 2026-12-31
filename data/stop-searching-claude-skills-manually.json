@@ -1,0 +1,461 @@
+{
+  "slug": "stop-searching-claude-skills-manually",
+  "hookBadge": "STOP searching skills manually",
+  "chaosTitle": "Browser · 23 Manual Tabs",
+  "chaosTag": "Wasting 45 min/week",
+  "messyTabs": [
+    "GitHub skills",
+    "Claude Docs",
+    "Reddit Claude",
+    "skills.sh",
+    "Awesome list",
+    "npm search",
+    "X search",
+    "YouTube tut",
+    "Discord",
+    "GH search",
+    "claude.ai",
+    "Stack Overflow",
+    "Hacker News",
+    "Manual install"
+  ],
+  "rawCsvRows": [
+    "Open GitHub, search 'claude skill'",
+    "Scroll 47 repos, check stars",
+    "Open README, copy install path",
+    "Guess folder name, drag to .claude",
+    "Restart Claude, test if it works",
+    "Repeat for next skill, hope no dupes",
+    "Bookmark everything, forget in 2 days"
+  ],
+  "stepLabel": "Step 1 · Open Terminal",
+  "actionBadge": "CLI",
+  "fileName": "Terminal · Skills CLI",
+  "actionSubtitle": "Ready to search in 1 second",
+  "promptBanner": "⏸ PAUSE TO SCREENSHOT",
+  "promptTitle": "Find + Install in 3 Steps",
+  "promptLines": [
+    "npx skills find pdf-export",
+    "npx skills info pdf-export",
+    "npx skills add pdf-export"
+  ],
+  "resultTitle": "Skill Installed & Ready",
+  "resultBadge": "Done in 8 seconds",
+  "resultRows": [
+    {
+      "label": "Search Time",
+      "value": "45 min → 8 sec",
+      "status": "alert"
+    },
+    {
+      "label": "Tabs Opened",
+      "value": "23 → 1 terminal",
+      "status": "warn"
+    },
+    {
+      "label": "Skill Found",
+      "value": "pdf-export · 4.9★",
+      "status": "ok"
+    },
+    {
+      "label": "Install Status",
+      "value": "Active in Claude",
+      "status": "ok"
+    }
+  ],
+  "ctaTitle": "Stop Googling Skills Forever",
+  "ctaSubtitle": "Subscribe for 1 daily shortcut",
+  "voiceoverScript": "Stop searching for Claude skills manually across GitHub, Reddit, and Discord. Pause here and screenshot this. Open your terminal and run npx skills find, then type what you need, like pdf-export. It instantly ranks real skills by installs and rating, no scrolling through forty-seven repos. Next, run npx skills info to preview exactly what it does. Then npx skills add and it's live in Claude in eight seconds. One terminal, zero tabs, every skill searchable. Save this before your next project.",
+  "youtube": {
+    "title": "Stop Searching Claude Skills Manually — 1 Terminal Trick #shorts",
+    "description": "Search and install Claude skills from one terminal — no more GitHub tab hunting.\n1) npx skills find [keyword]  2) npx skills info [name]  3) npx skills add [name]\n\n#ClaudeCode #ClaudeSkills #Claude #shorts",
+    "tags": [
+      "shorts",
+      "claude code",
+      "claude skills",
+      "claude",
+      "claude skills install",
+      "find claude skills",
+      "claude tips"
+    ]
+  },
+  "durationInSeconds": 24.23,
+  "captions": [
+    {
+      "text": "Stop",
+      "startMs": 230,
+      "endMs": 330
+    },
+    {
+      "text": "searching",
+      "startMs": 330,
+      "endMs": 750
+    },
+    {
+      "text": "for",
+      "startMs": 750,
+      "endMs": 920
+    },
+    {
+      "text": "Claude",
+      "startMs": 920,
+      "endMs": 1300
+    },
+    {
+      "text": "skills",
+      "startMs": 1300,
+      "endMs": 1670
+    },
+    {
+      "text": "manually",
+      "startMs": 1670,
+      "endMs": 2000
+    },
+    {
+      "text": "across",
+      "startMs": 2000,
+      "endMs": 2460
+    },
+    {
+      "text": "GitHub,",
+      "startMs": 2460,
+      "endMs": 3020
+    },
+    {
+      "text": "Reddit",
+      "startMs": 3020,
+      "endMs": 3380
+    },
+    {
+      "text": "and",
+      "startMs": 3380,
+      "endMs": 3550
+    },
+    {
+      "text": "Discord.",
+      "startMs": 3550,
+      "endMs": 4000
+    },
+    {
+      "text": "Pause",
+      "startMs": 4000,
+      "endMs": 4330
+    },
+    {
+      "text": "here",
+      "startMs": 4330,
+      "endMs": 4600
+    },
+    {
+      "text": "and",
+      "startMs": 4600,
+      "endMs": 4800
+    },
+    {
+      "text": "screenshot",
+      "startMs": 4800,
+      "endMs": 5480
+    },
+    {
+      "text": "this.",
+      "startMs": 5480,
+      "endMs": 6000
+    },
+    {
+      "text": "Open",
+      "startMs": 6000,
+      "endMs": 6250
+    },
+    {
+      "text": "your",
+      "startMs": 6250,
+      "endMs": 6510
+    },
+    {
+      "text": "terminal",
+      "startMs": 6510,
+      "endMs": 6990
+    },
+    {
+      "text": "and",
+      "startMs": 6990,
+      "endMs": 7170
+    },
+    {
+      "text": "run",
+      "startMs": 7170,
+      "endMs": 7350
+    },
+    {
+      "text": "in",
+      "startMs": 7350,
+      "endMs": 7470
+    },
+    {
+      "text": "PX",
+      "startMs": 7470,
+      "endMs": 7590
+    },
+    {
+      "text": "skills",
+      "startMs": 7590,
+      "endMs": 8000
+    },
+    {
+      "text": "find,",
+      "startMs": 8000,
+      "endMs": 8230
+    },
+    {
+      "text": "then",
+      "startMs": 8230,
+      "endMs": 8550
+    },
+    {
+      "text": "type",
+      "startMs": 8550,
+      "endMs": 8600
+    },
+    {
+      "text": "what",
+      "startMs": 8600,
+      "endMs": 8730
+    },
+    {
+      "text": "you",
+      "startMs": 8730,
+      "endMs": 8830
+    },
+    {
+      "text": "need",
+      "startMs": 8830,
+      "endMs": 9000
+    },
+    {
+      "text": "like",
+      "startMs": 9000,
+      "endMs": 9500
+    },
+    {
+      "text": "PDF",
+      "startMs": 9500,
+      "endMs": 9870
+    },
+    {
+      "text": "export.",
+      "startMs": 9870,
+      "endMs": 11000
+    },
+    {
+      "text": "It",
+      "startMs": 11000,
+      "endMs": 11080
+    },
+    {
+      "text": "instantly",
+      "startMs": 11080,
+      "endMs": 11510
+    },
+    {
+      "text": "ranks",
+      "startMs": 11510,
+      "endMs": 11670
+    },
+    {
+      "text": "real",
+      "startMs": 11670,
+      "endMs": 11840
+    },
+    {
+      "text": "skills",
+      "startMs": 11840,
+      "endMs": 12090
+    },
+    {
+      "text": "by",
+      "startMs": 12090,
+      "endMs": 12220
+    },
+    {
+      "text": "installs",
+      "startMs": 12220,
+      "endMs": 12510
+    },
+    {
+      "text": "and",
+      "startMs": 12510,
+      "endMs": 12630
+    },
+    {
+      "text": "rating,",
+      "startMs": 12630,
+      "endMs": 13000
+    },
+    {
+      "text": "no",
+      "startMs": 13000,
+      "endMs": 13210
+    },
+    {
+      "text": "scrolling",
+      "startMs": 13210,
+      "endMs": 14020
+    },
+    {
+      "text": "through",
+      "startMs": 14020,
+      "endMs": 14670
+    },
+    {
+      "text": "47",
+      "startMs": 14670,
+      "endMs": 15120
+    },
+    {
+      "text": "repos.",
+      "startMs": 15120,
+      "endMs": 16000
+    },
+    {
+      "text": "Next,",
+      "startMs": 16000,
+      "endMs": 16360
+    },
+    {
+      "text": "run",
+      "startMs": 16360,
+      "endMs": 16540
+    },
+    {
+      "text": "in",
+      "startMs": 16540,
+      "endMs": 16660
+    },
+    {
+      "text": "PX",
+      "startMs": 16660,
+      "endMs": 16800
+    },
+    {
+      "text": "skills",
+      "startMs": 16800,
+      "endMs": 17160
+    },
+    {
+      "text": "info",
+      "startMs": 17160,
+      "endMs": 17450
+    },
+    {
+      "text": "to",
+      "startMs": 17450,
+      "endMs": 17500
+    },
+    {
+      "text": "preview",
+      "startMs": 17500,
+      "endMs": 17920
+    },
+    {
+      "text": "exactly",
+      "startMs": 17920,
+      "endMs": 18390
+    },
+    {
+      "text": "what",
+      "startMs": 18390,
+      "endMs": 18570
+    },
+    {
+      "text": "it",
+      "startMs": 18570,
+      "endMs": 19000
+    },
+    {
+      "text": "does.",
+      "startMs": 19000,
+      "endMs": 19000
+    },
+    {
+      "text": "Then",
+      "startMs": 19000,
+      "endMs": 19240
+    },
+    {
+      "text": "in",
+      "startMs": 19240,
+      "endMs": 19380
+    },
+    {
+      "text": "PX",
+      "startMs": 19380,
+      "endMs": 19480
+    },
+    {
+      "text": "skills",
+      "startMs": 19480,
+      "endMs": 19850
+    },
+    {
+      "text": "add",
+      "startMs": 19850,
+      "endMs": 20030
+    },
+    {
+      "text": "and",
+      "startMs": 20030,
+      "endMs": 20210
+    },
+    {
+      "text": "it's",
+      "startMs": 20210,
+      "endMs": 20450
+    },
+    {
+      "text": "live",
+      "startMs": 20450,
+      "endMs": 20690
+    },
+    {
+      "text": "in",
+      "startMs": 20690,
+      "endMs": 20810
+    },
+    {
+      "text": "Claude",
+      "startMs": 20810,
+      "endMs": 21180
+    },
+    {
+      "text": "in",
+      "startMs": 21180,
+      "endMs": 21300
+    },
+    {
+      "text": "8",
+      "startMs": 21300,
+      "endMs": 21480
+    },
+    {
+      "text": "seconds.",
+      "startMs": 21480,
+      "endMs": 22000
+    },
+    {
+      "text": "1",
+      "startMs": 22000,
+      "endMs": 22420
+    },
+    {
+      "text": "Terminal",
+      "startMs": 22420,
+      "endMs": 23400
+    },
+    {
+      "text": "0.",
+      "startMs": 23400,
+      "endMs": 24000
+    }
+  ],
+  "audioFile": "stop-searching-claude-skills-manually.wav"
+}

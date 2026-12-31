@@ -1,0 +1,549 @@
+{
+  "slug": "ai-prompt-spreadsheet-hack",
+  "hookBadge": "STOP doing this manually",
+  "messyTabs": [
+    "Q4_Final.xlsx",
+    "Copy of Copy",
+    "Jira - 42",
+    "Slack (19)",
+    "Revenue_v8",
+    "Pivot_ERR",
+    "CSV Export",
+    "Docs (3)",
+    "Gmail (99+)",
+    "Sheet14",
+    "Budget_OLD",
+    "Sync Fail",
+    "Report_v2",
+    "Untitled"
+  ],
+  "rawCsvRows": [
+    "2026-10-01,US-EAST,$14,220.00,PENDING,ERR_NULL",
+    "2026-10-02,EU-WEST,$98,999.00,DUPLICATE,???",
+    ",APAC-01,$4,110.50,MISSING_DATE,CHECK",
+    "2026-10-04,US-WEST,-$12,400.00,ANOMALY,FLAG",
+    "2026-10-05,US-EAST,$15,012.00,OK,",
+    ",EU-NORTH,$8,450.00,MISSING_DATE,NULL",
+    "2026-10-07,US-EAST,$14,890.00,OK,"
+  ],
+  "fileName": "q4_sales_raw.csv",
+  "promptTitle": "The 3-Line Executive Prompt",
+  "promptLines": [
+    "Find the top 3 anomalies in this dataset.",
+    "Turn the summary into a 5-bullet executive brief.",
+    "Flag every row with missing or invalid dates."
+  ],
+  "resultTitle": "Clean Executive Report",
+  "resultBadge": "Done in 8.4 seconds",
+  "resultRows": [
+    {
+      "label": "Top Anomaly #1",
+      "value": "EU-WEST $98.9k duplicate",
+      "status": "alert"
+    },
+    {
+      "label": "Top Anomaly #2",
+      "value": "US-WEST -$12.4k refund spike",
+      "status": "alert"
+    },
+    {
+      "label": "Missing Dates",
+      "value": "14 rows auto-flagged",
+      "status": "warn"
+    },
+    {
+      "label": "Executive Brief",
+      "value": "5 bullets ready to paste",
+      "status": "ok"
+    },
+    {
+      "label": "Time Saved",
+      "value": "~20 mins every morning",
+      "status": "ok"
+    }
+  ],
+  "ctaTitle": "Save this prompt for Monday.",
+  "ctaSubtitle": "Subscribe for 1 daily AI shortcut",
+  "voiceoverScript": "If you're still copying and pasting into spreadsheets to summarize data, you're wasting about 20 minutes every single day. Instead of reading row by row, just upload the raw file and use this exact 3-line prompt. Tell it: First, find the top 3 anomalies. Second, turn the summary into a 5-bullet executive brief. Third, flag any missing dates. Boom, instant clean report in under 10 seconds. Save this prompt for Monday morning, and subscribe for one shortcut like this every day.",
+  "youtube": {
+    "title": "The 10-Second AI Prompt That Replaces Spreadsheet Busywork #shorts",
+    "description": "Stop spending 20 minutes summarizing raw tables manually. Pause to screenshot the 3-line prompt!\n\n#shorts #aitools #productivity #techhacks",
+    "tags": [
+      "shorts",
+      "aitools",
+      "productivity",
+      "spreadsheets",
+      "techhacks",
+      "promptengineering"
+    ]
+  },
+  "durationInSeconds": 23.93,
+  "captions": [
+    {
+      "text": "If",
+      "startMs": 100,
+      "endMs": 260
+    },
+    {
+      "text": "you",
+      "startMs": 260,
+      "endMs": 340
+    },
+    {
+      "text": "'re",
+      "startMs": 340,
+      "endMs": 420
+    },
+    {
+      "text": "still",
+      "startMs": 420,
+      "endMs": 700
+    },
+    {
+      "text": "copying",
+      "startMs": 700,
+      "endMs": 1060
+    },
+    {
+      "text": "and",
+      "startMs": 1060,
+      "endMs": 1310
+    },
+    {
+      "text": "past",
+      "startMs": 1310,
+      "endMs": 1430
+    },
+    {
+      "text": "ing",
+      "startMs": 1430,
+      "endMs": 1620
+    },
+    {
+      "text": "into",
+      "startMs": 1620,
+      "endMs": 1780
+    },
+    {
+      "text": "spread",
+      "startMs": 1780,
+      "endMs": 2020
+    },
+    {
+      "text": "sheets",
+      "startMs": 2020,
+      "endMs": 2280
+    },
+    {
+      "text": "to",
+      "startMs": 2280,
+      "endMs": 2440
+    },
+    {
+      "text": "summarize",
+      "startMs": 2440,
+      "endMs": 2870
+    },
+    {
+      "text": "data",
+      "startMs": 2870,
+      "endMs": 3440
+    },
+    {
+      "text": ",",
+      "startMs": 3440,
+      "endMs": 3460
+    },
+    {
+      "text": "you",
+      "startMs": 3460,
+      "endMs": 3480
+    },
+    {
+      "text": "'re",
+      "startMs": 3480,
+      "endMs": 3520
+    },
+    {
+      "text": "wasting",
+      "startMs": 3520,
+      "endMs": 3920
+    },
+    {
+      "text": "about",
+      "startMs": 3920,
+      "endMs": 4260
+    },
+    {
+      "text": "20",
+      "startMs": 4260,
+      "endMs": 4590
+    },
+    {
+      "text": "minutes",
+      "startMs": 4590,
+      "endMs": 5020
+    },
+    {
+      "text": "every",
+      "startMs": 5020,
+      "endMs": 5320
+    },
+    {
+      "text": "single",
+      "startMs": 5320,
+      "endMs": 5680
+    },
+    {
+      "text": "day",
+      "startMs": 5680,
+      "endMs": 6020
+    },
+    {
+      "text": ".",
+      "startMs": 6020,
+      "endMs": 6080
+    },
+    {
+      "text": "Instead",
+      "startMs": 6080,
+      "endMs": 6490
+    },
+    {
+      "text": "of",
+      "startMs": 6490,
+      "endMs": 6590
+    },
+    {
+      "text": "reading",
+      "startMs": 6590,
+      "endMs": 6990
+    },
+    {
+      "text": "row",
+      "startMs": 6990,
+      "endMs": 7160
+    },
+    {
+      "text": "by",
+      "startMs": 7160,
+      "endMs": 7270
+    },
+    {
+      "text": "row",
+      "startMs": 7270,
+      "endMs": 7440
+    },
+    {
+      "text": ",",
+      "startMs": 7440,
+      "endMs": 7550
+    },
+    {
+      "text": "just",
+      "startMs": 7550,
+      "endMs": 7780
+    },
+    {
+      "text": "upload",
+      "startMs": 7780,
+      "endMs": 8120
+    },
+    {
+      "text": "the",
+      "startMs": 8120,
+      "endMs": 8290
+    },
+    {
+      "text": "raw",
+      "startMs": 8290,
+      "endMs": 8460
+    },
+    {
+      "text": "file",
+      "startMs": 8460,
+      "endMs": 8690
+    },
+    {
+      "text": "and",
+      "startMs": 8690,
+      "endMs": 8860
+    },
+    {
+      "text": "use",
+      "startMs": 8860,
+      "endMs": 9030
+    },
+    {
+      "text": "this",
+      "startMs": 9030,
+      "endMs": 9260
+    },
+    {
+      "text": "exact",
+      "startMs": 9260,
+      "endMs": 9610
+    },
+    {
+      "text": "three",
+      "startMs": 9610,
+      "endMs": 9840
+    },
+    {
+      "text": "-",
+      "startMs": 9840,
+      "endMs": 9890
+    },
+    {
+      "text": "line",
+      "startMs": 9890,
+      "endMs": 10200
+    },
+    {
+      "text": "prompt",
+      "startMs": 10200,
+      "endMs": 10970
+    },
+    {
+      "text": ".",
+      "startMs": 10970,
+      "endMs": 11200
+    },
+    {
+      "text": "Tell",
+      "startMs": 11200,
+      "endMs": 11510
+    },
+    {
+      "text": "it",
+      "startMs": 11510,
+      "endMs": 11560
+    },
+    {
+      "text": ",",
+      "startMs": 11560,
+      "endMs": 11610
+    },
+    {
+      "text": "first",
+      "startMs": 11610,
+      "endMs": 11880
+    },
+    {
+      "text": "find",
+      "startMs": 11880,
+      "endMs": 12090
+    },
+    {
+      "text": "the",
+      "startMs": 12090,
+      "endMs": 12250
+    },
+    {
+      "text": "top",
+      "startMs": 12250,
+      "endMs": 12440
+    },
+    {
+      "text": "three",
+      "startMs": 12440,
+      "endMs": 12680
+    },
+    {
+      "text": "anomalies",
+      "startMs": 12680,
+      "endMs": 13130
+    },
+    {
+      "text": ",",
+      "startMs": 13130,
+      "endMs": 13500
+    },
+    {
+      "text": "second",
+      "startMs": 13500,
+      "endMs": 13580
+    },
+    {
+      "text": "turn",
+      "startMs": 13580,
+      "endMs": 13790
+    },
+    {
+      "text": "the",
+      "startMs": 13790,
+      "endMs": 13950
+    },
+    {
+      "text": "summary",
+      "startMs": 13950,
+      "endMs": 14330
+    },
+    {
+      "text": "into",
+      "startMs": 14330,
+      "endMs": 14570
+    },
+    {
+      "text": "a",
+      "startMs": 14570,
+      "endMs": 14590
+    },
+    {
+      "text": "five",
+      "startMs": 14590,
+      "endMs": 14800
+    },
+    {
+      "text": "-",
+      "startMs": 14800,
+      "endMs": 14850
+    },
+    {
+      "text": "bul",
+      "startMs": 14850,
+      "endMs": 15080
+    },
+    {
+      "text": "let",
+      "startMs": 15080,
+      "endMs": 15280
+    },
+    {
+      "text": "executive",
+      "startMs": 15280,
+      "endMs": 15900
+    },
+    {
+      "text": "brief",
+      "startMs": 15900,
+      "endMs": 16070
+    },
+    {
+      "text": ",",
+      "startMs": 16070,
+      "endMs": 16590
+    },
+    {
+      "text": "third",
+      "startMs": 16590,
+      "endMs": 16660
+    },
+    {
+      "text": "flag",
+      "startMs": 16660,
+      "endMs": 16990
+    },
+    {
+      "text": "any",
+      "startMs": 16990,
+      "endMs": 17110
+    },
+    {
+      "text": "missing",
+      "startMs": 17110,
+      "endMs": 17550
+    },
+    {
+      "text": "dates",
+      "startMs": 17550,
+      "endMs": 17950
+    },
+    {
+      "text": ",",
+      "startMs": 17950,
+      "endMs": 18290
+    },
+    {
+      "text": "boom",
+      "startMs": 18290,
+      "endMs": 18390
+    },
+    {
+      "text": "instant",
+      "startMs": 18390,
+      "endMs": 18740
+    },
+    {
+      "text": "clean",
+      "startMs": 18740,
+      "endMs": 19170
+    },
+    {
+      "text": "report",
+      "startMs": 19170,
+      "endMs": 19570
+    },
+    {
+      "text": "in",
+      "startMs": 19570,
+      "endMs": 19600
+    },
+    {
+      "text": "under",
+      "startMs": 19600,
+      "endMs": 20000
+    },
+    {
+      "text": "10",
+      "startMs": 20000,
+      "endMs": 20360
+    },
+    {
+      "text": "seconds",
+      "startMs": 20360,
+      "endMs": 21110
+    },
+    {
+      "text": ".",
+      "startMs": 21110,
+      "endMs": 21240
+    },
+    {
+      "text": "Save",
+      "startMs": 21240,
+      "endMs": 21510
+    },
+    {
+      "text": "this",
+      "startMs": 21510,
+      "endMs": 21580
+    },
+    {
+      "text": "prompt",
+      "startMs": 21580,
+      "endMs": 21840
+    },
+    {
+      "text": "for",
+      "startMs": 21840,
+      "endMs": 21970
+    },
+    {
+      "text": "Monday",
+      "startMs": 21970,
+      "endMs": 22230
+    },
+    {
+      "text": "morning",
+      "startMs": 22230,
+      "endMs": 22540
+    },
+    {
+      "text": "and",
+      "startMs": 22540,
+      "endMs": 22670
+    },
+    {
+      "text": "subscribe",
+      "startMs": 22670,
+      "endMs": 23120
+    },
+    {
+      "text": ".",
+      "startMs": 23120,
+      "endMs": 23120
+    }
+  ],
+  "audioFile": "ai-prompt-spreadsheet-hack.wav"
+}

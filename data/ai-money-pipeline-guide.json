@@ -1,0 +1,2776 @@
+{
+  "slug": "ai-money-pipeline-guide",
+  "composition": "AiMoneyPipelineVideo",
+  "lang": "en",
+  "style": "neobrutalist",
+  "showCaptions": true,
+  "brandHandle": "@Aawadallah",
+  "brandBadge": "A",
+  "hookBadge": "AI INCOME + PIPELINE DEEP DIVE",
+  "messyTabs": [],
+  "rawCsvRows": [],
+  "fileName": "shorts-pipeline",
+  "promptTitle": "How to Earn Money With AI",
+  "promptLines": [
+    "Build a repeatable AI content & automation system",
+    "Run research, script, voice, captions & render locally",
+    "Validate every frame before uploading privately to YouTube"
+  ],
+  "resultTitle": "Full Automated YouTube Pipeline",
+  "resultBadge": "1920x1080 \u00b7 30fps \u00b7 100% Local",
+  "resultRows": [
+    {
+      "label": "0 \u00b7 Research",
+      "value": "Gemini / Serper / GitHub / HN / Wiki",
+      "status": "ok"
+    },
+    {
+      "label": "1 \u00b7 Plan",
+      "value": "LM Studio (Gemma 4) or Gemini -> JSON",
+      "status": "ok"
+    },
+    {
+      "label": "2 \u00b7 Voice",
+      "value": "Kokoro-82M (local CPU) + Edge/Gemini AR",
+      "status": "ok"
+    },
+    {
+      "label": "3 \u00b7 Captions",
+      "value": "Whisper.cpp word-level timestamps",
+      "status": "ok"
+    },
+    {
+      "label": "4 \u00b7 Render",
+      "value": "Remotion React -> H.264 MP4",
+      "status": "ok"
+    },
+    {
+      "label": "5 \u00b7 Upload",
+      "value": "YouTube Data API v3 (private default)",
+      "status": "warn"
+    }
+  ],
+  "ctaTitle": "Automate 80%. Craft the 20%.",
+  "ctaSubtitle": "Subscribe to @Aawadallah for AI engineering builds",
+  "voiceoverScript": "Everyone talks about making money with AI, yet most people just spam low-effort clips and wonder why nobody watches. Real AI income comes from owning a repeatable production system. In this video, I will show you four proven ways to earn, and break down the exact automated YouTube pipeline running on this machine. First, the four realistic ways to turn AI into income. One: YouTube content channels. Pair consistent videos with AdSense, sponsorships, and smart topic selection, where long-form tech tutorials earn far higher ad rates per thousand views than Shorts alone. Two: client automation. Businesses will happily pay retainers to automate their weekly videos, onboarding explainers, and social clips. Three: digital products. Package reusable templates, motion components, and workflows and sell them once, deliver forever. Four: affiliates and lead generation. Review tools you actually use and guide viewers into your newsletter or services. Now let's look under the hood at the exact six-stage pipeline inside this repository. It runs locally on Apple Silicon with zero monthly GPU bills. Stage zero handles research. Stage one writes the storyboard JSON. Stage two synthesizes the voiceover. Stage three extracts word-level captions. Stage four renders motion graphics in React with Remotion. And stage five uploads safely to YouTube as a private draft. Everything starts with accuracy. Stage zero checks live web sources, supporting Gemini Google Search, Serper, or a zero-key fallback across GitHub READMEs, Hacker News, and Wikipedia, so the script never invents fake commands. Next, stage one feeds those facts into a local model in LM Studio, like Gemma four, or Gemini, outputting one clean JSON file containing every visual scene, the spoken script, and YouTube metadata. Once the script is locked, stage two brings it to life using Kokoro eighty-two M running locally on CPU, splitting long scripts into twenty-two-word chunks with short pauses so nothing ever gets cut off, plus Edge Neural or Gemini TTS for Arabic. Then stage three feeds that audio through local Whisper C P P to merge subword tokens into exact millisecond timestamps, powering tight, kinetic captions that highlight every spoken word on beat. Here is where the magic happens. Instead of dragging clips in a manual editor, stage four uses Remotion to turn React components and TypeScript directly into thirty frames-per-second H two sixty-four video. Every spring animation, chart, terminal demo, and caption is pure code. That means you get reusable templates, locked-in branding, batch rendering, and seamless switching between vertical Shorts and full sixteen-by-nine widescreen. Finally, stage five connects directly to the YouTube Data API v three using one-time OAuth two credentials with automatic token refresh. It attaches your title, description, tags, and Science and Tech category automatically, but crucially, it defaults to private. Never auto-publish blindly. Always validate facts, audio levels, caption sync, and every visual frame before flipping a video from private to public. Here is the simple playbook to start this week. Pick one focused niche where you already solve real problems. Automate the boring eighty percent with a pipeline like this, and put your human energy into stronger ideas, sharper storytelling, and quality checks. Publish consistently, stack products or client services on top, and hit subscribe for the next build.",
+  "youtube": {
+    "title": "How to Earn Money With AI (My Full Automated YouTube Pipeline Explained)",
+    "description": "Most people spam low-effort AI clips and get zero views. Real AI income comes from owning a repeatable system.\n\nIn this video, I break down 4 realistic ways to earn money with AI and walk through the exact 6-stage local YouTube pipeline in this repo \u2014 from live research and LLM storyboarding to Kokoro-82M voiceover, Whisper.cpp word timestamps, Remotion React motion graphics, and safe YouTube Data API v3 uploads (private by default).\n\nSource Code & Full Setup Guide: https://github.com/Aawadallah/shorts-pipeline\n\nChapters:\n0:00 Intro & Why Systems Win\n0:20 4 Ways to Earn With AI\n1:03 6-Stage Pipeline Map\n1:33 Research & JSON Plan\n2:02 Kokoro Voice & Whisper\n2:31 Remotion React Render\n2:59 YouTube API Safety Gate\n3:28 Action Plan & Flywheel\n\n#AI #YouTubeAutomation #Remotion #LocalAI #DeveloperProductivity",
+    "tags": [
+      "earn money with ai",
+      "ai youtube automation",
+      "remotion",
+      "kokoro tts",
+      "whisper cpp",
+      "local ai",
+      "lm studio",
+      "gemma 4",
+      "youtube data api",
+      "content automation",
+      "developer productivity"
+    ]
+  },
+  "durationInSeconds": 230.65,
+  "captions": [
+    {
+      "text": "Everyone",
+      "startMs": 290,
+      "endMs": 570
+    },
+    {
+      "text": "talks",
+      "startMs": 570,
+      "endMs": 960
+    },
+    {
+      "text": "about",
+      "startMs": 960,
+      "endMs": 1270
+    },
+    {
+      "text": "making",
+      "startMs": 1270,
+      "endMs": 1690
+    },
+    {
+      "text": "money",
+      "startMs": 1690,
+      "endMs": 2040
+    },
+    {
+      "text": "with",
+      "startMs": 2040,
+      "endMs": 2310
+    },
+    {
+      "text": "AI,",
+      "startMs": 2310,
+      "endMs": 2860
+    },
+    {
+      "text": "yet",
+      "startMs": 2860,
+      "endMs": 3000
+    },
+    {
+      "text": "most",
+      "startMs": 3000,
+      "endMs": 3270
+    },
+    {
+      "text": "people",
+      "startMs": 3270,
+      "endMs": 3500
+    },
+    {
+      "text": "just",
+      "startMs": 3500,
+      "endMs": 3750
+    },
+    {
+      "text": "spam",
+      "startMs": 3750,
+      "endMs": 4000
+    },
+    {
+      "text": "low",
+      "startMs": 4000,
+      "endMs": 4320
+    },
+    {
+      "text": "effort",
+      "startMs": 4320,
+      "endMs": 4700
+    },
+    {
+      "text": "clips",
+      "startMs": 4700,
+      "endMs": 5240
+    },
+    {
+      "text": "and",
+      "startMs": 5240,
+      "endMs": 5550
+    },
+    {
+      "text": "wonder",
+      "startMs": 5550,
+      "endMs": 6170
+    },
+    {
+      "text": "why",
+      "startMs": 6170,
+      "endMs": 6470
+    },
+    {
+      "text": "nobody",
+      "startMs": 6470,
+      "endMs": 7820
+    },
+    {
+      "text": "watches.",
+      "startMs": 7820,
+      "endMs": 8160
+    },
+    {
+      "text": "Real",
+      "startMs": 8160,
+      "endMs": 8500
+    },
+    {
+      "text": "AI",
+      "startMs": 8500,
+      "endMs": 8670
+    },
+    {
+      "text": "income",
+      "startMs": 8670,
+      "endMs": 9180
+    },
+    {
+      "text": "comes",
+      "startMs": 9180,
+      "endMs": 9600
+    },
+    {
+      "text": "from",
+      "startMs": 9600,
+      "endMs": 9940
+    },
+    {
+      "text": "owning",
+      "startMs": 9940,
+      "endMs": 10450
+    },
+    {
+      "text": "a",
+      "startMs": 10450,
+      "endMs": 10530
+    },
+    {
+      "text": "repeatable",
+      "startMs": 10530,
+      "endMs": 11380
+    },
+    {
+      "text": "production",
+      "startMs": 11380,
+      "endMs": 12690
+    },
+    {
+      "text": "system.",
+      "startMs": 12690,
+      "endMs": 12760
+    },
+    {
+      "text": "In",
+      "startMs": 12760,
+      "endMs": 12900
+    },
+    {
+      "text": "this",
+      "startMs": 12900,
+      "endMs": 13180
+    },
+    {
+      "text": "video,",
+      "startMs": 13180,
+      "endMs": 13690
+    },
+    {
+      "text": "I",
+      "startMs": 13690,
+      "endMs": 13740
+    },
+    {
+      "text": "will",
+      "startMs": 13740,
+      "endMs": 14020
+    },
+    {
+      "text": "show",
+      "startMs": 14020,
+      "endMs": 14300
+    },
+    {
+      "text": "you",
+      "startMs": 14300,
+      "endMs": 14590
+    },
+    {
+      "text": "four",
+      "startMs": 14590,
+      "endMs": 14790
+    },
+    {
+      "text": "proven",
+      "startMs": 14790,
+      "endMs": 15240
+    },
+    {
+      "text": "ways",
+      "startMs": 15240,
+      "endMs": 15500
+    },
+    {
+      "text": "to",
+      "startMs": 15500,
+      "endMs": 16000
+    },
+    {
+      "text": "earn",
+      "startMs": 16000,
+      "endMs": 16050
+    },
+    {
+      "text": "and",
+      "startMs": 16050,
+      "endMs": 16190
+    },
+    {
+      "text": "break",
+      "startMs": 16190,
+      "endMs": 16480
+    },
+    {
+      "text": "down",
+      "startMs": 16480,
+      "endMs": 16720
+    },
+    {
+      "text": "the",
+      "startMs": 16720,
+      "endMs": 16900
+    },
+    {
+      "text": "exact",
+      "startMs": 16900,
+      "endMs": 17320
+    },
+    {
+      "text": "automated",
+      "startMs": 17320,
+      "endMs": 17760
+    },
+    {
+      "text": "YouTube",
+      "startMs": 17760,
+      "endMs": 18380
+    },
+    {
+      "text": "pipeline",
+      "startMs": 18380,
+      "endMs": 18980
+    },
+    {
+      "text": "running",
+      "startMs": 18980,
+      "endMs": 19550
+    },
+    {
+      "text": "on",
+      "startMs": 19550,
+      "endMs": 19710
+    },
+    {
+      "text": "this",
+      "startMs": 19710,
+      "endMs": 20600
+    },
+    {
+      "text": "machine.",
+      "startMs": 20600,
+      "endMs": 20880
+    },
+    {
+      "text": "First,",
+      "startMs": 20880,
+      "endMs": 21420
+    },
+    {
+      "text": "the",
+      "startMs": 21420,
+      "endMs": 21660
+    },
+    {
+      "text": "four",
+      "startMs": 21660,
+      "endMs": 21980
+    },
+    {
+      "text": "realistic",
+      "startMs": 21980,
+      "endMs": 22690
+    },
+    {
+      "text": "ways",
+      "startMs": 22690,
+      "endMs": 23010
+    },
+    {
+      "text": "to",
+      "startMs": 23010,
+      "endMs": 23170
+    },
+    {
+      "text": "turn",
+      "startMs": 23170,
+      "endMs": 23490
+    },
+    {
+      "text": "AI",
+      "startMs": 23490,
+      "endMs": 23650
+    },
+    {
+      "text": "into",
+      "startMs": 23650,
+      "endMs": 23970
+    },
+    {
+      "text": "income,",
+      "startMs": 23970,
+      "endMs": 24640
+    },
+    {
+      "text": "one,",
+      "startMs": 24640,
+      "endMs": 25140
+    },
+    {
+      "text": "YouTube",
+      "startMs": 25140,
+      "endMs": 25850
+    },
+    {
+      "text": "content",
+      "startMs": 25850,
+      "endMs": 27380
+    },
+    {
+      "text": "channels.",
+      "startMs": 27380,
+      "endMs": 27720
+    },
+    {
+      "text": "There",
+      "startMs": 27720,
+      "endMs": 28040
+    },
+    {
+      "text": "are",
+      "startMs": 28040,
+      "endMs": 28230
+    },
+    {
+      "text": "consistent",
+      "startMs": 28230,
+      "endMs": 28890
+    },
+    {
+      "text": "videos",
+      "startMs": 28890,
+      "endMs": 29270
+    },
+    {
+      "text": "with",
+      "startMs": 29270,
+      "endMs": 29660
+    },
+    {
+      "text": "AdSense,",
+      "startMs": 29660,
+      "endMs": 30120
+    },
+    {
+      "text": "sponsorships,",
+      "startMs": 30120,
+      "endMs": 31020
+    },
+    {
+      "text": "and",
+      "startMs": 31020,
+      "endMs": 31210
+    },
+    {
+      "text": "smart",
+      "startMs": 31210,
+      "endMs": 31530
+    },
+    {
+      "text": "topic",
+      "startMs": 31530,
+      "endMs": 31860
+    },
+    {
+      "text": "selection,",
+      "startMs": 31860,
+      "endMs": 32600
+    },
+    {
+      "text": "where",
+      "startMs": 32600,
+      "endMs": 32600
+    },
+    {
+      "text": "long-form",
+      "startMs": 32600,
+      "endMs": 33200
+    },
+    {
+      "text": "tech",
+      "startMs": 33200,
+      "endMs": 33470
+    },
+    {
+      "text": "tutorials",
+      "startMs": 33470,
+      "endMs": 34080
+    },
+    {
+      "text": "earn",
+      "startMs": 34080,
+      "endMs": 34350
+    },
+    {
+      "text": "far",
+      "startMs": 34350,
+      "endMs": 34550
+    },
+    {
+      "text": "higher",
+      "startMs": 34550,
+      "endMs": 34950
+    },
+    {
+      "text": "ad",
+      "startMs": 34950,
+      "endMs": 35080
+    },
+    {
+      "text": "rates",
+      "startMs": 35080,
+      "endMs": 35410
+    },
+    {
+      "text": "per",
+      "startMs": 35410,
+      "endMs": 35670
+    },
+    {
+      "text": "thousand",
+      "startMs": 35670,
+      "endMs": 36150
+    },
+    {
+      "text": "views",
+      "startMs": 36150,
+      "endMs": 36480
+    },
+    {
+      "text": "than",
+      "startMs": 36480,
+      "endMs": 36750
+    },
+    {
+      "text": "Shorts",
+      "startMs": 36750,
+      "endMs": 37220
+    },
+    {
+      "text": "alone.",
+      "startMs": 37220,
+      "endMs": 38840
+    },
+    {
+      "text": "Two,",
+      "startMs": 38840,
+      "endMs": 39290
+    },
+    {
+      "text": "client",
+      "startMs": 39290,
+      "endMs": 39840
+    },
+    {
+      "text": "automation.",
+      "startMs": 39840,
+      "endMs": 41040
+    },
+    {
+      "text": "Businesses",
+      "startMs": 41040,
+      "endMs": 41510
+    },
+    {
+      "text": "will",
+      "startMs": 41510,
+      "endMs": 41700
+    },
+    {
+      "text": "happily",
+      "startMs": 41700,
+      "endMs": 42050
+    },
+    {
+      "text": "pay",
+      "startMs": 42050,
+      "endMs": 42170
+    },
+    {
+      "text": "retainers",
+      "startMs": 42170,
+      "endMs": 42600
+    },
+    {
+      "text": "to",
+      "startMs": 42600,
+      "endMs": 42690
+    },
+    {
+      "text": "automate",
+      "startMs": 42690,
+      "endMs": 43070
+    },
+    {
+      "text": "their",
+      "startMs": 43070,
+      "endMs": 43330
+    },
+    {
+      "text": "weekly",
+      "startMs": 43330,
+      "endMs": 43600
+    },
+    {
+      "text": "videos",
+      "startMs": 43600,
+      "endMs": 43930
+    },
+    {
+      "text": "onboarding",
+      "startMs": 43930,
+      "endMs": 44440
+    },
+    {
+      "text": "explainers",
+      "startMs": 44440,
+      "endMs": 45080
+    },
+    {
+      "text": "and",
+      "startMs": 45080,
+      "endMs": 45340
+    },
+    {
+      "text": "social",
+      "startMs": 45340,
+      "endMs": 45870
+    },
+    {
+      "text": "clips.",
+      "startMs": 45870,
+      "endMs": 46600
+    },
+    {
+      "text": "Three,",
+      "startMs": 46600,
+      "endMs": 47390
+    },
+    {
+      "text": "digital",
+      "startMs": 47390,
+      "endMs": 49120
+    },
+    {
+      "text": "products.",
+      "startMs": 49120,
+      "endMs": 49240
+    },
+    {
+      "text": "Package",
+      "startMs": 49240,
+      "endMs": 49630
+    },
+    {
+      "text": "reusable",
+      "startMs": 49630,
+      "endMs": 50120
+    },
+    {
+      "text": "templates,",
+      "startMs": 50120,
+      "endMs": 50700
+    },
+    {
+      "text": "motion",
+      "startMs": 50700,
+      "endMs": 51040
+    },
+    {
+      "text": "components,",
+      "startMs": 51040,
+      "endMs": 51710
+    },
+    {
+      "text": "and",
+      "startMs": 51710,
+      "endMs": 51910
+    },
+    {
+      "text": "workflows",
+      "startMs": 51910,
+      "endMs": 52380
+    },
+    {
+      "text": "and",
+      "startMs": 52380,
+      "endMs": 52550
+    },
+    {
+      "text": "sell",
+      "startMs": 52550,
+      "endMs": 52770
+    },
+    {
+      "text": "them",
+      "startMs": 52770,
+      "endMs": 52990
+    },
+    {
+      "text": "once,",
+      "startMs": 52990,
+      "endMs": 53320
+    },
+    {
+      "text": "deliver",
+      "startMs": 53320,
+      "endMs": 53800
+    },
+    {
+      "text": "forever.",
+      "startMs": 53800,
+      "endMs": 54800
+    },
+    {
+      "text": "More",
+      "startMs": 54800,
+      "endMs": 55200
+    },
+    {
+      "text": "affiliates",
+      "startMs": 55200,
+      "endMs": 56240
+    },
+    {
+      "text": "and",
+      "startMs": 56240,
+      "endMs": 56510
+    },
+    {
+      "text": "lead",
+      "startMs": 56510,
+      "endMs": 57960
+    },
+    {
+      "text": "generation.",
+      "startMs": 57960,
+      "endMs": 58120
+    },
+    {
+      "text": "Review",
+      "startMs": 58120,
+      "endMs": 58760
+    },
+    {
+      "text": "tools",
+      "startMs": 58760,
+      "endMs": 58940
+    },
+    {
+      "text": "you",
+      "startMs": 58940,
+      "endMs": 59160
+    },
+    {
+      "text": "actually",
+      "startMs": 59160,
+      "endMs": 59760
+    },
+    {
+      "text": "use",
+      "startMs": 59760,
+      "endMs": 59980
+    },
+    {
+      "text": "and",
+      "startMs": 59980,
+      "endMs": 60200
+    },
+    {
+      "text": "guide",
+      "startMs": 60200,
+      "endMs": 60590
+    },
+    {
+      "text": "viewers",
+      "startMs": 60590,
+      "endMs": 61100
+    },
+    {
+      "text": "into",
+      "startMs": 61100,
+      "endMs": 61500
+    },
+    {
+      "text": "your",
+      "startMs": 61500,
+      "endMs": 61690
+    },
+    {
+      "text": "newsletter",
+      "startMs": 61690,
+      "endMs": 62430
+    },
+    {
+      "text": "or",
+      "startMs": 62430,
+      "endMs": 62590
+    },
+    {
+      "text": "services.",
+      "startMs": 62590,
+      "endMs": 63480
+    },
+    {
+      "text": "Now",
+      "startMs": 63480,
+      "endMs": 63720
+    },
+    {
+      "text": "let's",
+      "startMs": 63720,
+      "endMs": 64110
+    },
+    {
+      "text": "look",
+      "startMs": 64110,
+      "endMs": 64430
+    },
+    {
+      "text": "under",
+      "startMs": 64430,
+      "endMs": 64830
+    },
+    {
+      "text": "the",
+      "startMs": 64830,
+      "endMs": 65070
+    },
+    {
+      "text": "hood",
+      "startMs": 65070,
+      "endMs": 65390
+    },
+    {
+      "text": "at",
+      "startMs": 65390,
+      "endMs": 65570
+    },
+    {
+      "text": "the",
+      "startMs": 65570,
+      "endMs": 65790
+    },
+    {
+      "text": "exact",
+      "startMs": 65790,
+      "endMs": 66190
+    },
+    {
+      "text": "six-stage",
+      "startMs": 66190,
+      "endMs": 66890
+    },
+    {
+      "text": "pipeline",
+      "startMs": 66890,
+      "endMs": 67520
+    },
+    {
+      "text": "inside",
+      "startMs": 67520,
+      "endMs": 67990
+    },
+    {
+      "text": "this",
+      "startMs": 67990,
+      "endMs": 69100
+    },
+    {
+      "text": "repository.",
+      "startMs": 69100,
+      "endMs": 69400
+    },
+    {
+      "text": "It",
+      "startMs": 69400,
+      "endMs": 69560
+    },
+    {
+      "text": "runs",
+      "startMs": 69560,
+      "endMs": 69880
+    },
+    {
+      "text": "locally",
+      "startMs": 69880,
+      "endMs": 70500
+    },
+    {
+      "text": "on",
+      "startMs": 70500,
+      "endMs": 70610
+    },
+    {
+      "text": "Apple",
+      "startMs": 70610,
+      "endMs": 71000
+    },
+    {
+      "text": "Silicon",
+      "startMs": 71000,
+      "endMs": 71560
+    },
+    {
+      "text": "with",
+      "startMs": 71560,
+      "endMs": 71970
+    },
+    {
+      "text": "zero",
+      "startMs": 71970,
+      "endMs": 72200
+    },
+    {
+      "text": "monthly",
+      "startMs": 72200,
+      "endMs": 72760
+    },
+    {
+      "text": "GPU",
+      "startMs": 72760,
+      "endMs": 73400
+    },
+    {
+      "text": "bills.",
+      "startMs": 73400,
+      "endMs": 73680
+    },
+    {
+      "text": "Stage",
+      "startMs": 73680,
+      "endMs": 74090
+    },
+    {
+      "text": "zero",
+      "startMs": 74090,
+      "endMs": 74420
+    },
+    {
+      "text": "handles",
+      "startMs": 74420,
+      "endMs": 75000
+    },
+    {
+      "text": "research.",
+      "startMs": 75000,
+      "endMs": 75920
+    },
+    {
+      "text": "Stage",
+      "startMs": 75920,
+      "endMs": 76420
+    },
+    {
+      "text": "one",
+      "startMs": 76420,
+      "endMs": 76720
+    },
+    {
+      "text": "writes",
+      "startMs": 76720,
+      "endMs": 77310
+    },
+    {
+      "text": "the",
+      "startMs": 77310,
+      "endMs": 77610
+    },
+    {
+      "text": "storyboard",
+      "startMs": 77610,
+      "endMs": 79000
+    },
+    {
+      "text": "JSON.",
+      "startMs": 79000,
+      "endMs": 79320
+    },
+    {
+      "text": "Stage",
+      "startMs": 79320,
+      "endMs": 79690
+    },
+    {
+      "text": "two",
+      "startMs": 79690,
+      "endMs": 79910
+    },
+    {
+      "text": "synthesizes",
+      "startMs": 79910,
+      "endMs": 80710
+    },
+    {
+      "text": "the",
+      "startMs": 80710,
+      "endMs": 80930
+    },
+    {
+      "text": "voiceover.",
+      "startMs": 80930,
+      "endMs": 81840
+    },
+    {
+      "text": "Stage",
+      "startMs": 81840,
+      "endMs": 82230
+    },
+    {
+      "text": "three",
+      "startMs": 82230,
+      "endMs": 82670
+    },
+    {
+      "text": "extracts",
+      "startMs": 82670,
+      "endMs": 83240
+    },
+    {
+      "text": "word-level",
+      "startMs": 83240,
+      "endMs": 84000
+    },
+    {
+      "text": "captions.",
+      "startMs": 84000,
+      "endMs": 84880
+    },
+    {
+      "text": "Stage",
+      "startMs": 84880,
+      "endMs": 85270
+    },
+    {
+      "text": "four",
+      "startMs": 85270,
+      "endMs": 85580
+    },
+    {
+      "text": "renders",
+      "startMs": 85580,
+      "endMs": 86110
+    },
+    {
+      "text": "motion",
+      "startMs": 86110,
+      "endMs": 86580
+    },
+    {
+      "text": "graphics",
+      "startMs": 86580,
+      "endMs": 87210
+    },
+    {
+      "text": "and",
+      "startMs": 87210,
+      "endMs": 87440
+    },
+    {
+      "text": "React",
+      "startMs": 87440,
+      "endMs": 87820
+    },
+    {
+      "text": "with",
+      "startMs": 87820,
+      "endMs": 88100
+    },
+    {
+      "text": "Remotion.",
+      "startMs": 88100,
+      "endMs": 89040
+    },
+    {
+      "text": "And",
+      "startMs": 89040,
+      "endMs": 89270
+    },
+    {
+      "text": "stage",
+      "startMs": 89270,
+      "endMs": 89660
+    },
+    {
+      "text": "five",
+      "startMs": 89660,
+      "endMs": 89970
+    },
+    {
+      "text": "uploads",
+      "startMs": 89970,
+      "endMs": 90510
+    },
+    {
+      "text": "safely",
+      "startMs": 90510,
+      "endMs": 90980
+    },
+    {
+      "text": "to",
+      "startMs": 90980,
+      "endMs": 91140
+    },
+    {
+      "text": "YouTube",
+      "startMs": 91140,
+      "endMs": 91680
+    },
+    {
+      "text": "as",
+      "startMs": 91680,
+      "endMs": 91830
+    },
+    {
+      "text": "a",
+      "startMs": 91830,
+      "endMs": 91900
+    },
+    {
+      "text": "private",
+      "startMs": 91900,
+      "endMs": 92840
+    },
+    {
+      "text": "draft.",
+      "startMs": 92840,
+      "endMs": 93160
+    },
+    {
+      "text": "Everything",
+      "startMs": 93160,
+      "endMs": 93980
+    },
+    {
+      "text": "starts",
+      "startMs": 93980,
+      "endMs": 94750
+    },
+    {
+      "text": "with",
+      "startMs": 94750,
+      "endMs": 95380
+    },
+    {
+      "text": "accuracy.",
+      "startMs": 95380,
+      "endMs": 95640
+    },
+    {
+      "text": "Stage",
+      "startMs": 95640,
+      "endMs": 95980
+    },
+    {
+      "text": "zero",
+      "startMs": 95980,
+      "endMs": 96250
+    },
+    {
+      "text": "checks",
+      "startMs": 96250,
+      "endMs": 96660
+    },
+    {
+      "text": "live",
+      "startMs": 96660,
+      "endMs": 96930
+    },
+    {
+      "text": "web",
+      "startMs": 96930,
+      "endMs": 97130
+    },
+    {
+      "text": "sources,",
+      "startMs": 97130,
+      "endMs": 97810
+    },
+    {
+      "text": "supporting",
+      "startMs": 97810,
+      "endMs": 98410
+    },
+    {
+      "text": "Gemini",
+      "startMs": 98410,
+      "endMs": 98820
+    },
+    {
+      "text": "Google",
+      "startMs": 98820,
+      "endMs": 99230
+    },
+    {
+      "text": "Search,",
+      "startMs": 99230,
+      "endMs": 99770
+    },
+    {
+      "text": "Serper,",
+      "startMs": 99770,
+      "endMs": 100410
+    },
+    {
+      "text": "or",
+      "startMs": 100410,
+      "endMs": 100430
+    },
+    {
+      "text": "a",
+      "startMs": 100430,
+      "endMs": 100490
+    },
+    {
+      "text": "zero-key",
+      "startMs": 100490,
+      "endMs": 101120
+    },
+    {
+      "text": "fallback",
+      "startMs": 101120,
+      "endMs": 101640
+    },
+    {
+      "text": "across",
+      "startMs": 101640,
+      "endMs": 102030
+    },
+    {
+      "text": "GitHub",
+      "startMs": 102030,
+      "endMs": 102420
+    },
+    {
+      "text": "READMEs,",
+      "startMs": 102420,
+      "endMs": 102940
+    },
+    {
+      "text": "Hacker",
+      "startMs": 102940,
+      "endMs": 103380
+    },
+    {
+      "text": "News,",
+      "startMs": 103380,
+      "endMs": 103720
+    },
+    {
+      "text": "and",
+      "startMs": 103720,
+      "endMs": 103910
+    },
+    {
+      "text": "Wikipedia,",
+      "startMs": 103910,
+      "endMs": 104760
+    },
+    {
+      "text": "so",
+      "startMs": 104760,
+      "endMs": 104950
+    },
+    {
+      "text": "the",
+      "startMs": 104950,
+      "endMs": 105020
+    },
+    {
+      "text": "script",
+      "startMs": 105020,
+      "endMs": 105340
+    },
+    {
+      "text": "never",
+      "startMs": 105340,
+      "endMs": 105670
+    },
+    {
+      "text": "invents",
+      "startMs": 105670,
+      "endMs": 106240
+    },
+    {
+      "text": "fake",
+      "startMs": 106240,
+      "endMs": 106850
+    },
+    {
+      "text": "commands.",
+      "startMs": 106850,
+      "endMs": 108560
+    },
+    {
+      "text": "Stage",
+      "startMs": 108620,
+      "endMs": 108980
+    },
+    {
+      "text": "one",
+      "startMs": 108980,
+      "endMs": 109230
+    },
+    {
+      "text": "feeds",
+      "startMs": 109230,
+      "endMs": 109650
+    },
+    {
+      "text": "those",
+      "startMs": 109650,
+      "endMs": 110130
+    },
+    {
+      "text": "facts",
+      "startMs": 110130,
+      "endMs": 110490
+    },
+    {
+      "text": "into",
+      "startMs": 110490,
+      "endMs": 110830
+    },
+    {
+      "text": "a",
+      "startMs": 110830,
+      "endMs": 110910
+    },
+    {
+      "text": "local",
+      "startMs": 110910,
+      "endMs": 111330
+    },
+    {
+      "text": "model",
+      "startMs": 111330,
+      "endMs": 111750
+    },
+    {
+      "text": "in",
+      "startMs": 111750,
+      "endMs": 111920
+    },
+    {
+      "text": "LM",
+      "startMs": 111920,
+      "endMs": 112360
+    },
+    {
+      "text": "Studio,",
+      "startMs": 112360,
+      "endMs": 112770
+    },
+    {
+      "text": "like",
+      "startMs": 112770,
+      "endMs": 113110
+    },
+    {
+      "text": "Gemma",
+      "startMs": 113110,
+      "endMs": 113560
+    },
+    {
+      "text": "4",
+      "startMs": 113560,
+      "endMs": 113780
+    },
+    {
+      "text": "or",
+      "startMs": 113780,
+      "endMs": 113950
+    },
+    {
+      "text": "Gemini,",
+      "startMs": 113950,
+      "endMs": 114730
+    },
+    {
+      "text": "outputting",
+      "startMs": 114730,
+      "endMs": 115160
+    },
+    {
+      "text": "one",
+      "startMs": 115160,
+      "endMs": 115430
+    },
+    {
+      "text": "clean",
+      "startMs": 115430,
+      "endMs": 115880
+    },
+    {
+      "text": "JSON",
+      "startMs": 115880,
+      "endMs": 116240
+    },
+    {
+      "text": "file",
+      "startMs": 116240,
+      "endMs": 116600
+    },
+    {
+      "text": "containing",
+      "startMs": 116600,
+      "endMs": 117500
+    },
+    {
+      "text": "every",
+      "startMs": 117500,
+      "endMs": 117940
+    },
+    {
+      "text": "visual",
+      "startMs": 117940,
+      "endMs": 118850
+    },
+    {
+      "text": "scene,",
+      "startMs": 118850,
+      "endMs": 119120
+    },
+    {
+      "text": "the",
+      "startMs": 119120,
+      "endMs": 119390
+    },
+    {
+      "text": "spoken",
+      "startMs": 119390,
+      "endMs": 120140
+    },
+    {
+      "text": "script,",
+      "startMs": 120140,
+      "endMs": 120650
+    },
+    {
+      "text": "and",
+      "startMs": 120650,
+      "endMs": 120910
+    },
+    {
+      "text": "YouTube",
+      "startMs": 120910,
+      "endMs": 121290
+    },
+    {
+      "text": "metadata.",
+      "startMs": 121290,
+      "endMs": 122600
+    },
+    {
+      "text": "Once",
+      "startMs": 122600,
+      "endMs": 122870
+    },
+    {
+      "text": "the",
+      "startMs": 122870,
+      "endMs": 123050
+    },
+    {
+      "text": "script",
+      "startMs": 123050,
+      "endMs": 123420
+    },
+    {
+      "text": "is",
+      "startMs": 123420,
+      "endMs": 123900
+    },
+    {
+      "text": "locked,",
+      "startMs": 123900,
+      "endMs": 124040
+    },
+    {
+      "text": "stage",
+      "startMs": 124040,
+      "endMs": 124370
+    },
+    {
+      "text": "two",
+      "startMs": 124370,
+      "endMs": 124550
+    },
+    {
+      "text": "brings",
+      "startMs": 124550,
+      "endMs": 124980
+    },
+    {
+      "text": "it",
+      "startMs": 124980,
+      "endMs": 125050
+    },
+    {
+      "text": "to",
+      "startMs": 125050,
+      "endMs": 125170
+    },
+    {
+      "text": "life",
+      "startMs": 125170,
+      "endMs": 125420
+    },
+    {
+      "text": "using",
+      "startMs": 125420,
+      "endMs": 125740
+    },
+    {
+      "text": "Kokoro",
+      "startMs": 125740,
+      "endMs": 126170
+    },
+    {
+      "text": "82M",
+      "startMs": 126170,
+      "endMs": 126610
+    },
+    {
+      "text": "running",
+      "startMs": 126610,
+      "endMs": 127060
+    },
+    {
+      "text": "locally",
+      "startMs": 127060,
+      "endMs": 127640
+    },
+    {
+      "text": "on",
+      "startMs": 127640,
+      "endMs": 127780
+    },
+    {
+      "text": "CPU,",
+      "startMs": 127780,
+      "endMs": 128120
+    },
+    {
+      "text": "splitting",
+      "startMs": 128120,
+      "endMs": 129070
+    },
+    {
+      "text": "long",
+      "startMs": 129070,
+      "endMs": 129120
+    },
+    {
+      "text": "scripts",
+      "startMs": 129120,
+      "endMs": 129570
+    },
+    {
+      "text": "into",
+      "startMs": 129570,
+      "endMs": 129900
+    },
+    {
+      "text": "22-word",
+      "startMs": 129900,
+      "endMs": 130580
+    },
+    {
+      "text": "chunks",
+      "startMs": 130580,
+      "endMs": 131010
+    },
+    {
+      "text": "with",
+      "startMs": 131010,
+      "endMs": 131300
+    },
+    {
+      "text": "short",
+      "startMs": 131300,
+      "endMs": 131660
+    },
+    {
+      "text": "pauses",
+      "startMs": 131660,
+      "endMs": 132090
+    },
+    {
+      "text": "so",
+      "startMs": 132090,
+      "endMs": 132220
+    },
+    {
+      "text": "nothing",
+      "startMs": 132220,
+      "endMs": 132730
+    },
+    {
+      "text": "ever",
+      "startMs": 132730,
+      "endMs": 133080
+    },
+    {
+      "text": "gets",
+      "startMs": 133080,
+      "endMs": 133360
+    },
+    {
+      "text": "cut",
+      "startMs": 133360,
+      "endMs": 133700
+    },
+    {
+      "text": "off,",
+      "startMs": 133700,
+      "endMs": 134350
+    },
+    {
+      "text": "plus",
+      "startMs": 134350,
+      "endMs": 134710
+    },
+    {
+      "text": "Edge",
+      "startMs": 134710,
+      "endMs": 135160
+    },
+    {
+      "text": "Neural",
+      "startMs": 135160,
+      "endMs": 135840
+    },
+    {
+      "text": "or",
+      "startMs": 135840,
+      "endMs": 136060
+    },
+    {
+      "text": "Gemini",
+      "startMs": 136060,
+      "endMs": 136740
+    },
+    {
+      "text": "TTS",
+      "startMs": 136740,
+      "endMs": 137070
+    },
+    {
+      "text": "for",
+      "startMs": 137070,
+      "endMs": 137370
+    },
+    {
+      "text": "Arabic.",
+      "startMs": 137370,
+      "endMs": 138520
+    },
+    {
+      "text": "Then",
+      "startMs": 138520,
+      "endMs": 138820
+    },
+    {
+      "text": "stage",
+      "startMs": 138820,
+      "endMs": 139200
+    },
+    {
+      "text": "three",
+      "startMs": 139200,
+      "endMs": 139580
+    },
+    {
+      "text": "feeds",
+      "startMs": 139580,
+      "endMs": 139960
+    },
+    {
+      "text": "that",
+      "startMs": 139960,
+      "endMs": 140340
+    },
+    {
+      "text": "audio",
+      "startMs": 140340,
+      "endMs": 140710
+    },
+    {
+      "text": "through",
+      "startMs": 140710,
+      "endMs": 141170
+    },
+    {
+      "text": "local",
+      "startMs": 141170,
+      "endMs": 141560
+    },
+    {
+      "text": "Whisper.cpp",
+      "startMs": 141560,
+      "endMs": 142450
+    },
+    {
+      "text": "to",
+      "startMs": 142450,
+      "endMs": 142510
+    },
+    {
+      "text": "merge",
+      "startMs": 142510,
+      "endMs": 142830
+    },
+    {
+      "text": "subword",
+      "startMs": 142830,
+      "endMs": 143350
+    },
+    {
+      "text": "tokens",
+      "startMs": 143350,
+      "endMs": 143840
+    },
+    {
+      "text": "into",
+      "startMs": 143840,
+      "endMs": 144040
+    },
+    {
+      "text": "exact",
+      "startMs": 144040,
+      "endMs": 144380
+    },
+    {
+      "text": "millisecond",
+      "startMs": 144380,
+      "endMs": 145130
+    },
+    {
+      "text": "timestamps,",
+      "startMs": 145130,
+      "endMs": 146360
+    },
+    {
+      "text": "powering",
+      "startMs": 146360,
+      "endMs": 146480
+    },
+    {
+      "text": "tight",
+      "startMs": 146480,
+      "endMs": 146840
+    },
+    {
+      "text": "kinetic",
+      "startMs": 146840,
+      "endMs": 147370
+    },
+    {
+      "text": "captions",
+      "startMs": 147370,
+      "endMs": 147840
+    },
+    {
+      "text": "that",
+      "startMs": 147840,
+      "endMs": 148110
+    },
+    {
+      "text": "highlight",
+      "startMs": 148110,
+      "endMs": 148730
+    },
+    {
+      "text": "every",
+      "startMs": 148730,
+      "endMs": 149070
+    },
+    {
+      "text": "spoken",
+      "startMs": 149070,
+      "endMs": 149600
+    },
+    {
+      "text": "word",
+      "startMs": 149600,
+      "endMs": 150240
+    },
+    {
+      "text": "on",
+      "startMs": 150240,
+      "endMs": 150290
+    },
+    {
+      "text": "beat.",
+      "startMs": 150290,
+      "endMs": 151720
+    },
+    {
+      "text": "Here",
+      "startMs": 151720,
+      "endMs": 152080
+    },
+    {
+      "text": "is",
+      "startMs": 152080,
+      "endMs": 152260
+    },
+    {
+      "text": "where",
+      "startMs": 152260,
+      "endMs": 152710
+    },
+    {
+      "text": "the",
+      "startMs": 152710,
+      "endMs": 152980
+    },
+    {
+      "text": "magic",
+      "startMs": 152980,
+      "endMs": 153170
+    },
+    {
+      "text": "happens.",
+      "startMs": 153170,
+      "endMs": 154360
+    },
+    {
+      "text": "Instead",
+      "startMs": 154360,
+      "endMs": 154810
+    },
+    {
+      "text": "of",
+      "startMs": 154810,
+      "endMs": 154940
+    },
+    {
+      "text": "dragging",
+      "startMs": 154940,
+      "endMs": 155460
+    },
+    {
+      "text": "clips",
+      "startMs": 155460,
+      "endMs": 155780
+    },
+    {
+      "text": "in",
+      "startMs": 155780,
+      "endMs": 155910
+    },
+    {
+      "text": "a",
+      "startMs": 155910,
+      "endMs": 155970
+    },
+    {
+      "text": "manual",
+      "startMs": 155970,
+      "endMs": 156620
+    },
+    {
+      "text": "editor,",
+      "startMs": 156620,
+      "endMs": 156880
+    },
+    {
+      "text": "stage",
+      "startMs": 156880,
+      "endMs": 157200
+    },
+    {
+      "text": "four",
+      "startMs": 157200,
+      "endMs": 157460
+    },
+    {
+      "text": "uses",
+      "startMs": 157460,
+      "endMs": 157720
+    },
+    {
+      "text": "Remotion",
+      "startMs": 157720,
+      "endMs": 158220
+    },
+    {
+      "text": "to",
+      "startMs": 158220,
+      "endMs": 158360
+    },
+    {
+      "text": "turn",
+      "startMs": 158360,
+      "endMs": 158620
+    },
+    {
+      "text": "React",
+      "startMs": 158620,
+      "endMs": 158940
+    },
+    {
+      "text": "components",
+      "startMs": 158940,
+      "endMs": 159640
+    },
+    {
+      "text": "and",
+      "startMs": 159640,
+      "endMs": 159900
+    },
+    {
+      "text": "TypeScript",
+      "startMs": 159900,
+      "endMs": 160850
+    },
+    {
+      "text": "directly",
+      "startMs": 160850,
+      "endMs": 161490
+    },
+    {
+      "text": "into",
+      "startMs": 161490,
+      "endMs": 161950
+    },
+    {
+      "text": "30",
+      "startMs": 161950,
+      "endMs": 162370
+    },
+    {
+      "text": "frames",
+      "startMs": 162370,
+      "endMs": 162940
+    },
+    {
+      "text": "per",
+      "startMs": 162940,
+      "endMs": 163160
+    },
+    {
+      "text": "second",
+      "startMs": 163160,
+      "endMs": 163740
+    },
+    {
+      "text": "H.264",
+      "startMs": 163740,
+      "endMs": 165260
+    },
+    {
+      "text": "video.",
+      "startMs": 165260,
+      "endMs": 165600
+    },
+    {
+      "text": "Every",
+      "startMs": 165600,
+      "endMs": 166000
+    },
+    {
+      "text": "spring",
+      "startMs": 166000,
+      "endMs": 166480
+    },
+    {
+      "text": "animation,",
+      "startMs": 166480,
+      "endMs": 167400
+    },
+    {
+      "text": "chart,",
+      "startMs": 167400,
+      "endMs": 167930
+    },
+    {
+      "text": "terminal",
+      "startMs": 167930,
+      "endMs": 168560
+    },
+    {
+      "text": "demo",
+      "startMs": 168560,
+      "endMs": 168920
+    },
+    {
+      "text": "and",
+      "startMs": 168920,
+      "endMs": 169200
+    },
+    {
+      "text": "caption",
+      "startMs": 169200,
+      "endMs": 169850
+    },
+    {
+      "text": "is",
+      "startMs": 169850,
+      "endMs": 169850
+    },
+    {
+      "text": "pure",
+      "startMs": 169850,
+      "endMs": 170490
+    },
+    {
+      "text": "code.",
+      "startMs": 170490,
+      "endMs": 170800
+    },
+    {
+      "text": "That",
+      "startMs": 170800,
+      "endMs": 171030
+    },
+    {
+      "text": "means",
+      "startMs": 171030,
+      "endMs": 171320
+    },
+    {
+      "text": "you",
+      "startMs": 171320,
+      "endMs": 171490
+    },
+    {
+      "text": "get",
+      "startMs": 171490,
+      "endMs": 171660
+    },
+    {
+      "text": "reusable",
+      "startMs": 171660,
+      "endMs": 172120
+    },
+    {
+      "text": "templates,",
+      "startMs": 172120,
+      "endMs": 172850
+    },
+    {
+      "text": "locked",
+      "startMs": 172850,
+      "endMs": 173150
+    },
+    {
+      "text": "in",
+      "startMs": 173150,
+      "endMs": 173230
+    },
+    {
+      "text": "branding,",
+      "startMs": 173230,
+      "endMs": 174050
+    },
+    {
+      "text": "batch",
+      "startMs": 174050,
+      "endMs": 174100
+    },
+    {
+      "text": "rendering,",
+      "startMs": 174100,
+      "endMs": 174740
+    },
+    {
+      "text": "and",
+      "startMs": 174740,
+      "endMs": 175010
+    },
+    {
+      "text": "seamless",
+      "startMs": 175010,
+      "endMs": 175520
+    },
+    {
+      "text": "switching",
+      "startMs": 175520,
+      "endMs": 176190
+    },
+    {
+      "text": "between",
+      "startMs": 176190,
+      "endMs": 176660
+    },
+    {
+      "text": "vertical",
+      "startMs": 176660,
+      "endMs": 177230
+    },
+    {
+      "text": "Shorts",
+      "startMs": 177230,
+      "endMs": 177670
+    },
+    {
+      "text": "and",
+      "startMs": 177670,
+      "endMs": 177860
+    },
+    {
+      "text": "full",
+      "startMs": 177860,
+      "endMs": 178140
+    },
+    {
+      "text": "16",
+      "startMs": 178140,
+      "endMs": 178560
+    },
+    {
+      "text": "by",
+      "startMs": 178560,
+      "endMs": 178700
+    },
+    {
+      "text": "9",
+      "startMs": 178700,
+      "endMs": 178910
+    },
+    {
+      "text": "widescreen.",
+      "startMs": 178910,
+      "endMs": 179880
+    },
+    {
+      "text": "Finally,",
+      "startMs": 179880,
+      "endMs": 180690
+    },
+    {
+      "text": "stage",
+      "startMs": 180690,
+      "endMs": 181140
+    },
+    {
+      "text": "five",
+      "startMs": 181140,
+      "endMs": 181500
+    },
+    {
+      "text": "connects",
+      "startMs": 181500,
+      "endMs": 182220
+    },
+    {
+      "text": "directly",
+      "startMs": 182220,
+      "endMs": 183000
+    },
+    {
+      "text": "to",
+      "startMs": 183000,
+      "endMs": 183120
+    },
+    {
+      "text": "the",
+      "startMs": 183120,
+      "endMs": 183390
+    },
+    {
+      "text": "YouTube",
+      "startMs": 183390,
+      "endMs": 184020
+    },
+    {
+      "text": "data",
+      "startMs": 184020,
+      "endMs": 184370
+    },
+    {
+      "text": "API",
+      "startMs": 184370,
+      "endMs": 184650
+    },
+    {
+      "text": "V3",
+      "startMs": 184650,
+      "endMs": 185250
+    },
+    {
+      "text": "using",
+      "startMs": 185250,
+      "endMs": 185460
+    },
+    {
+      "text": "one-time",
+      "startMs": 185460,
+      "endMs": 186180
+    },
+    {
+      "text": "OAuth",
+      "startMs": 186180,
+      "endMs": 186680
+    },
+    {
+      "text": "2",
+      "startMs": 186680,
+      "endMs": 186950
+    },
+    {
+      "text": "credentials",
+      "startMs": 186950,
+      "endMs": 187920
+    },
+    {
+      "text": "with",
+      "startMs": 187920,
+      "endMs": 188390
+    },
+    {
+      "text": "automatic",
+      "startMs": 188390,
+      "endMs": 189060
+    },
+    {
+      "text": "token",
+      "startMs": 189060,
+      "endMs": 189250
+    },
+    {
+      "text": "refresh.",
+      "startMs": 189250,
+      "endMs": 190440
+    },
+    {
+      "text": "It",
+      "startMs": 190440,
+      "endMs": 190560
+    },
+    {
+      "text": "attaches",
+      "startMs": 190560,
+      "endMs": 191100
+    },
+    {
+      "text": "your",
+      "startMs": 191100,
+      "endMs": 191310
+    },
+    {
+      "text": "title,",
+      "startMs": 191310,
+      "endMs": 191740
+    },
+    {
+      "text": "description,",
+      "startMs": 191740,
+      "endMs": 192550
+    },
+    {
+      "text": "tags",
+      "startMs": 192550,
+      "endMs": 192800
+    },
+    {
+      "text": "and",
+      "startMs": 192800,
+      "endMs": 192980
+    },
+    {
+      "text": "science",
+      "startMs": 192980,
+      "endMs": 193420
+    },
+    {
+      "text": "and",
+      "startMs": 193420,
+      "endMs": 193600
+    },
+    {
+      "text": "tech",
+      "startMs": 193600,
+      "endMs": 193850
+    },
+    {
+      "text": "category",
+      "startMs": 193850,
+      "endMs": 194350
+    },
+    {
+      "text": "automatically,",
+      "startMs": 194350,
+      "endMs": 195400
+    },
+    {
+      "text": "but",
+      "startMs": 195400,
+      "endMs": 195650
+    },
+    {
+      "text": "crucially",
+      "startMs": 195650,
+      "endMs": 196410
+    },
+    {
+      "text": "it",
+      "startMs": 196410,
+      "endMs": 196580
+    },
+    {
+      "text": "defaults",
+      "startMs": 196580,
+      "endMs": 197250
+    },
+    {
+      "text": "to",
+      "startMs": 197250,
+      "endMs": 197560
+    },
+    {
+      "text": "private,",
+      "startMs": 197560,
+      "endMs": 198260
+    },
+    {
+      "text": "never",
+      "startMs": 198260,
+      "endMs": 198660
+    },
+    {
+      "text": "auto-publish",
+      "startMs": 198660,
+      "endMs": 200240
+    },
+    {
+      "text": "blindly.",
+      "startMs": 200240,
+      "endMs": 200560
+    },
+    {
+      "text": "Always",
+      "startMs": 200560,
+      "endMs": 200920
+    },
+    {
+      "text": "validate",
+      "startMs": 200920,
+      "endMs": 201470
+    },
+    {
+      "text": "facts,",
+      "startMs": 201470,
+      "endMs": 201850
+    },
+    {
+      "text": "audio",
+      "startMs": 201850,
+      "endMs": 202160
+    },
+    {
+      "text": "levels,",
+      "startMs": 202160,
+      "endMs": 202650
+    },
+    {
+      "text": "caption",
+      "startMs": 202650,
+      "endMs": 203080
+    },
+    {
+      "text": "sync,",
+      "startMs": 203080,
+      "endMs": 203440
+    },
+    {
+      "text": "and",
+      "startMs": 203440,
+      "endMs": 203840
+    },
+    {
+      "text": "every",
+      "startMs": 203840,
+      "endMs": 203930
+    },
+    {
+      "text": "visual",
+      "startMs": 203930,
+      "endMs": 204300
+    },
+    {
+      "text": "frame",
+      "startMs": 204300,
+      "endMs": 204720
+    },
+    {
+      "text": "before",
+      "startMs": 204720,
+      "endMs": 204980
+    },
+    {
+      "text": "flipping",
+      "startMs": 204980,
+      "endMs": 205520
+    },
+    {
+      "text": "a",
+      "startMs": 205520,
+      "endMs": 205620
+    },
+    {
+      "text": "video",
+      "startMs": 205620,
+      "endMs": 206110
+    },
+    {
+      "text": "from",
+      "startMs": 206110,
+      "endMs": 206570
+    },
+    {
+      "text": "private",
+      "startMs": 206570,
+      "endMs": 207400
+    },
+    {
+      "text": "to",
+      "startMs": 207400,
+      "endMs": 207400
+    },
+    {
+      "text": "public.",
+      "startMs": 207400,
+      "endMs": 208320
+    },
+    {
+      "text": "Here",
+      "startMs": 208320,
+      "endMs": 208560
+    },
+    {
+      "text": "is",
+      "startMs": 208560,
+      "endMs": 208680
+    },
+    {
+      "text": "the",
+      "startMs": 208680,
+      "endMs": 208880
+    },
+    {
+      "text": "simple",
+      "startMs": 208880,
+      "endMs": 209230
+    },
+    {
+      "text": "playbook",
+      "startMs": 209230,
+      "endMs": 209720
+    },
+    {
+      "text": "to",
+      "startMs": 209720,
+      "endMs": 209900
+    },
+    {
+      "text": "start",
+      "startMs": 209900,
+      "endMs": 210150
+    },
+    {
+      "text": "this",
+      "startMs": 210150,
+      "endMs": 210630
+    },
+    {
+      "text": "week.",
+      "startMs": 210630,
+      "endMs": 210880
+    },
+    {
+      "text": "Pick",
+      "startMs": 210880,
+      "endMs": 211200
+    },
+    {
+      "text": "one",
+      "startMs": 211200,
+      "endMs": 211440
+    },
+    {
+      "text": "focused",
+      "startMs": 211440,
+      "endMs": 212010
+    },
+    {
+      "text": "niche",
+      "startMs": 212010,
+      "endMs": 212410
+    },
+    {
+      "text": "where",
+      "startMs": 212410,
+      "endMs": 212810
+    },
+    {
+      "text": "you",
+      "startMs": 212810,
+      "endMs": 213050
+    },
+    {
+      "text": "already",
+      "startMs": 213050,
+      "endMs": 213620
+    },
+    {
+      "text": "solve",
+      "startMs": 213620,
+      "endMs": 214030
+    },
+    {
+      "text": "real",
+      "startMs": 214030,
+      "endMs": 214970
+    },
+    {
+      "text": "problems.",
+      "startMs": 214970,
+      "endMs": 215280
+    },
+    {
+      "text": "Automate",
+      "startMs": 215280,
+      "endMs": 215740
+    },
+    {
+      "text": "the",
+      "startMs": 215740,
+      "endMs": 215910
+    },
+    {
+      "text": "boring",
+      "startMs": 215910,
+      "endMs": 216250
+    },
+    {
+      "text": "80%",
+      "startMs": 216250,
+      "endMs": 216710
+    },
+    {
+      "text": "with",
+      "startMs": 216710,
+      "endMs": 216940
+    },
+    {
+      "text": "a",
+      "startMs": 216940,
+      "endMs": 216980
+    },
+    {
+      "text": "pipeline",
+      "startMs": 216980,
+      "endMs": 217470
+    },
+    {
+      "text": "like",
+      "startMs": 217470,
+      "endMs": 217630
+    },
+    {
+      "text": "this",
+      "startMs": 217630,
+      "endMs": 218030
+    },
+    {
+      "text": "and",
+      "startMs": 218030,
+      "endMs": 218140
+    },
+    {
+      "text": "put",
+      "startMs": 218140,
+      "endMs": 218200
+    },
+    {
+      "text": "your",
+      "startMs": 218200,
+      "endMs": 218430
+    },
+    {
+      "text": "human",
+      "startMs": 218430,
+      "endMs": 218720
+    },
+    {
+      "text": "energy",
+      "startMs": 218720,
+      "endMs": 219070
+    },
+    {
+      "text": "into",
+      "startMs": 219070,
+      "endMs": 219310
+    },
+    {
+      "text": "stronger",
+      "startMs": 219310,
+      "endMs": 219840
+    },
+    {
+      "text": "ideas,",
+      "startMs": 219840,
+      "endMs": 220800
+    },
+    {
+      "text": "sharper",
+      "startMs": 220800,
+      "endMs": 221190
+    },
+    {
+      "text": "storytelling",
+      "startMs": 221190,
+      "endMs": 222350
+    },
+    {
+      "text": "and",
+      "startMs": 222350,
+      "endMs": 222620
+    },
+    {
+      "text": "quality",
+      "startMs": 222620,
+      "endMs": 223900
+    },
+    {
+      "text": "checks.",
+      "startMs": 223900,
+      "endMs": 224220
+    },
+    {
+      "text": "Publish",
+      "startMs": 224220,
+      "endMs": 224640
+    },
+    {
+      "text": "consistently,",
+      "startMs": 224640,
+      "endMs": 225490
+    },
+    {
+      "text": "stack",
+      "startMs": 225490,
+      "endMs": 225790
+    },
+    {
+      "text": "products",
+      "startMs": 225790,
+      "endMs": 226280
+    },
+    {
+      "text": "or",
+      "startMs": 226280,
+      "endMs": 226400
+    },
+    {
+      "text": "client",
+      "startMs": 226400,
+      "endMs": 226760
+    },
+    {
+      "text": "services",
+      "startMs": 226760,
+      "endMs": 227250
+    },
+    {
+      "text": "on",
+      "startMs": 227250,
+      "endMs": 227370
+    },
+    {
+      "text": "top,",
+      "startMs": 227370,
+      "endMs": 227750
+    },
+    {
+      "text": "and",
+      "startMs": 227750,
+      "endMs": 227850
+    },
+    {
+      "text": "hit",
+      "startMs": 227850,
+      "endMs": 228070
+    },
+    {
+      "text": "subscribe",
+      "startMs": 228070,
+      "endMs": 228580
+    },
+    {
+      "text": "for",
+      "startMs": 228580,
+      "endMs": 228840
+    },
+    {
+      "text": "the",
+      "startMs": 228840,
+      "endMs": 228960
+    },
+    {
+      "text": "next",
+      "startMs": 228960,
+      "endMs": 229300
+    },
+    {
+      "text": "build.",
+      "startMs": 229300,
+      "endMs": 229640
+    }
+  ],
+  "audioFile": "ai-money-pipeline-guide.wav",
+  "chapters": [
+    {
+      "id": "hook",
+      "label": "Intro & Why Systems Win",
+      "shortLabel": "Intro",
+      "startSec": 0.0,
+      "endSec": 20.88
+    },
+    {
+      "id": "monetize",
+      "label": "4 Ways to Earn With AI",
+      "shortLabel": "Income",
+      "startSec": 20.88,
+      "endSec": 63.48
+    },
+    {
+      "id": "architecture",
+      "label": "6-Stage Pipeline Map",
+      "shortLabel": "Map",
+      "startSec": 63.48,
+      "endSec": 93.16
+    },
+    {
+      "id": "plan",
+      "label": "Research & JSON Plan",
+      "shortLabel": "Plan",
+      "startSec": 93.16,
+      "endSec": 122.6
+    },
+    {
+      "id": "audio",
+      "label": "Kokoro Voice & Whisper",
+      "shortLabel": "Audio",
+      "startSec": 122.6,
+      "endSec": 151.72
+    },
+    {
+      "id": "render",
+      "label": "Remotion React Render",
+      "shortLabel": "Render",
+      "startSec": 151.72,
+      "endSec": 179.88
+    },
+    {
+      "id": "upload",
+      "label": "YouTube API Safety Gate",
+      "shortLabel": "Upload",
+      "startSec": 179.88,
+      "endSec": 208.32
+    },
+    {
+      "id": "outro",
+      "label": "Action Plan & Flywheel",
+      "shortLabel": "Start",
+      "startSec": 208.32,
+      "endSec": 230.65
+    }
+  ],
+  "bgmFile": "ai-money-pipeline-guide-bgm.wav"
+}

@@ -1,0 +1,548 @@
+{
+  "slug": "dec-2026-ai-coding-swarms",
+  "lang": "en",
+  "style": "neobrutalist",
+  "showCaptions": true,
+  "brandHandle": "@Aawadallah",
+  "brandBadge": "A",
+  "commentKeyword": "SWARM",
+  "terminalCommand": "/swarm Refactor auth, update tests, audit security",
+  "hookBadge": "STOP CODING WITH 1 AI AGENT",
+  "chaosTitle": "Single Agent · Serial Bottleneck",
+  "chaosTag": "1 task at a time",
+  "messyTabs": [
+    "fix bug #1",
+    "wait...",
+    "write test",
+    "wait...",
+    "update docs",
+    "context full",
+    "retry loop",
+    "diff review",
+    "lint fail",
+    "rebase err",
+    "agent stuck",
+    "slow build",
+    "manual merge",
+    "1 chat tab"
+  ],
+  "rawCsvRows": [
+    "Agent 1 finishes refactor (4 min)",
+    "Then writes unit tests (3 min)",
+    "Then checks security (3 min)",
+    "Context window bloats mid-task",
+    "One wrong assumption derails all",
+    "You babysit every single prompt",
+    "Total wait: 15+ minutes per PR"
+  ],
+  "stepLabel": "The 2027 Shift · /swarm",
+  "actionBadge": "AI",
+  "fileName": "Multi-Agent Swarms",
+  "actionSubtitle": "Parallel debugging, coding & testing",
+  "promptBanner": "⏸ HOW DEVS USE SWARMS",
+  "promptTitle": "1 Coordinator. Parallel Workers.",
+  "promptLines": [
+    "Split one goal into independent slices",
+    "Run coder, tester & reviewer in parallel",
+    "Review one clean merged diff at the end"
+  ],
+  "resultTitle": "Team Speed, Solo Dev",
+  "resultBadge": "Single Chat → Agent Team",
+  "resultRows": [
+    {
+      "label": "Execution",
+      "value": "Parallel sub-agents",
+      "status": "ok"
+    },
+    {
+      "label": "Context",
+      "value": "Fresh per worker",
+      "status": "ok"
+    },
+    {
+      "label": "Verification",
+      "value": "Built-in reviewer",
+      "status": "ok"
+    },
+    {
+      "label": "Old Habit",
+      "value": "No more babysitting",
+      "status": "warn"
+    }
+  ],
+  "ctaTitle": "Comment SWARM for the starter workflow.",
+  "ctaSubtitle": "Follow @Aawadallah for daily AI dev shortcuts",
+  "voiceoverScript": "Single-chat AI coding is already outdated. The biggest trend in software development right now is multi-agent coding swarms. With tools like slash swarm in Google Antigravity and parallel sub-agents in modern IDEs, you stop babysitting one assistant line by line. Instead, one coordinator splits your goal across specialized workers: one edits code, one writes tests, and one reviews security at the exact same time. Every worker gets a clean context window, and you just approve the final merged result. Comment SWARM for the starter workflow, and follow for daily AI tips.",
+  "youtube": {
+    "title": "Why Developers Are Switching from 1 AI Agent to Swarms #shorts",
+    "description": "Single-chat coding assistants are giving way to multi-agent coding swarms.\nInstead of running tasks one by one in a bloated chat, one coordinator dispatches specialized workers in parallel—coder, tester, and reviewer—each with clean context.\n\nComment SWARM for the workflow!\n\n#shorts #ai #aiagents #coding #softwareengineering",
+    "tags": [
+      "shorts",
+      "ai agents",
+      "coding swarms",
+      "google antigravity",
+      "agentic coding",
+      "software engineering",
+      "developer productivity"
+    ]
+  },
+  "durationInSeconds": 39.99,
+  "captions": [
+    {
+      "text": "Single",
+      "startMs": 300,
+      "endMs": 510
+    },
+    {
+      "text": "chat",
+      "startMs": 510,
+      "endMs": 980
+    },
+    {
+      "text": "AI",
+      "startMs": 980,
+      "endMs": 1020
+    },
+    {
+      "text": "coding",
+      "startMs": 1020,
+      "endMs": 1530
+    },
+    {
+      "text": "is",
+      "startMs": 1530,
+      "endMs": 1700
+    },
+    {
+      "text": "already",
+      "startMs": 1700,
+      "endMs": 2290
+    },
+    {
+      "text": "outdated.",
+      "startMs": 2290,
+      "endMs": 3000
+    },
+    {
+      "text": "The",
+      "startMs": 3000,
+      "endMs": 3460
+    },
+    {
+      "text": "biggest",
+      "startMs": 3460,
+      "endMs": 3540
+    },
+    {
+      "text": "trend",
+      "startMs": 3540,
+      "endMs": 3800
+    },
+    {
+      "text": "in",
+      "startMs": 3800,
+      "endMs": 3940
+    },
+    {
+      "text": "software",
+      "startMs": 3940,
+      "endMs": 4360
+    },
+    {
+      "text": "development",
+      "startMs": 4360,
+      "endMs": 5000
+    },
+    {
+      "text": "right",
+      "startMs": 5000,
+      "endMs": 5620
+    },
+    {
+      "text": "now",
+      "startMs": 5620,
+      "endMs": 6070
+    },
+    {
+      "text": "is",
+      "startMs": 6070,
+      "endMs": 6140
+    },
+    {
+      "text": "multi-agent",
+      "startMs": 6140,
+      "endMs": 6930
+    },
+    {
+      "text": "coding",
+      "startMs": 6930,
+      "endMs": 7400
+    },
+    {
+      "text": "swarms.",
+      "startMs": 7400,
+      "endMs": 8000
+    },
+    {
+      "text": "With",
+      "startMs": 8000,
+      "endMs": 8060
+    },
+    {
+      "text": "tools",
+      "startMs": 8060,
+      "endMs": 9150
+    },
+    {
+      "text": "like",
+      "startMs": 9150,
+      "endMs": 9370
+    },
+    {
+      "text": "/swarm",
+      "startMs": 9370,
+      "endMs": 9980
+    },
+    {
+      "text": "in",
+      "startMs": 9980,
+      "endMs": 10220
+    },
+    {
+      "text": "Google",
+      "startMs": 10220,
+      "endMs": 10820
+    },
+    {
+      "text": "Antigravity",
+      "startMs": 10820,
+      "endMs": 12000
+    },
+    {
+      "text": "and",
+      "startMs": 12000,
+      "endMs": 12270
+    },
+    {
+      "text": "parallel",
+      "startMs": 12270,
+      "endMs": 12990
+    },
+    {
+      "text": "sub-agents",
+      "startMs": 12990,
+      "endMs": 13890
+    },
+    {
+      "text": "in",
+      "startMs": 13890,
+      "endMs": 14070
+    },
+    {
+      "text": "modern",
+      "startMs": 14070,
+      "endMs": 14590
+    },
+    {
+      "text": "IDEs,",
+      "startMs": 14590,
+      "endMs": 15000
+    },
+    {
+      "text": "you",
+      "startMs": 15000,
+      "endMs": 15200
+    },
+    {
+      "text": "stop",
+      "startMs": 15200,
+      "endMs": 15560
+    },
+    {
+      "text": "babysitting",
+      "startMs": 15560,
+      "endMs": 16220
+    },
+    {
+      "text": "one",
+      "startMs": 16220,
+      "endMs": 16420
+    },
+    {
+      "text": "assistant",
+      "startMs": 16420,
+      "endMs": 17040
+    },
+    {
+      "text": "line",
+      "startMs": 17040,
+      "endMs": 17310
+    },
+    {
+      "text": "by",
+      "startMs": 17310,
+      "endMs": 17440
+    },
+    {
+      "text": "line.",
+      "startMs": 17440,
+      "endMs": 18000
+    },
+    {
+      "text": "Instead,",
+      "startMs": 18000,
+      "endMs": 18770
+    },
+    {
+      "text": "one",
+      "startMs": 18770,
+      "endMs": 18850
+    },
+    {
+      "text": "coordinator",
+      "startMs": 18850,
+      "endMs": 19490
+    },
+    {
+      "text": "splits",
+      "startMs": 19490,
+      "endMs": 19880
+    },
+    {
+      "text": "your",
+      "startMs": 19880,
+      "endMs": 20220
+    },
+    {
+      "text": "goal",
+      "startMs": 20220,
+      "endMs": 20400
+    },
+    {
+      "text": "across",
+      "startMs": 20400,
+      "endMs": 20780
+    },
+    {
+      "text": "specialized",
+      "startMs": 20780,
+      "endMs": 21510
+    },
+    {
+      "text": "workers,",
+      "startMs": 21510,
+      "endMs": 22000
+    },
+    {
+      "text": "one",
+      "startMs": 22000,
+      "endMs": 22660
+    },
+    {
+      "text": "edits",
+      "startMs": 22660,
+      "endMs": 22850
+    },
+    {
+      "text": "code,",
+      "startMs": 22850,
+      "endMs": 23480
+    },
+    {
+      "text": "one",
+      "startMs": 23480,
+      "endMs": 23800
+    },
+    {
+      "text": "writes",
+      "startMs": 23800,
+      "endMs": 24440
+    },
+    {
+      "text": "tests,",
+      "startMs": 24440,
+      "endMs": 25000
+    },
+    {
+      "text": "and",
+      "startMs": 25000,
+      "endMs": 25210
+    },
+    {
+      "text": "one",
+      "startMs": 25210,
+      "endMs": 25420
+    },
+    {
+      "text": "reviews",
+      "startMs": 25420,
+      "endMs": 25900
+    },
+    {
+      "text": "security",
+      "startMs": 25900,
+      "endMs": 26480
+    },
+    {
+      "text": "at",
+      "startMs": 26480,
+      "endMs": 26620
+    },
+    {
+      "text": "the",
+      "startMs": 26620,
+      "endMs": 26830
+    },
+    {
+      "text": "exact",
+      "startMs": 26830,
+      "endMs": 27180
+    },
+    {
+      "text": "same",
+      "startMs": 27180,
+      "endMs": 27460
+    },
+    {
+      "text": "time.",
+      "startMs": 27460,
+      "endMs": 28000
+    },
+    {
+      "text": "Every",
+      "startMs": 29000,
+      "endMs": 29290
+    },
+    {
+      "text": "worker",
+      "startMs": 29290,
+      "endMs": 29640
+    },
+    {
+      "text": "gets",
+      "startMs": 29640,
+      "endMs": 29890
+    },
+    {
+      "text": "a",
+      "startMs": 29890,
+      "endMs": 29940
+    },
+    {
+      "text": "clean",
+      "startMs": 29940,
+      "endMs": 30200
+    },
+    {
+      "text": "context",
+      "startMs": 30200,
+      "endMs": 30660
+    },
+    {
+      "text": "window",
+      "startMs": 30660,
+      "endMs": 31000
+    },
+    {
+      "text": "and",
+      "startMs": 31000,
+      "endMs": 31440
+    },
+    {
+      "text": "you",
+      "startMs": 31440,
+      "endMs": 31590
+    },
+    {
+      "text": "just",
+      "startMs": 31590,
+      "endMs": 31740
+    },
+    {
+      "text": "approve",
+      "startMs": 31740,
+      "endMs": 32260
+    },
+    {
+      "text": "the",
+      "startMs": 32260,
+      "endMs": 32570
+    },
+    {
+      "text": "final",
+      "startMs": 32570,
+      "endMs": 32850
+    },
+    {
+      "text": "merged",
+      "startMs": 32850,
+      "endMs": 33310
+    },
+    {
+      "text": "result.",
+      "startMs": 33310,
+      "endMs": 34000
+    },
+    {
+      "text": "Comments",
+      "startMs": 34000,
+      "endMs": 34840
+    },
+    {
+      "text": "swarm",
+      "startMs": 34840,
+      "endMs": 35160
+    },
+    {
+      "text": "for",
+      "startMs": 35160,
+      "endMs": 35400
+    },
+    {
+      "text": "the",
+      "startMs": 35400,
+      "endMs": 35700
+    },
+    {
+      "text": "starter",
+      "startMs": 35700,
+      "endMs": 36270
+    },
+    {
+      "text": "workflow",
+      "startMs": 36270,
+      "endMs": 37000
+    },
+    {
+      "text": "and",
+      "startMs": 37000,
+      "endMs": 37260
+    },
+    {
+      "text": "follow",
+      "startMs": 37260,
+      "endMs": 37780
+    },
+    {
+      "text": "for",
+      "startMs": 37780,
+      "endMs": 38040
+    },
+    {
+      "text": "daily",
+      "startMs": 38040,
+      "endMs": 38470
+    },
+    {
+      "text": "AI",
+      "startMs": 38470,
+      "endMs": 38640
+    },
+    {
+      "text": "tips.",
+      "startMs": 38640,
+      "endMs": 39000
+    }
+  ],
+  "audioFile": "dec-2026-ai-coding-swarms.wav"
+}
