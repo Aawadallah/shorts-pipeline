@@ -144,20 +144,30 @@ async function attachPostUploadAssets(youtube, videoId, data) {
     }
   }
 
-  // 3. Playlist assignment (if configured in JSON or channel.config.json)
+  // 3. Playlist assignment (if configured in JSON or channel.config.json; skip duplicates)
   const playlistId = resolvePlaylistId(data);
   if (playlistId) {
     try {
-      await youtube.playlistItems.insert({
+      const existing = await youtube.playlistItems.list({
         part: ['snippet'],
-        requestBody: {
-          snippet: {
-            playlistId,
-            resourceId: { kind: 'youtube#video', videoId },
-          },
-        },
+        playlistId,
+        videoId,
+        maxResults: 1,
       });
-      console.log(`[5/5 Upload] Added video to playlist ${playlistId}`);
+      if ((existing.data.items || []).length > 0) {
+        console.log(`[5/5 Upload] Video already in playlist ${playlistId} (skipped duplicate).`);
+      } else {
+        await youtube.playlistItems.insert({
+          part: ['snippet'],
+          requestBody: {
+            snippet: {
+              playlistId,
+              resourceId: { kind: 'youtube#video', videoId },
+            },
+          },
+        });
+        console.log(`[5/5 Upload] Added video to playlist ${playlistId}`);
+      }
     } catch (err) {
       if (/insufficient|permission|scope/i.test(err.message)) needsReauth = true;
       console.warn(`[5/5 Upload] Playlist add skipped (${err.message})`);
