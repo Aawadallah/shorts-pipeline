@@ -9,6 +9,11 @@
       "url": "https://github.com/Aawadallah/shorts-pipeline"
     },
     {
+      "emoji": "📺",
+      "label": "Watch the Full AI Tips Playlist",
+      "url": "https://www.youtube.com/playlist?list=PLGsrcE3Cja0o"
+    },
+    {
       "emoji": "🧰",
       "label": "Starter Templates & Prompt Pack",
       "url": ""
@@ -37,10 +42,12 @@
     "url": ""
   },
   "businessEmail": "",
+  "defaultPlaylistKey": "aiTips",
   "playlists": {
-    "aiPipelines": "",
-    "claudeTips": "",
-    "localAi": ""
+    "aiTips": "PLGsrcE3Cja0o",
+    "aiPipelines": "PLGsrcE3Cja0o",
+    "claudeTips": "PLGsrcE3Cja0o",
+    "localAi": "PLGsrcE3Cja0o"
   },
   "disclaimer": "Disclaimer: Results vary depending on niche, consistency, originality, and audience demand. Automation accelerates production, not guaranteed income. Some links above may be affiliate links at no extra cost to you.",
   "defaultPinnedQuestion": "Which part of this local AI pipeline would you customize first — research, voice, or Remotion visuals?",

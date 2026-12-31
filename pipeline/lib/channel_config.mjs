@@ -132,7 +132,7 @@ export function buildPinnedComment(data, config = loadChannelConfig()) {
 
 export function resolvePlaylistId(data, config = loadChannelConfig()) {
   if (data?.youtube?.playlistId) return data.youtube.playlistId;
-  const key = data?.youtube?.playlistKey;
+  const key = data?.youtube?.playlistKey || config.defaultPlaylistKey;
   if (key && config.playlists?.[key]) return config.playlists[key];
   return '';
 }
