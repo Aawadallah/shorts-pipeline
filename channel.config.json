@@ -1,0 +1,53 @@
+{
+  "brandHandle": "@Aawadallah",
+  "brandBadge": "A",
+  "repoUrl": "https://github.com/Aawadallah/shorts-pipeline",
+  "ctaTopLinks": [
+    {
+      "emoji": "💻",
+      "label": "Full Source Code & Setup Guide (Free)",
+      "url": "https://github.com/Aawadallah/shorts-pipeline"
+    },
+    {
+      "emoji": "🧰",
+      "label": "Starter Templates & Prompt Pack",
+      "url": ""
+    },
+    {
+      "emoji": "📬",
+      "label": "Weekly AI Engineering Newsletter",
+      "url": ""
+    }
+  ],
+  "affiliates": [
+    {
+      "emoji": "🔎",
+      "label": "Keyword & Niche Research Tool",
+      "url": ""
+    },
+    {
+      "emoji": "☁️",
+      "label": "Recommended Cloud / API Credits",
+      "url": ""
+    }
+  ],
+  "community": {
+    "emoji": "💬",
+    "label": "Join the Builder Community",
+    "url": ""
+  },
+  "businessEmail": "",
+  "playlists": {
+    "aiPipelines": "",
+    "claudeTips": "",
+    "localAi": ""
+  },
+  "disclaimer": "Disclaimer: Results vary depending on niche, consistency, originality, and audience demand. Automation accelerates production, not guaranteed income. Some links above may be affiliate links at no extra cost to you.",
+  "defaultPinnedQuestion": "Which part of this local AI pipeline would you customize first — research, voice, or Remotion visuals?",
+  "voiceStyleGuide": [
+    "Open in the first 2 seconds with tension or a sharp contrast — never 'Hey guys' or 'Welcome back'.",
+    "Sound like a pragmatic engineer showing a real working build, not a hype marketer.",
+    "Use concrete numbers, real filenames, and honest trade-offs (no 'get rich overnight' claims).",
+    "Keep sentences punchy and rhythmically varied; end cleanly on a single clear next action."
+  ]
+}

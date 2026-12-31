@@ -17,35 +17,35 @@
     "Validate every frame before uploading privately to YouTube"
   ],
   "resultTitle": "Full Automated YouTube Pipeline",
-  "resultBadge": "1920x1080 \u00b7 30fps \u00b7 100% Local",
+  "resultBadge": "1920x1080 · 30fps · 100% Local",
   "resultRows": [
     {
-      "label": "0 \u00b7 Research",
+      "label": "0 · Research",
       "value": "Gemini / Serper / GitHub / HN / Wiki",
       "status": "ok"
     },
     {
-      "label": "1 \u00b7 Plan",
+      "label": "1 · Plan",
       "value": "LM Studio (Gemma 4) or Gemini -> JSON",
       "status": "ok"
     },
     {
-      "label": "2 \u00b7 Voice",
+      "label": "2 · Voice",
       "value": "Kokoro-82M (local CPU) + Edge/Gemini AR",
       "status": "ok"
     },
     {
-      "label": "3 \u00b7 Captions",
+      "label": "3 · Captions",
       "value": "Whisper.cpp word-level timestamps",
       "status": "ok"
     },
     {
-      "label": "4 \u00b7 Render",
+      "label": "4 · Render",
       "value": "Remotion React -> H.264 MP4",
       "status": "ok"
     },
     {
-      "label": "5 \u00b7 Upload",
+      "label": "5 · Upload",
       "value": "YouTube Data API v3 (private default)",
       "status": "warn"
     }
@@ -54,21 +54,39 @@
   "ctaSubtitle": "Subscribe to @Aawadallah for AI engineering builds",
   "voiceoverScript": "Everyone talks about making money with AI, yet most people just spam low-effort clips and wonder why nobody watches. Real AI income comes from owning a repeatable production system. In this video, I will show you four proven ways to earn, and break down the exact automated YouTube pipeline running on this machine. First, the four realistic ways to turn AI into income. One: YouTube content channels. Pair consistent videos with AdSense, sponsorships, and smart topic selection, where long-form tech tutorials earn far higher ad rates per thousand views than Shorts alone. Two: client automation. Businesses will happily pay retainers to automate their weekly videos, onboarding explainers, and social clips. Three: digital products. Package reusable templates, motion components, and workflows and sell them once, deliver forever. Four: affiliates and lead generation. Review tools you actually use and guide viewers into your newsletter or services. Now let's look under the hood at the exact six-stage pipeline inside this repository. It runs locally on Apple Silicon with zero monthly GPU bills. Stage zero handles research. Stage one writes the storyboard JSON. Stage two synthesizes the voiceover. Stage three extracts word-level captions. Stage four renders motion graphics in React with Remotion. And stage five uploads safely to YouTube as a private draft. Everything starts with accuracy. Stage zero checks live web sources, supporting Gemini Google Search, Serper, or a zero-key fallback across GitHub READMEs, Hacker News, and Wikipedia, so the script never invents fake commands. Next, stage one feeds those facts into a local model in LM Studio, like Gemma four, or Gemini, outputting one clean JSON file containing every visual scene, the spoken script, and YouTube metadata. Once the script is locked, stage two brings it to life using Kokoro eighty-two M running locally on CPU, splitting long scripts into twenty-two-word chunks with short pauses so nothing ever gets cut off, plus Edge Neural or Gemini TTS for Arabic. Then stage three feeds that audio through local Whisper C P P to merge subword tokens into exact millisecond timestamps, powering tight, kinetic captions that highlight every spoken word on beat. Here is where the magic happens. Instead of dragging clips in a manual editor, stage four uses Remotion to turn React components and TypeScript directly into thirty frames-per-second H two sixty-four video. Every spring animation, chart, terminal demo, and caption is pure code. That means you get reusable templates, locked-in branding, batch rendering, and seamless switching between vertical Shorts and full sixteen-by-nine widescreen. Finally, stage five connects directly to the YouTube Data API v three using one-time OAuth two credentials with automatic token refresh. It attaches your title, description, tags, and Science and Tech category automatically, but crucially, it defaults to private. Never auto-publish blindly. Always validate facts, audio levels, caption sync, and every visual frame before flipping a video from private to public. Here is the simple playbook to start this week. Pick one focused niche where you already solve real problems. Automate the boring eighty percent with a pipeline like this, and put your human energy into stronger ideas, sharper storytelling, and quality checks. Publish consistently, stack products or client services on top, and hit subscribe for the next build.",
   "youtube": {
-    "title": "How to Earn Money With AI (My Full Automated YouTube Pipeline Explained)",
-    "description": "Most people spam low-effort AI clips and get zero views. Real AI income comes from owning a repeatable system.\n\nIn this video, I break down 4 realistic ways to earn money with AI and walk through the exact 6-stage local YouTube pipeline in this repo \u2014 from live research and LLM storyboarding to Kokoro-82M voiceover, Whisper.cpp word timestamps, Remotion React motion graphics, and safe YouTube Data API v3 uploads (private by default).\n\nSource Code & Full Setup Guide: https://github.com/Aawadallah/shorts-pipeline\n\nChapters:\n0:00 Intro & Why Systems Win\n0:20 4 Ways to Earn With AI\n1:03 6-Stage Pipeline Map\n1:33 Research & JSON Plan\n2:02 Kokoro Voice & Whisper\n2:31 Remotion React Render\n2:59 YouTube API Safety Gate\n3:28 Action Plan & Flywheel\n\n#AI #YouTubeAutomation #Remotion #LocalAI #DeveloperProductivity",
+    "title": "How I Make Money With AI: My $0 Local YouTube Shorts Maker Pipeline",
+    "description": "Most people spam low-effort AI clips and get zero views. Real AI income comes from owning a repeatable local system.\n\n💻 Full Source Code & Setup Guide (Free): https://github.com/Aawadallah/shorts-pipeline\n\nIn this video, I break down 4 realistic ways to earn money with AI and walk through the exact 6-stage local YouTube pipeline in this repo — from live research and LLM storyboarding to Kokoro-82M voiceover, Whisper.cpp word timestamps, Remotion React motion graphics, and safe YouTube Data API v3 uploads (private by default).\n\nChapters:\n0:00 Intro & Why Systems Win\n0:20 4 Ways to Earn With AI\n1:03 6-Stage Pipeline Map\n1:33 Research & JSON Plan\n2:02 Kokoro Voice & Whisper\n2:31 Remotion React Render\n2:59 YouTube API Safety Gate\n3:28 Action Plan & Flywheel\n\nDisclaimer: Results vary depending on niche, consistency, originality, and audience demand. Automation accelerates production, not guaranteed income. Some links above may be affiliate links at no extra cost to you.\n\n#AI #YouTubeAutomation #Remotion #LocalAI #DeveloperProductivity",
     "tags": [
       "earn money with ai",
+      "make money with ai",
+      "ai youtube shorts maker",
+      "youtube automation",
       "ai youtube automation",
-      "remotion",
-      "kokoro tts",
-      "whisper cpp",
+      "automated youtube pipeline",
+      "youtube shorts automation",
       "local ai",
+      "free ai video generator",
+      "text to video ai",
+      "ai video pipeline",
+      "remotion",
+      "remotion video",
+      "react video",
+      "kokoro tts",
+      "kokoro 82m",
+      "whisper cpp",
+      "whisper captions",
       "lm studio",
       "gemma 4",
       "youtube data api",
-      "content automation",
-      "developer productivity"
-    ]
+      "apple silicon ai",
+      "open source ai",
+      "coding youtube channel",
+      "developer productivity",
+      "ai tools 2026",
+      "aawadallah"
+    ],
+    "pinnedQuestion": "Which part of this $0 local AI video pipeline would you customize first — research, voice, thumbnails, or Remotion scenes?",
+    "pinnedComment": "💻 Grab the full source code & setup guide here: https://github.com/Aawadallah/shorts-pipeline\n\n👇 Which part of this $0 local AI video pipeline would you customize first — research, voice, thumbnails, or Remotion scenes?"
   },
   "durationInSeconds": 230.65,
   "captions": [
@@ -2719,7 +2737,7 @@
       "id": "hook",
       "label": "Intro & Why Systems Win",
       "shortLabel": "Intro",
-      "startSec": 0.0,
+      "startSec": 0,
       "endSec": 20.88
     },
     {
@@ -2772,5 +2790,16 @@
       "endSec": 230.65
     }
   ],
-  "bgmFile": "ai-money-pipeline-guide-bgm.wav"
+  "bgmFile": "ai-money-pipeline-guide-bgm.wav",
+  "format": "longform",
+  "thumbnail": {
+    "eyebrow": "100% LOCAL · NO GPU BILL",
+    "line1": "$0 / MO",
+    "line2": "AI YOUTUBE",
+    "line3": "PIPELINE",
+    "badge": "FULL CODE",
+    "accent": "#34D399",
+    "accent2": "#FACC15",
+    "cardTitle": "6-STAGE ENGINE"
+  }
 }

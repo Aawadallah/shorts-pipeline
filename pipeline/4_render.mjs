@@ -31,32 +31,34 @@ export function renderShort(inputJsonPath, { style, showCaptions } = {}) {
   const compositionId =
     data.composition ||
     (resolvedStyle === 'neobrutalist' ? 'NeoBrutalistShort' : 'PromptHackShort');
+  const isLongform = compositionId === 'AiMoneyPipelineVideo' || data.format === 'longform';
 
   const outputDir = path.join(ROOT, 'output');
   fs.mkdirSync(outputDir, { recursive: true });
 
-  const suffix = resolvedStyle === 'neobrutalist' ? '-neo' : '';
+  const suffix = !isLongform && resolvedStyle === 'neobrutalist' ? '-neo' : '';
   const outMp4 = path.join(outputDir, `${data.slug || 'short'}${suffix}.mp4`);
+  const resLabel = isLongform ? '1920x1080 Widescreen' : '1080x1920 Short';
   console.log(
-    `[4/5 Render] Rendering 1080x1920 Short (${compositionId}) via Remotion -> ${outMp4}`
+    `[4/5 Render] Rendering ${resLabel} (${compositionId}) via Remotion -> ${outMp4}`
   );
 
   const remotionBin = path.join(ROOT, 'node_modules', '.bin', 'remotion');
-  const result = spawnSync(
-    remotionBin,
-    [
-      'render',
-      'src/index.ts',
-      compositionId,
-      outMp4,
-      `--props=${inputJsonPath}`,
-      '--codec=h264',
-    ],
-    {
-      cwd: ROOT,
-      stdio: 'inherit',
-    }
-  );
+  const renderArgs = [
+    'render',
+    'src/index.ts',
+    compositionId,
+    outMp4,
+    `--props=${inputJsonPath}`,
+    '--codec=h264',
+  ];
+  if (isLongform) {
+    renderArgs.push('--crf=18');
+  }
+  const result = spawnSync(remotionBin, renderArgs, {
+    cwd: ROOT,
+    stdio: 'inherit',
+  });
 
   if (result.status !== 0) {
     throw new Error(`Remotion render failed with exit code ${result.status}`);

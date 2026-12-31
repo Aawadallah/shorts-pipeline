@@ -7,11 +7,16 @@
     "short": "node pipeline/create_short.mjs",
     "studio": "remotion studio src/index.ts",
     "build:short": "node pipeline/run.mjs",
+    "niche": "node pipeline/lib/niche_research.mjs",
     "plan": "node pipeline/1_plan.mjs",
     "voice": "node pipeline/2_voice.mjs",
     "captions": "node pipeline/3_captions.mjs",
+    "bgm": "python3 pipeline/make_audio_bed.py",
     "render:short": "node pipeline/4_render.mjs",
+    "thumbnail": "node pipeline/6_thumbnail.mjs",
+    "validate": "node pipeline/7_validate.mjs",
     "upload": "node pipeline/5_upload.mjs",
+    "upload:reauth": "node pipeline/5_upload.mjs --reauth",
     "setup:whisper": "node pipeline/setup_whisper.mjs"
   },
   "dependencies": {

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Composition } from 'remotion';
+import { Composition, Still } from 'remotion';
 import defaultInput from '../data/script1_prompt_hack.json';
 import { AeroPressRecipeShort } from './compositions/AeroPressRecipeShort';
 import {
@@ -11,6 +11,11 @@ import { ClaudeTipsShort } from './compositions/ClaudeTipsShort';
 import { ComparisonShort } from './compositions/ComparisonShort';
 import { NeoBrutalistShort } from './compositions/NeoBrutalistShort';
 import { PromptHackShort } from './compositions/PromptHackShort';
+import {
+  ThumbnailPropsSchema,
+  YouTubeThumbnail,
+  type ThumbnailProps,
+} from './compositions/YouTubeThumbnail';
 import { PromptHackPropsSchema, type PromptHackProps } from './types';
 
 const FPS = 30;
@@ -143,6 +148,16 @@ export const RemotionRoot: React.FC = () => {
             durationInFrames: Math.ceil(seconds * FPS),
           };
         }}
+      />
+      <Still
+        id="YouTubeThumbnail"
+        component={YouTubeThumbnail}
+        schema={ThumbnailPropsSchema}
+        width={1280}
+        height={720}
+        defaultProps={{
+          brandHandle: '@Aawadallah',
+        } as ThumbnailProps}
       />
     </>
   );

@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { analyzeTopicDemand } from './lib/niche_research.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -182,27 +183,41 @@ async function searchKeylessSources(idea) {
 
 export async function researchTopic(idea) {
   loadEnvFile();
-  console.log(`[0/5 Research] Searching live web context for "${idea}"...`);
+  console.log(`[0/5 Research] Searching live web context & YouTube demand for "${idea}"...`);
+
+  const demand = await analyzeTopicDemand(idea).catch(() => null);
+  const demandBlock =
+    demand && demand.suggestions.length > 0
+      ? `[YouTube Search Demand & RPM]\n` +
+        `- Demand Score: ${demand.demandScore}/10 | Estimated RPM: ${demand.rpmTier}\n` +
+        `- Top Viewer Searches: ${demand.suggestions.slice(0, 8).join(' | ')}\n` +
+        `- High-Intent Tags: ${demand.recommendedTags.slice(0, 10).join(', ')}`
+      : '';
 
   // 1. Best: Native Google Search via Gemini API (if GEMINI_API_KEY is configured)
   const geminiResult = await searchWithGeminiGoogleGrounding(idea);
   if (geminiResult) {
-    console.log('[0/5 Research] Grounded with Google Search (via Gemini).');
-    return geminiResult;
+    console.log('[0/5 Research] Grounded with Google Search (via Gemini) + YouTube Autocomplete.');
+    return [geminiResult, demandBlock].filter(Boolean).join('\n\n');
   }
 
   // 2. Serper Google Search (if SERPER_API_KEY is configured)
   const serperResult = await searchWithSerper(idea);
   if (serperResult) {
-    console.log('[0/5 Research] Grounded with Google Search (via Serper).');
-    return serperResult;
+    console.log('[0/5 Research] Grounded with Google Search (via Serper) + YouTube Autocomplete.');
+    return [serperResult, demandBlock].filter(Boolean).join('\n\n');
   }
 
   // 3. Free zero-key fallback: GitHub README + Hacker News + Wikipedia
   const keyless = await searchKeylessSources(idea);
   if (keyless) {
-    console.log('[0/5 Research] Grounded with GitHub README / HN / Wikipedia.');
-    return keyless;
+    console.log('[0/5 Research] Grounded with GitHub README / HN / Wikipedia + YouTube Autocomplete.');
+    return [keyless, demandBlock].filter(Boolean).join('\n\n');
+  }
+
+  if (demandBlock) {
+    console.log('[0/5 Research] Grounded with YouTube Search Autocomplete.');
+    return demandBlock;
   }
 
   console.log('[0/5 Research] No external web results found — proceeding with model knowledge.');

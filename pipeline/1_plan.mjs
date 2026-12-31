@@ -2,6 +2,11 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadEnvFile, researchTopic } from './0_research.mjs';
+import {
+  buildPinnedComment,
+  composeYouTubeDescription,
+  loadChannelConfig,
+} from './lib/channel_config.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -65,7 +70,20 @@ function extractJsonObject(text) {
   return JSON.parse(cleaned.slice(start, end + 1));
 }
 
+function trimTagsToYouTubeLimit(tags, maxChars = 480) {
+  const out = [];
+  let total = 0;
+  for (const t of tags) {
+    const addLen = (out.length ? 2 : 0) + t.length;
+    if (total + addLen > maxChars) break;
+    out.push(t);
+    total += addLen;
+  }
+  return out;
+}
+
 function normalizeStoryboard(raw, fallbackIdea, { lang = 'en', style = 'dark', showCaptions } = {}) {
+  const channelConfig = loadChannelConfig();
   const slug =
     String(raw.slug || fallbackIdea || 'generated-short')
       .toLowerCase()
@@ -84,13 +102,15 @@ function normalizeStoryboard(raw, fallbackIdea, { lang = 'en', style = 'dark', s
       : [{ label: 'Result', value: 'Completed automatically', status: 'ok' }];
 
   const rawTags = Array.isArray(raw.youtube?.tags) ? raw.youtube.tags : [];
-  const cleanTags = Array.from(
-    new Set(
-      ['shorts', ...rawTags.map((t) => String(t).replace(/^#/, '').trim().toLowerCase())].filter(
-        Boolean
+  const cleanTags = trimTagsToYouTubeLimit(
+    Array.from(
+      new Set(
+        ['shorts', ...rawTags.map((t) => String(t).replace(/^#/, '').trim().toLowerCase())].filter(
+          Boolean
+        )
       )
     )
-  ).slice(0, 15);
+  );
 
   let title = String(
     raw.youtube?.title || raw.promptTitle || fallbackIdea || 'Daily Tech Shortcut'
@@ -100,21 +120,25 @@ function normalizeStoryboard(raw, fallbackIdea, { lang = 'en', style = 'dark', s
   }
   title = title.slice(0, 100);
 
-  let description = String(raw.youtube?.description || `${title}\n\n#shorts`).trim();
-  if (!/#shorts\b/i.test(description)) {
-    description = `${description}\n\n#shorts`;
-  }
+  const rawDescription = String(raw.youtube?.description || `${title}\n\n#shorts`).trim();
+  const description = composeYouTubeDescription({
+    hookLine: raw.hookBadge ? `${raw.hookBadge} — ${raw.promptTitle || title}` : '',
+    body: rawDescription,
+    hashtags: cleanTags.slice(0, 5),
+    isShort: true,
+    config: channelConfig,
+  });
 
   const normalizedStyle = style === 'neobrutalist' ? 'neobrutalist' : 'dark';
   const defaultShowCaptions = true;
 
-  return {
+  const normalized = {
     slug,
     lang: lang === 'ar' ? 'ar' : 'en',
     style: normalizedStyle,
     showCaptions: typeof showCaptions === 'boolean' ? showCaptions : defaultShowCaptions,
-    brandHandle: process.env.BRAND_HANDLE || '@Aawadallah',
-    brandBadge: process.env.BRAND_BADGE || 'A',
+    brandHandle: process.env.BRAND_HANDLE || channelConfig.brandHandle || '@Aawadallah',
+    brandBadge: process.env.BRAND_BADGE || channelConfig.brandBadge || 'A',
     commentKeyword: String(raw.commentKeyword || '').trim() || undefined,
     terminalCommand: String(raw.terminalCommand || '').trim() || undefined,
     hookBadge: String(raw.hookBadge || (lang === 'ar' ? 'توقف عن الطريقة اليدوية' : 'STOP doing this manually')).slice(0, 44),
@@ -151,10 +175,13 @@ function normalizeStoryboard(raw, fallbackIdea, { lang = 'en', style = 'dark', s
       title,
       description,
       tags: cleanTags,
+      pinnedComment: '',
     },
     durationInSeconds: Number(raw.durationInSeconds) || 35,
     captions: [],
   };
+  normalized.youtube.pinnedComment = buildPinnedComment(normalized, channelConfig);
+  return normalized;
 }
 
 async function resolveLmStudioModel(requestedModel) {
@@ -301,15 +328,21 @@ export async function planShort({
       ? `\n\nLANGUAGE REQUIREMENT: Write ALL user-facing fields (hookBadge, chaosTitle, chaosTag, stepLabel, actionSubtitle, promptBanner, promptTitle, promptLines, resultTitle, resultBadge, resultRows, ctaTitle, ctaSubtitle, voiceoverScript, youtube.title, youtube.description, youtube.tags) in crisp, natural Modern Standard Arabic (العربية الفصحى الحديثة والسلسة). Keep "slug" in English kebab-case (a-z0-9-) and keep CLI commands/product names in English where natural. Keep voiceoverScript around 65-95 Arabic words (30-40 seconds spoken). Include #shorts plus relevant Arabic hashtags.`
       : '';
 
+  const channelConfig = loadChannelConfig();
+  const styleBlock =
+    Array.isArray(channelConfig.voiceStyleGuide) && channelConfig.voiceStyleGuide.length > 0
+      ? `\n\nCHANNEL VOICE & RETENTION RULES:\n${channelConfig.voiceStyleGuide.map((r) => `- ${r}`).join('\n')}`
+      : '';
+
   let userPrompt;
   if (rawScript) {
-    userPrompt = `Convert this raw YouTube Short script into the JSON storyboard:${langInstruction}\n\n${rawScript}`;
+    userPrompt = `Convert this raw YouTube Short script into the JSON storyboard:${langInstruction}${styleBlock}\n\n${rawScript}`;
   } else if (researchContext) {
     userPrompt =
-      `Create a high-retention 35-second YouTube Short JSON storyboard for this idea: "${idea}"${langInstruction}\n\n` +
-      `VERIFIED WEB RESEARCH (base all technical facts & commands strictly on this):\n${researchContext}`;
+      `Create a high-retention 35-second YouTube Short JSON storyboard for this idea: "${idea}"${langInstruction}${styleBlock}\n\n` +
+      `VERIFIED WEB RESEARCH & SEARCH DEMAND (base all technical facts & commands strictly on this, and align title/tags with real viewer searches):\n${researchContext}`;
   } else {
-    userPrompt = `Create a high-retention 35-second YouTube Short JSON storyboard for this idea: "${idea}"${langInstruction}`;
+    userPrompt = `Create a high-retention 35-second YouTube Short JSON storyboard for this idea: "${idea}"${langInstruction}${styleBlock}`;
   }
 
   const content =
