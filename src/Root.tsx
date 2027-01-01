@@ -26,6 +26,11 @@ import {
   UltraShortPropsSchema,
   type UltraShortProps,
 } from './compositions/UltraShort';
+import {
+  ClaudeSkills2027Short,
+  ClaudeSkills2027PropsSchema,
+  type ClaudeSkills2027Props,
+} from './compositions/ClaudeSkills2027Short';
 import { PromptHackPropsSchema, type PromptHackProps } from './types';
 
 const FPS = 30;
@@ -218,6 +223,33 @@ export const RemotionRoot: React.FC = () => {
         } as UltraShortProps}
         calculateMetadata={({ props }) => ({
           durationInFrames: Math.ceil(Math.max(5, props.durationInSeconds || 38) * FPS),
+        })}
+      />
+      <Composition
+        id="ClaudeSkills2027Short"
+        component={ClaudeSkills2027Short}
+        schema={ClaudeSkills2027PropsSchema}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={Math.ceil(42 * FPS)}
+        defaultProps={{
+          slug: 'top-20-claude-skills-2027',
+          composition: 'ClaudeSkills2027Short',
+          channel: 'tech',
+          lang: 'en',
+          style: 'dark',
+          showCaptions: true,
+          brandHandle: '@Aawadallah',
+          brandBadge: 'A',
+          durationInSeconds: 42,
+          captions: [],
+          skills: [],
+          voiceoverScript: '',
+          youtube: { title: 'Preview', description: '', tags: [] },
+        } as ClaudeSkills2027Props}
+        calculateMetadata={({ props }) => ({
+          durationInFrames: Math.ceil(Math.max(5, props.durationInSeconds || 42) * FPS),
         })}
       />
     </>

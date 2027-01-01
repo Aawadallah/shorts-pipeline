@@ -128,7 +128,7 @@ export async function authorize({ forceReauth = false, channel = 'default' } = {
   return oAuth2Client;
 }
 
-async function attachPostUploadAssets(youtube, videoId, data) {
+async function attachPostUploadAssets(youtube, videoId, data, { privacy = 'private', postComment = false } = {}) {
   const slug = data.slug || 'short';
   let needsReauth = false;
 
@@ -205,6 +205,30 @@ async function attachPostUploadAssets(youtube, videoId, data) {
     } catch (err) {
       if (/insufficient|permission|scope/i.test(err.message)) needsReauth = true;
       console.warn(`[5/5 Upload] Playlist add skipped (${err.message})`);
+    }
+  }
+
+  // 4. Optional: automatically post the first comment (only works on public/unlisted videos)
+  if ((postComment || data.youtube?.autoPostComment) && privacy !== 'private') {
+    const commentText = data.youtube?.pinnedComment || buildPinnedComment(data);
+    if (commentText && commentText.trim()) {
+      try {
+        await youtube.commentThreads.insert({
+          part: ['snippet'],
+          requestBody: {
+            snippet: {
+              videoId,
+              topLevelComment: {
+                snippet: { textOriginal: commentText.trim() },
+              },
+            },
+          },
+        });
+        console.log(`[5/5 Upload] Posted first comment automatically (${commentText.trim().length} chars)!`);
+      } catch (err) {
+        if (/insufficient|permission|scope/i.test(err.message)) needsReauth = true;
+        console.warn(`[5/5 Upload] First comment skipped (${err.message})`);
+      }
     }
   }
 
@@ -316,7 +340,7 @@ export async function uploadShort(
     : `https://youtube.com/shorts/${videoId}`;
 
   console.log(`[5/5 Upload] Uploaded! Video ID: ${videoId}`);
-  await attachPostUploadAssets(youtube, videoId, data);
+  await attachPostUploadAssets(youtube, videoId, data, { privacy });
 
   const pinned = data.youtube?.pinnedComment || buildPinnedComment(data);
   console.log(`\n             YouTube Studio: ${studioUrl}`);
