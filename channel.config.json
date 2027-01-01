@@ -11,7 +11,7 @@
     },
     "coffee": {
       "label": "Specialty Coffee",
-      "brandHandle": "",
+      "brandHandle": "@BrewScienceLab2027",
       "tokenFile": "credentials/token-coffee.json",
       "defaultCategoryId": "26",
       "playlistKey": "coffee"
