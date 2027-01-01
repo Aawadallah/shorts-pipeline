@@ -1,0 +1,419 @@
+{
+  "slug": "ai-self-audit-prompt-2027",
+  "composition": "UltraShort",
+  "variant": "hostile-auditor",
+  "lang": "en",
+  "style": "dark",
+  "showCaptions": true,
+  "brandHandle": "@Aawadallah",
+  "brandBadge": "A",
+  "durationInSeconds": 32.23,
+  "captions": [
+    {
+      "text": "Stop",
+      "startMs": 270,
+      "endMs": 340
+    },
+    {
+      "text": "hitting",
+      "startMs": 340,
+      "endMs": 980
+    },
+    {
+      "text": "\"regenerate\"",
+      "startMs": 980,
+      "endMs": 1620
+    },
+    {
+      "text": "when",
+      "startMs": 1620,
+      "endMs": 1820
+    },
+    {
+      "text": "AI",
+      "startMs": 1820,
+      "endMs": 1940
+    },
+    {
+      "text": "gives",
+      "startMs": 1940,
+      "endMs": 2270
+    },
+    {
+      "text": "you",
+      "startMs": 2270,
+      "endMs": 2500
+    },
+    {
+      "text": "a",
+      "startMs": 2500,
+      "endMs": 2540
+    },
+    {
+      "text": "generic",
+      "startMs": 2540,
+      "endMs": 3130
+    },
+    {
+      "text": "answer.",
+      "startMs": 3130,
+      "endMs": 3880
+    },
+    {
+      "text": "Use",
+      "startMs": 3880,
+      "endMs": 4110
+    },
+    {
+      "text": "the",
+      "startMs": 4110,
+      "endMs": 4340
+    },
+    {
+      "text": "hostile",
+      "startMs": 4340,
+      "endMs": 4890
+    },
+    {
+      "text": "auditor",
+      "startMs": 4890,
+      "endMs": 5440
+    },
+    {
+      "text": "trick",
+      "startMs": 5440,
+      "endMs": 5820
+    },
+    {
+      "text": "instead.",
+      "startMs": 5820,
+      "endMs": 6840
+    },
+    {
+      "text": "After",
+      "startMs": 6840,
+      "endMs": 7160
+    },
+    {
+      "text": "your",
+      "startMs": 7160,
+      "endMs": 7400
+    },
+    {
+      "text": "normal",
+      "startMs": 7400,
+      "endMs": 7780
+    },
+    {
+      "text": "prompt,",
+      "startMs": 7780,
+      "endMs": 8300
+    },
+    {
+      "text": "add",
+      "startMs": 8300,
+      "endMs": 8570
+    },
+    {
+      "text": "three",
+      "startMs": 8570,
+      "endMs": 8970
+    },
+    {
+      "text": "lines.",
+      "startMs": 8970,
+      "endMs": 9400
+    },
+    {
+      "text": "Complete",
+      "startMs": 9400,
+      "endMs": 9930
+    },
+    {
+      "text": "the",
+      "startMs": 9930,
+      "endMs": 10090
+    },
+    {
+      "text": "task,",
+      "startMs": 10090,
+      "endMs": 10630
+    },
+    {
+      "text": "then",
+      "startMs": 10630,
+      "endMs": 10720
+    },
+    {
+      "text": "switch",
+      "startMs": 10720,
+      "endMs": 11080
+    },
+    {
+      "text": "roles",
+      "startMs": 11080,
+      "endMs": 11400
+    },
+    {
+      "text": "to",
+      "startMs": 11400,
+      "endMs": 11600
+    },
+    {
+      "text": "a",
+      "startMs": 11600,
+      "endMs": 11640
+    },
+    {
+      "text": "strict",
+      "startMs": 11640,
+      "endMs": 12010
+    },
+    {
+      "text": "skeptical",
+      "startMs": 12010,
+      "endMs": 12810
+    },
+    {
+      "text": "auditor.",
+      "startMs": 12810,
+      "endMs": 13840
+    },
+    {
+      "text": "Flag",
+      "startMs": 13840,
+      "endMs": 14120
+    },
+    {
+      "text": "unsupported",
+      "startMs": 14120,
+      "endMs": 14900
+    },
+    {
+      "text": "claims,",
+      "startMs": 14900,
+      "endMs": 15630
+    },
+    {
+      "text": "logical",
+      "startMs": 15630,
+      "endMs": 15940
+    },
+    {
+      "text": "leaps,",
+      "startMs": 15940,
+      "endMs": 16450
+    },
+    {
+      "text": "and",
+      "startMs": 16450,
+      "endMs": 16650
+    },
+    {
+      "text": "robotic",
+      "startMs": 16650,
+      "endMs": 17240
+    },
+    {
+      "text": "buzzwords.",
+      "startMs": 17240,
+      "endMs": 18040
+    },
+    {
+      "text": "Finally,",
+      "startMs": 18040,
+      "endMs": 18920
+    },
+    {
+      "text": "rewrite",
+      "startMs": 18920,
+      "endMs": 19340
+    },
+    {
+      "text": "the",
+      "startMs": 19340,
+      "endMs": 19580
+    },
+    {
+      "text": "draft",
+      "startMs": 19580,
+      "endMs": 20000
+    },
+    {
+      "text": "once",
+      "startMs": 20000,
+      "endMs": 20310
+    },
+    {
+      "text": "to",
+      "startMs": 20310,
+      "endMs": 20470
+    },
+    {
+      "text": "eliminate",
+      "startMs": 20470,
+      "endMs": 21210
+    },
+    {
+      "text": "every",
+      "startMs": 21210,
+      "endMs": 21540
+    },
+    {
+      "text": "flaw.",
+      "startMs": 21540,
+      "endMs": 22240
+    },
+    {
+      "text": "Same",
+      "startMs": 22240,
+      "endMs": 22520
+    },
+    {
+      "text": "model",
+      "startMs": 22520,
+      "endMs": 22800
+    },
+    {
+      "text": "dramatically",
+      "startMs": 22800,
+      "endMs": 23580
+    },
+    {
+      "text": "sharper",
+      "startMs": 23580,
+      "endMs": 24010
+    },
+    {
+      "text": "results",
+      "startMs": 24010,
+      "endMs": 24490
+    },
+    {
+      "text": "in",
+      "startMs": 24490,
+      "endMs": 24710
+    },
+    {
+      "text": "ChatGPT,",
+      "startMs": 24710,
+      "endMs": 25980
+    },
+    {
+      "text": "Claude,",
+      "startMs": 25980,
+      "endMs": 26640
+    },
+    {
+      "text": "or",
+      "startMs": 26640,
+      "endMs": 26820
+    },
+    {
+      "text": "Gemini.",
+      "startMs": 26820,
+      "endMs": 27480
+    },
+    {
+      "text": "Pause",
+      "startMs": 27480,
+      "endMs": 27850
+    },
+    {
+      "text": "to",
+      "startMs": 27850,
+      "endMs": 28060
+    },
+    {
+      "text": "screenshot",
+      "startMs": 28060,
+      "endMs": 28830
+    },
+    {
+      "text": "the",
+      "startMs": 28830,
+      "endMs": 28970
+    },
+    {
+      "text": "prompt",
+      "startMs": 28970,
+      "endMs": 29470
+    },
+    {
+      "text": "and",
+      "startMs": 29470,
+      "endMs": 29640
+    },
+    {
+      "text": "follow",
+      "startMs": 29640,
+      "endMs": 30090
+    },
+    {
+      "text": "for",
+      "startMs": 30090,
+      "endMs": 30340
+    },
+    {
+      "text": "daily",
+      "startMs": 30340,
+      "endMs": 30680
+    },
+    {
+      "text": "AI",
+      "startMs": 30680,
+      "endMs": 30830
+    },
+    {
+      "text": "tips.",
+      "startMs": 30830,
+      "endMs": 31400
+    }
+  ],
+  "voiceoverScript": "Stop hitting regenerate when AI gives you a generic answer. Use the hostile auditor trick instead. After your normal prompt, add three lines: complete the task, then switch roles to a strict skeptical auditor. Flag unsupported claims, logical leaps, and robotic buzzwords. Finally, rewrite the draft once to eliminate every flaw. Same model, dramatically sharper results in ChatGPT, Claude, or Gemini. Pause to screenshot the prompt, and follow for daily AI tips.",
+  "youtube": {
+    "title": "The Hostile Auditor Prompt That Fixes AI Answers #shorts",
+    "tags": [
+      "shorts",
+      "prompt engineering tips",
+      "ai prompt hacks",
+      "stop ai hallucinations",
+      "chatgpt tips",
+      "claude tips",
+      "gemini tips",
+      "ai tips and tricks",
+      "best ai tools 2027",
+      "ai tips 2027",
+      "productivity",
+      "aawadallah"
+    ],
+    "playlistKey": "aiTips",
+    "pinnedQuestion": "Want more copy-paste prompts like this one? Drop your toughest AI task below.",
+    "description": "Stop clicking regenerate \u2014 make AI grade its own homework first.\n\n\ud83d\udcbb Full Source Code & Setup Guide (Free): https://github.com/Aawadallah/shorts-pipeline\n\ud83d\udcfa Watch the Full AI Tips Playlist: https://www.youtube.com/playlist?list=PLGsrcE3Cja0o\n\nAdd this 3-line Hostile Auditor pass to any prompt:\n1. Complete the task normally.\n2. Switch roles to a strict, skeptical auditor. Flag unsupported claims, logic gaps, and robotic filler.\n3. Rewrite once to eliminate every flaw.\n\n#shorts #PromptEngineering #AI #ChatGPT #Claude #AITips",
+    "pinnedComment": "\ud83d\udcbb Grab the full source code & setup guide here: https://github.com/Aawadallah/shorts-pipeline\n\n\ud83d\udcfa Watch the Full AI Tips Playlist: https://www.youtube.com/playlist?list=PLGsrcE3Cja0o\n\n\ud83d\udc47 Want more copy-paste prompts like this one? Drop your toughest AI task below."
+  },
+  "audioFile": "ai-self-audit-prompt-2027.wav",
+  "scenes": [
+    {
+      "id": "hook",
+      "startSec": 0.0,
+      "endSec": 6.84
+    },
+    {
+      "id": "s2",
+      "startSec": 6.84,
+      "endSec": 13.84
+    },
+    {
+      "id": "s1",
+      "startSec": 13.84,
+      "endSec": 22.24
+    },
+    {
+      "id": "outro",
+      "startSec": 22.24,
+      "endSec": 32.23
+    }
+  ],
+  "bgmFile": "ai-self-audit-prompt-2027-bgm.wav"
+}

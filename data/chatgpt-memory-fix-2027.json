@@ -1,0 +1,444 @@
+{
+  "slug": "chatgpt-memory-fix-2027",
+  "composition": "UltraShort",
+  "variant": "memory-fix",
+  "lang": "en",
+  "style": "dark",
+  "showCaptions": true,
+  "brandHandle": "@Aawadallah",
+  "brandBadge": "A",
+  "durationInSeconds": 31.48,
+  "captions": [
+    {
+      "text": "ChatGPT",
+      "startMs": 280,
+      "endMs": 640
+    },
+    {
+      "text": "memory",
+      "startMs": 640,
+      "endMs": 1200
+    },
+    {
+      "text": "full",
+      "startMs": 1200,
+      "endMs": 1580
+    },
+    {
+      "text": "or",
+      "startMs": 1580,
+      "endMs": 1750
+    },
+    {
+      "text": "giving",
+      "startMs": 1750,
+      "endMs": 2310
+    },
+    {
+      "text": "you",
+      "startMs": 2310,
+      "endMs": 2640
+    },
+    {
+      "text": "weirdly",
+      "startMs": 2640,
+      "endMs": 2980
+    },
+    {
+      "text": "wrong",
+      "startMs": 2980,
+      "endMs": 3200
+    },
+    {
+      "text": "answers",
+      "startMs": 3200,
+      "endMs": 4120
+    },
+    {
+      "text": "stale",
+      "startMs": 4120,
+      "endMs": 4290
+    },
+    {
+      "text": "notes",
+      "startMs": 4290,
+      "endMs": 4650
+    },
+    {
+      "text": "are",
+      "startMs": 4650,
+      "endMs": 4920
+    },
+    {
+      "text": "quietly",
+      "startMs": 4920,
+      "endMs": 5260
+    },
+    {
+      "text": "poisoning",
+      "startMs": 5260,
+      "endMs": 5920
+    },
+    {
+      "text": "every",
+      "startMs": 5920,
+      "endMs": 6230
+    },
+    {
+      "text": "new",
+      "startMs": 6230,
+      "endMs": 6460
+    },
+    {
+      "text": "chat",
+      "startMs": 6460,
+      "endMs": 6680
+    },
+    {
+      "text": "Run",
+      "startMs": 6680,
+      "endMs": 6970
+    },
+    {
+      "text": "this",
+      "startMs": 6970,
+      "endMs": 7780
+    },
+    {
+      "text": "one",
+      "startMs": 7780,
+      "endMs": 7890
+    },
+    {
+      "text": "diagnostic",
+      "startMs": 7890,
+      "endMs": 8880
+    },
+    {
+      "text": "prompt",
+      "startMs": 8880,
+      "endMs": 9560
+    },
+    {
+      "text": "Summarize",
+      "startMs": 9560,
+      "endMs": 10240
+    },
+    {
+      "text": "everything",
+      "startMs": 10240,
+      "endMs": 10830
+    },
+    {
+      "text": "you",
+      "startMs": 10830,
+      "endMs": 11030
+    },
+    {
+      "text": "remember",
+      "startMs": 11030,
+      "endMs": 11570
+    },
+    {
+      "text": "about",
+      "startMs": 11570,
+      "endMs": 11920
+    },
+    {
+      "text": "my",
+      "startMs": 11920,
+      "endMs": 12030
+    },
+    {
+      "text": "goals",
+      "startMs": 12030,
+      "endMs": 12400
+    },
+    {
+      "text": "tone",
+      "startMs": 12400,
+      "endMs": 12810
+    },
+    {
+      "text": "and",
+      "startMs": 12810,
+      "endMs": 13060
+    },
+    {
+      "text": "active",
+      "startMs": 13060,
+      "endMs": 13750
+    },
+    {
+      "text": "projects",
+      "startMs": 13750,
+      "endMs": 14100
+    },
+    {
+      "text": "in",
+      "startMs": 14100,
+      "endMs": 14210
+    },
+    {
+      "text": "under",
+      "startMs": 14210,
+      "endMs": 14600
+    },
+    {
+      "text": "400",
+      "startMs": 14600,
+      "endMs": 15220
+    },
+    {
+      "text": "words",
+      "startMs": 15220,
+      "endMs": 15840
+    },
+    {
+      "text": "and",
+      "startMs": 15840,
+      "endMs": 15930
+    },
+    {
+      "text": "flag",
+      "startMs": 15930,
+      "endMs": 16150
+    },
+    {
+      "text": "outdated",
+      "startMs": 16150,
+      "endMs": 16800
+    },
+    {
+      "text": "assumptions",
+      "startMs": 16800,
+      "endMs": 17500
+    },
+    {
+      "text": "So",
+      "startMs": 17500,
+      "endMs": 17750
+    },
+    {
+      "text": "I",
+      "startMs": 17750,
+      "endMs": 17870
+    },
+    {
+      "text": "can",
+      "startMs": 17870,
+      "endMs": 18240
+    },
+    {
+      "text": "delete",
+      "startMs": 18240,
+      "endMs": 18700
+    },
+    {
+      "text": "them",
+      "startMs": 18700,
+      "endMs": 19500
+    },
+    {
+      "text": "Keep",
+      "startMs": 19500,
+      "endMs": 19870
+    },
+    {
+      "text": "what",
+      "startMs": 19870,
+      "endMs": 20120
+    },
+    {
+      "text": "fits",
+      "startMs": 20120,
+      "endMs": 20510
+    },
+    {
+      "text": "purge",
+      "startMs": 20510,
+      "endMs": 20820
+    },
+    {
+      "text": "the",
+      "startMs": 20820,
+      "endMs": 21050
+    },
+    {
+      "text": "rest",
+      "startMs": 21050,
+      "endMs": 21380
+    },
+    {
+      "text": "and",
+      "startMs": 21380,
+      "endMs": 21590
+    },
+    {
+      "text": "bonus",
+      "startMs": 21590,
+      "endMs": 21990
+    },
+    {
+      "text": "paste",
+      "startMs": 21990,
+      "endMs": 22560
+    },
+    {
+      "text": "that",
+      "startMs": 22560,
+      "endMs": 22610
+    },
+    {
+      "text": "clean",
+      "startMs": 22610,
+      "endMs": 22950
+    },
+    {
+      "text": "summary",
+      "startMs": 22950,
+      "endMs": 23430
+    },
+    {
+      "text": "into",
+      "startMs": 23430,
+      "endMs": 23700
+    },
+    {
+      "text": "Claude",
+      "startMs": 23700,
+      "endMs": 24120
+    },
+    {
+      "text": "or",
+      "startMs": 24120,
+      "endMs": 24240
+    },
+    {
+      "text": "Gemini",
+      "startMs": 24240,
+      "endMs": 24680
+    },
+    {
+      "text": "to",
+      "startMs": 24680,
+      "endMs": 24790
+    },
+    {
+      "text": "move",
+      "startMs": 24790,
+      "endMs": 25060
+    },
+    {
+      "text": "your",
+      "startMs": 25060,
+      "endMs": 25330
+    },
+    {
+      "text": "context",
+      "startMs": 25330,
+      "endMs": 25830
+    },
+    {
+      "text": "in",
+      "startMs": 25830,
+      "endMs": 25950
+    },
+    {
+      "text": "10",
+      "startMs": 25950,
+      "endMs": 26360
+    },
+    {
+      "text": "seconds",
+      "startMs": 26360,
+      "endMs": 26960
+    },
+    {
+      "text": "Save",
+      "startMs": 28110,
+      "endMs": 28140
+    },
+    {
+      "text": "this",
+      "startMs": 28140,
+      "endMs": 28460
+    },
+    {
+      "text": "and",
+      "startMs": 28460,
+      "endMs": 28700
+    },
+    {
+      "text": "follow",
+      "startMs": 28700,
+      "endMs": 29220
+    },
+    {
+      "text": "for",
+      "startMs": 29220,
+      "endMs": 29430
+    },
+    {
+      "text": "daily",
+      "startMs": 29430,
+      "endMs": 29840
+    },
+    {
+      "text": "AI",
+      "startMs": 29840,
+      "endMs": 30000
+    },
+    {
+      "text": "tips.",
+      "startMs": 30000,
+      "endMs": 30440
+    }
+  ],
+  "voiceoverScript": "ChatGPT memory full? Or giving you weirdly wrong answers? Stale notes are quietly poisoning every new chat. Run this one diagnostic prompt: Summarize everything you remember about my goals, tone, and active projects in under four hundred words, and flag outdated assumptions so I can delete them. Keep what fits, purge the rest, and bonus: paste that clean summary into Claude or Gemini to move your context in ten seconds. Save this and follow for daily AI tips.",
+  "youtube": {
+    "title": "Fix ChatGPT Memory Full & Bad Answers in 1 Prompt #shorts",
+    "tags": [
+      "shorts",
+      "chatgpt memory",
+      "chatgpt memory full",
+      "chatgpt memory summary",
+      "chatgpt memory to claude",
+      "chatgpt memory delete",
+      "chatgpt tips",
+      "ai tips",
+      "prompt engineering",
+      "claude",
+      "ai tips 2027",
+      "aawadallah"
+    ],
+    "playlistKey": "aiTips",
+    "pinnedQuestion": "Did you find any weirdly outdated facts inside your AI memory?",
+    "description": "Fix ChatGPT memory full & stale assumptions in 10 seconds.\n\n\ud83d\udcbb Full Source Code & Setup Guide (Free): https://github.com/Aawadallah/shorts-pipeline\n\ud83d\udcfa Watch the Full AI Tips Playlist: https://www.youtube.com/playlist?list=PLGsrcE3Cja0o\n\nCopy-paste prompt:\n\"Summarize everything you remember about my goals, tone, and active projects in under 400 words. Flag outdated assumptions so I can delete them.\"\n\nBonus: Paste that clean summary into Claude or Gemini to migrate your context fast.\n\n#shorts #ChatGPT #Claude #PromptEngineering #AITips",
+    "pinnedComment": "\ud83d\udcbb Grab the full source code & setup guide here: https://github.com/Aawadallah/shorts-pipeline\n\n\ud83d\udcfa Watch the Full AI Tips Playlist: https://www.youtube.com/playlist?list=PLGsrcE3Cja0o\n\n\ud83d\udc47 Did you find any weirdly outdated facts inside your AI memory?"
+  },
+  "audioFile": "chatgpt-memory-fix-2027.wav",
+  "scenes": [
+    {
+      "id": "hook",
+      "startSec": 0.0,
+      "endSec": 6.68
+    },
+    {
+      "id": "s1",
+      "startSec": 6.68,
+      "endSec": 19.2
+    },
+    {
+      "id": "s2",
+      "startSec": 19.2,
+      "endSec": 23.2
+    },
+    {
+      "id": "outro",
+      "startSec": 23.2,
+      "endSec": 31.48
+    }
+  ],
+  "bgmFile": "chatgpt-memory-fix-2027-bgm.wav"
+}

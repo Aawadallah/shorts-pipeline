@@ -16,6 +16,11 @@ import {
   YouTubeThumbnail,
   type ThumbnailProps,
 } from './compositions/YouTubeThumbnail';
+import {
+  UltraShort,
+  UltraShortPropsSchema,
+  type UltraShortProps,
+} from './compositions/UltraShort';
 import { PromptHackPropsSchema, type PromptHackProps } from './types';
 
 const FPS = 30;
@@ -158,6 +163,31 @@ export const RemotionRoot: React.FC = () => {
         defaultProps={{
           brandHandle: '@Aawadallah',
         } as ThumbnailProps}
+      />
+      <Composition
+        id="UltraShort"
+        component={UltraShort}
+        schema={UltraShortPropsSchema}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={Math.ceil(38 * FPS)}
+        defaultProps={{
+          slug: 'ultra-short-preview',
+          variant: 'vs-models',
+          lang: 'en',
+          style: 'dark',
+          showCaptions: true,
+          brandHandle: '@Aawadallah',
+          brandBadge: 'A',
+          durationInSeconds: 38,
+          captions: [],
+          voiceoverScript: '',
+          youtube: { title: 'Preview', description: '', tags: [] },
+        } as UltraShortProps}
+        calculateMetadata={({ props }) => ({
+          durationInFrames: Math.ceil(Math.max(5, props.durationInSeconds || 38) * FPS),
+        })}
       />
     </>
   );

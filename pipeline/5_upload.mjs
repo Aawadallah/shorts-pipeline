@@ -285,7 +285,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   } else {
     const updateIdx = args.indexOf('--update');
     const updateVideoId = updateIdx !== -1 ? args[updateIdx + 1] : null;
-    const inputPath = args.find((a, i) => !a.startsWith('--') && i !== updateIdx + 1);
+    const inputPath = args.find((a, i) => !a.startsWith('--') && (updateIdx === -1 || i !== updateIdx + 1));
     const privacy = args.includes('--public')
       ? 'public'
       : args.includes('--unlisted')
