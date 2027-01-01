@@ -14,7 +14,8 @@
       "brandHandle": "@BrewScienceLab2027",
       "tokenFile": "credentials/token-coffee.json",
       "defaultCategoryId": "26",
-      "playlistKey": "coffee"
+      "playlistKey": "coffee",
+      "channelId": "UCLB642GFodLmaHw-3hXcp0w"
     }
   },
   "repoUrl": "https://github.com/Aawadallah/shorts-pipeline",
@@ -86,7 +87,8 @@
     "aiPipelines": "PLGsrcE3Cja0o",
     "claudeTips": "PLGsrcE3Cja0o",
     "localAi": "PLGsrcE3Cja0o",
-    "coffee": "PLSHkjy-oFvTI"
+    "coffee": "PLJvjnAHZx7E8",
+    "coffeeLegacy": "PLSHkjy-oFvTI"
   },
   "disclaimer": "Disclaimer: Results vary depending on niche, consistency, originality, and audience demand. Automation accelerates production, not guaranteed income. Some links above may be affiliate links at no extra cost to you.",
   "defaultPinnedQuestion": "Which part of this local AI pipeline would you customize first — research, voice, or Remotion visuals?",
