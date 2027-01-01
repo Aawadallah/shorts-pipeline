@@ -17,6 +17,11 @@ import {
   type ThumbnailProps,
 } from './compositions/YouTubeThumbnail';
 import {
+  CoffeeShort,
+  CoffeeShortPropsSchema,
+  type CoffeeShortProps,
+} from './compositions/CoffeeShort';
+import {
   UltraShort,
   UltraShortPropsSchema,
   type UltraShortProps,
@@ -163,6 +168,32 @@ export const RemotionRoot: React.FC = () => {
         defaultProps={{
           brandHandle: '@Aawadallah',
         } as ThumbnailProps}
+      />
+      <Composition
+        id="CoffeeShort"
+        component={CoffeeShort}
+        schema={CoffeeShortPropsSchema}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={Math.ceil(34 * FPS)}
+        defaultProps={{
+          slug: 'coffee-short-preview',
+          variant: 'high-pour-science',
+          lang: 'en',
+          style: 'dark',
+          showCaptions: true,
+          brandHandle: '@Aawadallah',
+          brandBadge: 'A',
+          headerPill: 'COFFEE SCIENCE',
+          durationInSeconds: 34,
+          captions: [],
+          voiceoverScript: '',
+          youtube: { title: 'Preview', description: '', tags: [] },
+        } as CoffeeShortProps}
+        calculateMetadata={({ props }) => ({
+          durationInFrames: Math.ceil(Math.max(5, props.durationInSeconds || 34) * FPS),
+        })}
       />
       <Composition
         id="UltraShort"

@@ -168,7 +168,7 @@ if __name__ == "__main__":
     json_path = pathlib.Path(sys.argv[1]).resolve()
     data = json.loads(json_path.read_text())
     duration_s = float(data.get("durationInSeconds", 195.0))
-    chapters_s = [float(ch["startSec"]) for ch in data.get("chapters", [])]
+    chapters_s = [float(ch["startSec"]) for ch in (data.get("chapters") or data.get("scenes") or [])]
     bgm_name = f"{data['slug']}-bgm.wav"
     out_wav = json_path.parent.parent / "public" / bgm_name
     generate_bed(duration_s, chapters_s, out_wav)
