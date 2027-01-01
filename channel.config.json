@@ -36,6 +36,28 @@
       "url": ""
     }
   ],
+  "coffeeAffiliates": [
+    {
+      "emoji": "☕",
+      "label": "AeroPress Coffee Maker",
+      "url": ""
+    },
+    {
+      "emoji": "🫗",
+      "label": "Hario V60 Dripper",
+      "url": ""
+    },
+    {
+      "emoji": "⚙️",
+      "label": "Precision Hand Grinder",
+      "url": ""
+    },
+    {
+      "emoji": "⚖️",
+      "label": "Brew Scale with Timer",
+      "url": ""
+    }
+  ],
   "community": {
     "emoji": "💬",
     "label": "Join the Builder Community",
@@ -47,7 +69,8 @@
     "aiTips": "PLGsrcE3Cja0o",
     "aiPipelines": "PLGsrcE3Cja0o",
     "claudeTips": "PLGsrcE3Cja0o",
-    "localAi": "PLGsrcE3Cja0o"
+    "localAi": "PLGsrcE3Cja0o",
+    "coffee": ""
   },
   "disclaimer": "Disclaimer: Results vary depending on niche, consistency, originality, and audience demand. Automation accelerates production, not guaranteed income. Some links above may be affiliate links at no extra cost to you.",
   "defaultPinnedQuestion": "Which part of this local AI pipeline would you customize first — research, voice, or Remotion visuals?",
