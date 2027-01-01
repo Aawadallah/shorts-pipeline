@@ -52,7 +52,9 @@ Given a topic, idea, or raw script (plus optional verified web research), output
   "captions": []
 }
 
-CRITICAL ACCURACY RULE: When verified web research is provided, base ALL facts, product descriptions, and commands strictly on that research. Never invent fake commands or guess what an unfamiliar tool does.`;
+CRITICAL ACCURACY RULE: When verified web research is provided, base ALL facts, product descriptions, and commands strictly on that research. Never invent fake commands or guess what an unfamiliar tool does.
+
+PACKAGING-FIRST RULE: Before writing voiceoverScript, lock in a high-curiosity title + hookBadge angle (inspired by any outlier winners provided), then make the first 2-3 seconds of voiceoverScript immediately fulfill that promise with zero filler.`;
 
 function extractJsonObject(text) {
   const cleaned = text

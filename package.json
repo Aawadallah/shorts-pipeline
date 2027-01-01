@@ -8,6 +8,7 @@
     "studio": "remotion studio src/index.ts",
     "build:short": "node pipeline/run.mjs",
     "niche": "node pipeline/lib/niche_research.mjs",
+    "outliers": "node pipeline/lib/outlier_finder.mjs",
     "plan": "node pipeline/1_plan.mjs",
     "voice": "node pipeline/2_voice.mjs",
     "captions": "node pipeline/3_captions.mjs",

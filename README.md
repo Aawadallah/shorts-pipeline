@@ -10,7 +10,7 @@
 
 | Stage | Script / Command | Engine | Output |
 | --- | --- | --- | --- |
-| **0 · Demand & Research** | [`pipeline/0_research.mjs`](pipeline/0_research.mjs) · `npm run niche` | Live **YouTube Search Autocomplete + RPM scoring** + Gemini Search → Serper → GitHub/HN/Wikipedia | Verified facts + high-intent viewer keywords |
+| **0 · Demand, Outliers & Research** | [`pipeline/0_research.mjs`](pipeline/0_research.mjs) · `npm run niche` · `npm run outliers` | Live **YouTube Outliers (`views ÷ subs`)** + **Autocomplete/RPM scoring** + Gemini Search → Serper → GitHub/HN/Wikipedia | Verified facts + proven viral angles & keywords |
 | **1 · Plan JSON** | [`pipeline/1_plan.mjs`](pipeline/1_plan.mjs) · `npm run plan` | LM Studio (Gemma 4 / Ollama) or Gemini + `channel.config.json` voice style guide & CTA links | `data/<slug>.json` (script, scenes, description, tags, pinned comment) |
 | **2 · Voiceover** | [`pipeline/2_voice.mjs`](pipeline/2_voice.mjs) · `npm run voice` | **Kokoro-82M** (`kokoro-js`, local CPU, `≤22`-word chunks + `160ms` pauses) · Edge/Gemini TTS for Arabic | `public/<slug>.wav` |
 | **3 · Captions + SRT** | [`pipeline/3_captions.mjs`](pipeline/3_captions.mjs) · `npm run captions` | **Whisper.cpp** (`ggml-base.en.bin` / `ggml-small.bin` AR) + BPE merging + SubRip exporter | Exact word JSON + `output/<slug>.srt` |

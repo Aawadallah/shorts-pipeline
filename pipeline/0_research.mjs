@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { analyzeTopicDemand } from './lib/niche_research.mjs';
+import { findOutliers } from './lib/outlier_finder.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -194,30 +195,40 @@ export async function researchTopic(idea) {
         `- High-Intent Tags: ${demand.recommendedTags.slice(0, 10).join(', ')}`
       : '';
 
+  const outliers = await findOutliers(idea, { days: 45, maxResults: 15, mode: 'any' }).catch(() => []);
+  const outlierBlock =
+    outliers.length > 0
+      ? `[Proven US YouTube Outliers (Study Hook/Packaging — Never Copy)]\n` +
+        outliers
+          .slice(0, 5)
+          .map((o) => `- (${o.outlierRatio}× subs, ${o.views.toLocaleString()} views) ${o.title}`)
+          .join('\n')
+      : '';
+
   // 1. Best: Native Google Search via Gemini API (if GEMINI_API_KEY is configured)
   const geminiResult = await searchWithGeminiGoogleGrounding(idea);
   if (geminiResult) {
-    console.log('[0/5 Research] Grounded with Google Search (via Gemini) + YouTube Autocomplete.');
-    return [geminiResult, demandBlock].filter(Boolean).join('\n\n');
+    console.log('[0/5 Research] Grounded with Google Search (via Gemini) + YouTube Demand/Outliers.');
+    return [geminiResult, demandBlock, outlierBlock].filter(Boolean).join('\n\n');
   }
 
   // 2. Serper Google Search (if SERPER_API_KEY is configured)
   const serperResult = await searchWithSerper(idea);
   if (serperResult) {
-    console.log('[0/5 Research] Grounded with Google Search (via Serper) + YouTube Autocomplete.');
-    return [serperResult, demandBlock].filter(Boolean).join('\n\n');
+    console.log('[0/5 Research] Grounded with Google Search (via Serper) + YouTube Demand/Outliers.');
+    return [serperResult, demandBlock, outlierBlock].filter(Boolean).join('\n\n');
   }
 
   // 3. Free zero-key fallback: GitHub README + Hacker News + Wikipedia
   const keyless = await searchKeylessSources(idea);
   if (keyless) {
-    console.log('[0/5 Research] Grounded with GitHub README / HN / Wikipedia + YouTube Autocomplete.');
-    return [keyless, demandBlock].filter(Boolean).join('\n\n');
+    console.log('[0/5 Research] Grounded with GitHub README / HN / Wikipedia + YouTube Demand/Outliers.');
+    return [keyless, demandBlock, outlierBlock].filter(Boolean).join('\n\n');
   }
 
-  if (demandBlock) {
-    console.log('[0/5 Research] Grounded with YouTube Search Autocomplete.');
-    return demandBlock;
+  if (demandBlock || outlierBlock) {
+    console.log('[0/5 Research] Grounded with YouTube Demand & Outliers.');
+    return [demandBlock, outlierBlock].filter(Boolean).join('\n\n');
   }
 
   console.log('[0/5 Research] No external web results found — proceeding with model knowledge.');
