@@ -1,0 +1,506 @@
+{
+  "slug": "ai-privacy-toggles-2027",
+  "channel": "tech",
+  "composition": "UltraShort",
+  "variant": "privacy-toggles",
+  "lang": "en",
+  "style": "dark",
+  "showCaptions": true,
+  "brandHandle": "@Aawadallah",
+  "brandBadge": "A",
+  "durationInSeconds": 37.81,
+  "captions": [
+    {
+      "text": "By",
+      "startMs": 180,
+      "endMs": 300
+    },
+    {
+      "text": "default,",
+      "startMs": 300,
+      "endMs": 970
+    },
+    {
+      "text": "ChatGPT,",
+      "startMs": 970,
+      "endMs": 1760
+    },
+    {
+      "text": "Claude,",
+      "startMs": 1760,
+      "endMs": 2520
+    },
+    {
+      "text": "and",
+      "startMs": 2520,
+      "endMs": 2680
+    },
+    {
+      "text": "Gemini",
+      "startMs": 2680,
+      "endMs": 3020
+    },
+    {
+      "text": "train",
+      "startMs": 3020,
+      "endMs": 3340
+    },
+    {
+      "text": "on",
+      "startMs": 3340,
+      "endMs": 3440
+    },
+    {
+      "text": "your",
+      "startMs": 3440,
+      "endMs": 3700
+    },
+    {
+      "text": "personal",
+      "startMs": 3700,
+      "endMs": 4260
+    },
+    {
+      "text": "chats.",
+      "startMs": 4260,
+      "endMs": 5000
+    },
+    {
+      "text": "Flip",
+      "startMs": 5000,
+      "endMs": 5040
+    },
+    {
+      "text": "these",
+      "startMs": 5040,
+      "endMs": 5360
+    },
+    {
+      "text": "three",
+      "startMs": 5360,
+      "endMs": 5620
+    },
+    {
+      "text": "toggles",
+      "startMs": 5620,
+      "endMs": 6470
+    },
+    {
+      "text": "right",
+      "startMs": 6470,
+      "endMs": 6680
+    },
+    {
+      "text": "now.",
+      "startMs": 6680,
+      "endMs": 7840
+    },
+    {
+      "text": "In",
+      "startMs": 7840,
+      "endMs": 7990
+    },
+    {
+      "text": "ChatGPT,",
+      "startMs": 7990,
+      "endMs": 8670
+    },
+    {
+      "text": "Settings,",
+      "startMs": 8670,
+      "endMs": 9290
+    },
+    {
+      "text": "Data",
+      "startMs": 9290,
+      "endMs": 9570
+    },
+    {
+      "text": "Controls,",
+      "startMs": 9570,
+      "endMs": 10180
+    },
+    {
+      "text": "turn",
+      "startMs": 10180,
+      "endMs": 10480
+    },
+    {
+      "text": "off",
+      "startMs": 10480,
+      "endMs": 10710
+    },
+    {
+      "text": "improve",
+      "startMs": 10710,
+      "endMs": 11250
+    },
+    {
+      "text": "the",
+      "startMs": 11250,
+      "endMs": 11470
+    },
+    {
+      "text": "model",
+      "startMs": 11470,
+      "endMs": 11920
+    },
+    {
+      "text": "for",
+      "startMs": 11920,
+      "endMs": 12080
+    },
+    {
+      "text": "everyone.",
+      "startMs": 12080,
+      "endMs": 13000
+    },
+    {
+      "text": "Your",
+      "startMs": 13000,
+      "endMs": 13440
+    },
+    {
+      "text": "history",
+      "startMs": 13440,
+      "endMs": 13940
+    },
+    {
+      "text": "stays.",
+      "startMs": 13940,
+      "endMs": 15100
+    },
+    {
+      "text": "In",
+      "startMs": 15100,
+      "endMs": 15250
+    },
+    {
+      "text": "Claude,",
+      "startMs": 15250,
+      "endMs": 15830
+    },
+    {
+      "text": "Settings,",
+      "startMs": 15830,
+      "endMs": 16560
+    },
+    {
+      "text": "Privacy,",
+      "startMs": 16560,
+      "endMs": 17080
+    },
+    {
+      "text": "turn",
+      "startMs": 17080,
+      "endMs": 17370
+    },
+    {
+      "text": "off",
+      "startMs": 17370,
+      "endMs": 17610
+    },
+    {
+      "text": "help",
+      "startMs": 17610,
+      "endMs": 17880
+    },
+    {
+      "text": "improve",
+      "startMs": 17880,
+      "endMs": 18400
+    },
+    {
+      "text": "our",
+      "startMs": 18400,
+      "endMs": 18620
+    },
+    {
+      "text": "AI",
+      "startMs": 18620,
+      "endMs": 18760
+    },
+    {
+      "text": "models",
+      "startMs": 18760,
+      "endMs": 19360
+    },
+    {
+      "text": "or",
+      "startMs": 19360,
+      "endMs": 19370
+    },
+    {
+      "text": "tap",
+      "startMs": 19370,
+      "endMs": 19580
+    },
+    {
+      "text": "the",
+      "startMs": 19580,
+      "endMs": 19800
+    },
+    {
+      "text": "ghost",
+      "startMs": 19800,
+      "endMs": 20160
+    },
+    {
+      "text": "icon",
+      "startMs": 20160,
+      "endMs": 20560
+    },
+    {
+      "text": "for",
+      "startMs": 20560,
+      "endMs": 20950
+    },
+    {
+      "text": "Incognito",
+      "startMs": 20950,
+      "endMs": 21840
+    },
+    {
+      "text": "Chat.",
+      "startMs": 21840,
+      "endMs": 23040
+    },
+    {
+      "text": "In",
+      "startMs": 23040,
+      "endMs": 23160
+    },
+    {
+      "text": "Gemini,",
+      "startMs": 23160,
+      "endMs": 23630
+    },
+    {
+      "text": "turn",
+      "startMs": 23630,
+      "endMs": 24060
+    },
+    {
+      "text": "off",
+      "startMs": 24060,
+      "endMs": 24110
+    },
+    {
+      "text": "Keep",
+      "startMs": 24110,
+      "endMs": 24350
+    },
+    {
+      "text": "Activity,",
+      "startMs": 24350,
+      "endMs": 24950
+    },
+    {
+      "text": "because",
+      "startMs": 24950,
+      "endMs": 25290
+    },
+    {
+      "text": "human-reviewed",
+      "startMs": 25290,
+      "endMs": 26160
+    },
+    {
+      "text": "chats",
+      "startMs": 26160,
+      "endMs": 26460
+    },
+    {
+      "text": "stay",
+      "startMs": 26460,
+      "endMs": 26720
+    },
+    {
+      "text": "for",
+      "startMs": 26720,
+      "endMs": 26910
+    },
+    {
+      "text": "up",
+      "startMs": 26910,
+      "endMs": 27100
+    },
+    {
+      "text": "to",
+      "startMs": 27100,
+      "endMs": 27150
+    },
+    {
+      "text": "three",
+      "startMs": 27150,
+      "endMs": 27560
+    },
+    {
+      "text": "years",
+      "startMs": 27560,
+      "endMs": 27960
+    },
+    {
+      "text": "even",
+      "startMs": 27960,
+      "endMs": 28200
+    },
+    {
+      "text": "after",
+      "startMs": 28200,
+      "endMs": 28520
+    },
+    {
+      "text": "you",
+      "startMs": 28520,
+      "endMs": 28890
+    },
+    {
+      "text": "delete",
+      "startMs": 28890,
+      "endMs": 29200
+    },
+    {
+      "text": "them.",
+      "startMs": 29200,
+      "endMs": 30520
+    },
+    {
+      "text": "Also",
+      "startMs": 30520,
+      "endMs": 30800
+    },
+    {
+      "text": "skip",
+      "startMs": 30800,
+      "endMs": 31020
+    },
+    {
+      "text": "thumbs-up",
+      "startMs": 31020,
+      "endMs": 31530
+    },
+    {
+      "text": "feedback",
+      "startMs": 31530,
+      "endMs": 32050
+    },
+    {
+      "text": "on",
+      "startMs": 32050,
+      "endMs": 32170
+    },
+    {
+      "text": "sensitive",
+      "startMs": 32170,
+      "endMs": 32750
+    },
+    {
+      "text": "chats.",
+      "startMs": 32750,
+      "endMs": 33410
+    },
+    {
+      "text": "Screenshot",
+      "startMs": 33410,
+      "endMs": 33830
+    },
+    {
+      "text": "this",
+      "startMs": 33830,
+      "endMs": 34070
+    },
+    {
+      "text": "cheat",
+      "startMs": 34070,
+      "endMs": 34410
+    },
+    {
+      "text": "sheet",
+      "startMs": 34410,
+      "endMs": 34930
+    },
+    {
+      "text": "and",
+      "startMs": 34930,
+      "endMs": 35000
+    },
+    {
+      "text": "follow",
+      "startMs": 35000,
+      "endMs": 35360
+    },
+    {
+      "text": "for",
+      "startMs": 35360,
+      "endMs": 35560
+    },
+    {
+      "text": "daily",
+      "startMs": 35560,
+      "endMs": 36130
+    },
+    {
+      "text": "AI",
+      "startMs": 36130,
+      "endMs": 36350
+    },
+    {
+      "text": "tips.",
+      "startMs": 36350,
+      "endMs": 36840
+    }
+  ],
+  "voiceoverScript": "By default, ChatGPT, Claude, and Gemini train on your personal chats. Flip these three toggles right now. In ChatGPT: Settings, Data Controls, turn off Improve the model for everyone. Your history stays. In Claude: Settings, Privacy, turn off Help improve our AI models — or tap the ghost icon for Incognito Chat. In Gemini: turn off Keep Activity, because human-reviewed chats stay for up to three years even after you delete them. Also skip thumbs-up feedback on sensitive chats. Screenshot this cheat sheet, and follow for daily AI tips.",
+  "youtube": {
+    "title": "Stop AI From Training on Your Chats (3 Toggles) #shorts",
+    "tags": [
+      "shorts",
+      "chatgpt privacy settings",
+      "stop chatgpt training",
+      "chatgpt data controls",
+      "chatgpt temporary chat",
+      "claude incognito chat",
+      "claude privacy settings",
+      "gemini keep activity",
+      "ai privacy tips",
+      "chatgpt tips",
+      "claude tips",
+      "ai tips 2027",
+      "aawadallah"
+    ],
+    "playlistKey": "aiTips",
+    "pinnedQuestion": "Which of these 3 AI privacy toggles was still turned ON in your account?",
+    "description": "By default, personal ChatGPT, Claude, and Gemini accounts can train on your chats. Here are the 3 toggles to flip right now:\n\n💻 Full Source Code & Setup Guide (Free): https://github.com/Aawadallah/shorts-pipeline\n📺 Watch the Full AI Tips Playlist: https://www.youtube.com/playlist?list=PLGsrcE3Cja0o\n\n• ChatGPT: Settings → Data controls → Turn off \"Improve the model for everyone\" (history stays; Temporary Chat stays out of history & training).\n• Claude: Settings → Privacy → Turn off \"Help improve our AI models\" (or tap the ghost icon for Incognito Chat).\n• Gemini: Turn off \"Keep Activity\" (chats pulled for human review can remain up to 3 years even after deleting history).\nHeads-up: clicking thumbs-up/thumbs-down feedback can still share that chat for training.\n\n#shorts #ChatGPT #Claude #Gemini #AIPrivacy #AITips",
+    "pinnedComment": "💻 Grab the full source code & setup guide here: https://github.com/Aawadallah/shorts-pipeline\n\n📺 Watch the Full AI Tips Playlist: https://www.youtube.com/playlist?list=PLGsrcE3Cja0o\n\n👇 Which of these 3 AI privacy toggles was still turned ON in your account?"
+  },
+  "audioFile": "ai-privacy-toggles-2027.wav",
+  "scenes": [
+    {
+      "id": "hook",
+      "startSec": 0,
+      "endSec": 7.84
+    },
+    {
+      "id": "s1",
+      "startSec": 7.84,
+      "endSec": 15.1
+    },
+    {
+      "id": "s2",
+      "startSec": 15.1,
+      "endSec": 23.04
+    },
+    {
+      "id": "s3",
+      "startSec": 23.04,
+      "endSec": 30.52
+    },
+    {
+      "id": "outro",
+      "startSec": 30.52,
+      "endSec": 37.81
+    }
+  ],
+  "bgmFile": "ai-privacy-toggles-2027-bgm.wav"
+}

@@ -25,7 +25,7 @@ export const UltraShortSceneTimingSchema = z.object({
 export const UltraShortPropsSchema = z.object({
   slug: z.string(),
   composition: z.string().optional(),
-  variant: z.enum(['vs-models', 'memory-fix', 'hostile-auditor']),
+  variant: z.enum(['vs-models', 'memory-fix', 'hostile-auditor', 'privacy-toggles']),
   lang: z.enum(['en', 'ar']).default('en'),
   style: z.enum(['dark', 'neobrutalist']).default('dark'),
   showCaptions: z.boolean().default(true),
@@ -967,12 +967,307 @@ const AudOutro: React.FC = () => {
 };
 
 /* -------------------------------------------------------------------------- */
+/* VARIANT 4: 3 AI PRIVACY TOGGLES (CHATGPT / CLAUDE / GEMINI)                */
+/* -------------------------------------------------------------------------- */
+const ToggleSwitch: React.FC<{
+  on: boolean;
+  progress: number; // 0 = ON (red/danger), 1 = OFF (green/protected)
+  size?: 'sm' | 'lg';
+}> = ({ on: _on, progress, size = 'lg' }) => {
+  const w = size === 'lg' ? 168 : 96;
+  const h = size === 'lg' ? 88 : 52;
+  const knob = size === 'lg' ? 68 : 38;
+  const pad = (h - knob) / 2;
+  const left = interpolate(progress, [0, 1], [w - knob - pad, pad]);
+  const bg = progress < 0.5 ? '#EF4444' : '#10B981';
+  const glow = progress < 0.5 ? 'rgba(239,68,68,0.55)' : 'rgba(16,185,129,0.55)';
+  return (
+    <div
+      style={{
+        position: 'relative',
+        width: w,
+        height: h,
+        borderRadius: 999,
+        backgroundColor: bg,
+        boxShadow: `0 0 28px ${glow}, inset 0 2px 8px rgba(0,0,0,0.35)`,
+        border: '3px solid rgba(255,255,255,0.28)',
+        flexShrink: 0,
+      }}
+    >
+      <div
+        style={{
+          position: 'absolute',
+          top: pad - 3,
+          left: left - 3,
+          width: knob,
+          height: knob,
+          borderRadius: '50%',
+          backgroundColor: '#FFFFFF',
+          boxShadow: '0 6px 18px rgba(0,0,0,0.45)',
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'center',
+          fontFamily: MONO,
+          fontSize: size === 'lg' ? 20 : 12,
+          fontWeight: 900,
+          color: progress < 0.5 ? '#DC2626' : '#059669',
+        }}
+      >
+        {progress < 0.5 ? 'ON' : 'OFF'}
+      </div>
+    </div>
+  );
+};
+
+const PrivHook: React.FC = () => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const slam = spring({ frame, fps, config: { damping: 11, stiffness: 200 } });
+  const pulse = 0.55 + 0.45 * Math.sin(frame * 0.22);
+  const apps = [
+    { name: 'ChatGPT', sub: 'Improve the model · ON', col: '#10A37F' },
+    { name: 'Claude', sub: 'Help improve AI · ON', col: '#D97757' },
+    { name: 'Gemini', sub: 'Keep Activity · ON', col: '#38BDF8' },
+  ];
+  return (
+    <div style={{ width: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 34 }}>
+      <BadgePill label="⚠ Default On Personal Plans" color="#FB7185" solid />
+      <div
+        style={{
+          fontSize: 78,
+          fontWeight: 950,
+          textAlign: 'center',
+          lineHeight: 1.03,
+          letterSpacing: '-0.04em',
+          transform: `scale(${0.86 + slam * 0.14})`,
+        }}
+      >
+        Stop AI <span style={{ color: '#FB7185' }}>Training</span>
+        <br />
+        On <span style={{ color: '#FACC15' }}>Your Chats</span>
+      </div>
+      <div style={{ width: '100%', display: 'flex', flexDirection: 'column', gap: 20 }}>
+        {apps.map((a, i) => {
+          const p = spring({ frame: Math.max(0, frame - 8 - i * 6), fps, config: { damping: 12, stiffness: 175 } });
+          return (
+            <div key={a.name} style={{ opacity: p, transform: `translateX(${(1 - p) * (i % 2 === 0 ? -90 : 90)}px)` }}>
+              <NeonCard
+                color="#FB7185"
+                padding="22px 28px"
+                style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 20 }}
+              >
+                <div style={{ display: 'flex', alignItems: 'center', gap: 18 }}>
+                  <div
+                    style={{
+                      width: 18,
+                      height: 18,
+                      borderRadius: '50%',
+                      backgroundColor: '#FB7185',
+                      opacity: pulse,
+                      boxShadow: '0 0 18px #FB7185',
+                      flexShrink: 0,
+                    }}
+                  />
+                  <div>
+                    <div style={{ fontSize: 38, fontWeight: 950, color: '#FFFFFF', lineHeight: 1.06 }}>{a.name}</div>
+                    <div style={{ fontFamily: MONO, fontSize: 21, fontWeight: 800, color: '#FDA4AF', marginTop: 4 }}>{a.sub}</div>
+                  </div>
+                </div>
+                <ToggleSwitch on={true} progress={0} size="sm" />
+              </NeonCard>
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  );
+};
+
+const PrivChatGpt: React.FC = () => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const enter = spring({ frame, fps, config: { damping: 13, stiffness: 165 } });
+  const flip = spring({ frame: Math.max(0, frame - 28), fps, config: { damping: 12, stiffness: 140 } });
+  const clampedFlip = Math.min(1, Math.max(0, flip));
+  const isProtected = clampedFlip > 0.5;
+  return (
+    <div style={{ width: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 28, opacity: enter, transform: `scale(${0.92 + enter * 0.08})` }}>
+      <BadgePill label="#1 · ChatGPT Privacy" color="#10A37F" />
+      <NeonCard color={isProtected ? '#10B981' : '#FB7185'} padding={40} style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 28 }}>
+        <div style={{ fontFamily: MONO, fontSize: 23, fontWeight: 900, color: '#6EE7B7', padding: '12px 24px', borderRadius: 14, backgroundColor: 'rgba(16,163,127,0.14)', border: '1.5px solid rgba(16,163,127,0.55)' }}>
+          Settings → Data controls
+        </div>
+        <div style={{ width: '100%', padding: '30px 28px', borderRadius: 26, backgroundColor: 'rgba(6,10,18,0.88)', border: `2.5px solid ${isProtected ? '#10B981' : '#EF4444'}`, display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 20 }}>
+          <div style={{ flex: 1 }}>
+            <div style={{ fontSize: 33, fontWeight: 950, color: '#FFFFFF', lineHeight: 1.18 }}>
+              Improve the model
+              <br />
+              for everyone
+            </div>
+            <div style={{ fontFamily: MONO, fontSize: 21, fontWeight: 900, color: isProtected ? '#34D399' : '#FDA4AF', marginTop: 10 }}>
+              {isProtected ? '✓ TRAINING OPTED OUT' : '⚠ TRAINING ENABLED'}
+            </div>
+          </div>
+          <ToggleSwitch on={!isProtected} progress={clampedFlip} size="lg" />
+        </div>
+        <div style={{ width: '100%', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 16 }}>
+          <div style={{ padding: '18px 16px', borderRadius: 20, backgroundColor: 'rgba(52,211,153,0.14)', border: '2px solid #34D399', textAlign: 'center' }}>
+            <div style={{ fontSize: 26, fontWeight: 900, color: '#34D399' }}>✓ History Stays</div>
+            <div style={{ fontSize: 20, fontWeight: 700, color: '#CBD5E1', marginTop: 4 }}>Sidebar untouched</div>
+          </div>
+          <div style={{ padding: '18px 16px', borderRadius: 20, backgroundColor: 'rgba(56,189,248,0.14)', border: '2px solid #38BDF8', textAlign: 'center' }}>
+            <div style={{ fontSize: 26, fontWeight: 900, color: '#7DD3FC' }}>⏱ Temp Chat</div>
+            <div style={{ fontSize: 20, fontWeight: 700, color: '#CBD5E1', marginTop: 4 }}>30-day safety copy</div>
+          </div>
+        </div>
+      </NeonCard>
+    </div>
+  );
+};
+
+const PrivClaude: React.FC = () => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const enter = spring({ frame, fps, config: { damping: 13, stiffness: 165 } });
+  const flip = Math.min(1, Math.max(0, spring({ frame: Math.max(0, frame - 24), fps, config: { damping: 12, stiffness: 140 } })));
+  const isProtected = flip > 0.5;
+  const floatY = Math.sin(frame * 0.12) * 7;
+  return (
+    <div style={{ width: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 28, opacity: enter, transform: `scale(${0.92 + enter * 0.08})` }}>
+      <BadgePill label="#2 · Claude Privacy" color="#D97757" />
+      <NeonCard color={isProtected ? '#D97757' : '#FB7185'} padding={40} style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 26 }}>
+        <div style={{ fontFamily: MONO, fontSize: 23, fontWeight: 900, color: '#FDBA74', padding: '12px 24px', borderRadius: 14, backgroundColor: 'rgba(217,119,87,0.14)', border: '1.5px solid rgba(217,119,87,0.55)' }}>
+          Settings → Privacy
+        </div>
+        <div style={{ width: '100%', padding: '28px 26px', borderRadius: 26, backgroundColor: 'rgba(6,10,18,0.88)', border: `2.5px solid ${isProtected ? '#10B981' : '#EF4444'}`, display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 18 }}>
+          <div style={{ flex: 1 }}>
+            <div style={{ fontSize: 32, fontWeight: 950, color: '#FFFFFF', lineHeight: 1.18 }}>
+              Help improve our
+              <br />
+              AI models
+            </div>
+            <div style={{ fontFamily: MONO, fontSize: 21, fontWeight: 900, color: isProtected ? '#34D399' : '#FDA4AF', marginTop: 8 }}>
+              {isProtected ? '✓ OPTED OUT' : '⚠ ON BY DEFAULT'}
+            </div>
+          </div>
+          <ToggleSwitch on={!isProtected} progress={flip} size="lg" />
+        </div>
+        {/* Ghost Icon Incognito Chat Callout */}
+        <div style={{ width: '100%', padding: '24px 26px', borderRadius: 24, backgroundColor: 'rgba(15,23,42,0.92)', border: '2.5px solid #A78BFA', display: 'flex', alignItems: 'center', gap: 22, boxShadow: '0 0 32px rgba(167,139,250,0.28)' }}>
+          <div style={{ width: 88, height: 88, borderRadius: 22, backgroundColor: 'rgba(167,139,250,0.18)', border: '2px solid #A78BFA', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0, transform: `translateY(${floatY}px)` }}>
+            <svg width="56" height="56" viewBox="0 0 64 64" fill="none">
+              <path d="M32 8C19.85 8 10 17.85 10 30V54L18 48L25 54L32 48L39 54L46 48L54 54V30C54 17.85 44.15 8 32 8Z" fill="#E9D5FF" stroke="#A78BFA" strokeWidth="3.5" strokeLinejoin="round" />
+              <circle cx="24" cy="29" r="4" fill="#1E1B4B" />
+              <circle cx="40" cy="29" r="4" fill="#1E1B4B" />
+            </svg>
+          </div>
+          <div>
+            <div style={{ fontSize: 30, fontWeight: 950, color: '#FFFFFF' }}>Or Tap Ghost Icon</div>
+            <div style={{ fontSize: 23, fontWeight: 700, color: '#C4B5FD', marginTop: 4, lineHeight: 1.25 }}>
+              Incognito Chat: no history, no memory, no training
+            </div>
+          </div>
+        </div>
+      </NeonCard>
+    </div>
+  );
+};
+
+const PrivGemini: React.FC = () => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const enter = spring({ frame, fps, config: { damping: 13, stiffness: 165 } });
+  const flip = Math.min(1, Math.max(0, spring({ frame: Math.max(0, frame - 22), fps, config: { damping: 12, stiffness: 140 } })));
+  const isProtected = flip > 0.5;
+  const retainPct = interpolate(frame, [26, 86], [0, 96], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
+  return (
+    <div style={{ width: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 28, opacity: enter, transform: `scale(${0.92 + enter * 0.08})` }}>
+      <BadgePill label="#3 · Gemini Privacy" color="#38BDF8" />
+      <NeonCard color="#38BDF8" padding={40} style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 26 }}>
+        <div style={{ fontFamily: MONO, fontSize: 23, fontWeight: 900, color: '#7DD3FC', padding: '12px 24px', borderRadius: 14, backgroundColor: 'rgba(56,189,248,0.14)', border: '1.5px solid rgba(56,189,248,0.55)' }}>
+          Gemini Apps Privacy Hub
+        </div>
+        <div style={{ width: '100%', padding: '28px 26px', borderRadius: 26, backgroundColor: 'rgba(6,10,18,0.88)', border: `2.5px solid ${isProtected ? '#10B981' : '#EF4444'}`, display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 18 }}>
+          <div style={{ flex: 1 }}>
+            <div style={{ fontSize: 36, fontWeight: 950, color: '#FFFFFF', lineHeight: 1.15 }}>
+              Keep Activity
+            </div>
+            <div style={{ fontFamily: MONO, fontSize: 21, fontWeight: 900, color: isProtected ? '#34D399' : '#FDA4AF', marginTop: 8 }}>
+              {isProtected ? '✓ TURN OFF FOR NEW CHATS' : '⚠ SAVES & REVIEWS ON'}
+            </div>
+          </div>
+          <ToggleSwitch on={!isProtected} progress={flip} size="lg" />
+        </div>
+        {/* Retention warning comparison */}
+        <div style={{ width: '100%', padding: '24px 26px', borderRadius: 24, backgroundColor: 'rgba(6,10,18,0.86)', border: '2px solid rgba(251,191,36,0.65)', display: 'flex', flexDirection: 'column', gap: 18 }}>
+          <div style={{ fontFamily: MONO, fontSize: 20, fontWeight: 900, color: '#FBBF24' }}>
+            ⚠ WHY IT MATTERS
+          </div>
+          <div>
+            <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 23, fontWeight: 800, marginBottom: 8 }}>
+              <span style={{ color: '#CBD5E1' }}>Deleted From History</span>
+              <span style={{ fontFamily: MONO, color: '#34D399' }}>Instant</span>
+            </div>
+            <div style={{ width: '100%', height: 18, borderRadius: 999, backgroundColor: 'rgba(148,163,184,0.18)', overflow: 'hidden' }}>
+              <div style={{ width: '14%', height: '100%', borderRadius: 999, backgroundColor: '#34D399' }} />
+            </div>
+          </div>
+          <div>
+            <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 23, fontWeight: 800, marginBottom: 8 }}>
+              <span style={{ color: '#FDE68A' }}>Human-Reviewed Copy</span>
+              <span style={{ fontFamily: MONO, color: '#FBBF24' }}>UP TO 3 YEARS</span>
+            </div>
+            <div style={{ width: '100%', height: 18, borderRadius: 999, backgroundColor: 'rgba(148,163,184,0.18)', overflow: 'hidden' }}>
+              <div style={{ width: `${retainPct}%`, height: '100%', borderRadius: 999, background: 'linear-gradient(90deg, #FBBF24, #FB7185)' }} />
+            </div>
+          </div>
+        </div>
+      </NeonCard>
+    </div>
+  );
+};
+
+const PrivOutro: React.FC = () => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const enter = spring({ frame, fps, config: { damping: 12, stiffness: 170 } });
+  const rows = [
+    { app: 'CHATGPT', path: 'Settings → Data controls → OFF', c: '#10A37F' },
+    { app: 'CLAUDE', path: 'Settings → Privacy → OFF (or 👻)', c: '#D97757' },
+    { app: 'GEMINI', path: 'Keep Activity → OFF', c: '#38BDF8' },
+  ];
+  return (
+    <div style={{ width: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 26, opacity: enter, transform: `scale(${0.92 + enter * 0.08})` }}>
+      <BadgePill label="⏸ Pause To Screenshot" color="#FACC15" solid />
+      <NeonCard color="#FACC15" padding={34} style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
+        <div style={{ fontSize: 38, fontWeight: 950, textAlign: 'center', color: '#FFFFFF', marginBottom: 2 }}>
+          AI Privacy Cheat Sheet
+        </div>
+        {rows.map((r) => (
+          <div key={r.app} style={{ padding: '20px 22px', borderRadius: 20, backgroundColor: 'rgba(6,10,18,0.88)', border: `2.5px solid ${r.c}` }}>
+            <div style={{ fontFamily: MONO, fontSize: 21, fontWeight: 900, color: r.c }}>{r.app}</div>
+            <div style={{ fontSize: 26, fontWeight: 800, color: '#F8FAFC', marginTop: 4 }}>{r.path}</div>
+          </div>
+        ))}
+        <div style={{ padding: '16px 20px', borderRadius: 16, backgroundColor: 'rgba(251,191,36,0.14)', border: '2px solid #FBBF24', textAlign: 'center', fontSize: 23, fontWeight: 800, color: '#FDE68A' }}>
+          ⚠ Skip 👍 / 👎 feedback on sensitive chats
+        </div>
+      </NeonCard>
+      <div style={{ fontSize: 30, fontWeight: 900, color: '#34D399' }}>
+        Follow @Aawadallah · Daily AI Tips
+      </div>
+    </div>
+  );
+};
+
+/* -------------------------------------------------------------------------- */
 /* MAIN COMPOSITION                                                           */
 /* -------------------------------------------------------------------------- */
 const PALETTES: Record<UltraShortProps['variant'], { orb1: string; orb2: string; accent: string }> = {
   'vs-models': { orb1: 'rgba(217,119,87,0.34)', orb2: 'rgba(56,189,248,0.32)', accent: '#38BDF8' },
   'memory-fix': { orb1: 'rgba(167,139,250,0.34)', orb2: 'rgba(251,113,133,0.30)', accent: '#A78BFA' },
   'hostile-auditor': { orb1: 'rgba(250,204,21,0.28)', orb2: 'rgba(52,211,153,0.30)', accent: '#FACC15' },
+  'privacy-toggles': { orb1: 'rgba(251,113,133,0.32)', orb2: 'rgba(16,185,129,0.28)', accent: '#10B981' },
 };
 
 export const UltraShort: React.FC<UltraShortProps> = (props) => {
@@ -981,7 +1276,7 @@ export const UltraShort: React.FC<UltraShortProps> = (props) => {
   const pal = PALETTES[props.variant];
 
   const defaultScenes =
-    props.variant === 'vs-models'
+    props.variant === 'vs-models' || props.variant === 'privacy-toggles'
       ? [
           { id: 'hook', startSec: 0, endSec: totalSec * 0.16 },
           { id: 's1', startSec: totalSec * 0.16, endSec: totalSec * 0.38 },
@@ -1005,6 +1300,13 @@ export const UltraShort: React.FC<UltraShortProps> = (props) => {
       if (id === 's2') return <VsChatGpt />;
       if (id === 's3') return <VsGemini />;
       return <VsOutro />;
+    }
+    if (props.variant === 'privacy-toggles') {
+      if (id === 'hook') return <PrivHook />;
+      if (id === 's1') return <PrivChatGpt />;
+      if (id === 's2') return <PrivClaude />;
+      if (id === 's3') return <PrivGemini />;
+      return <PrivOutro />;
     }
     if (props.variant === 'memory-fix') {
       if (id === 'hook') return <MemHook />;
