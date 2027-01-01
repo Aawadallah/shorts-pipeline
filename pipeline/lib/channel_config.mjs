@@ -112,16 +112,31 @@ export function composeYouTubeDescription({
 
 export function buildPinnedComment(data, config = loadChannelConfig()) {
   const lines = [];
-  if (config.repoUrl) {
-    lines.push(`💻 Grab the full source code & setup guide here: ${config.repoUrl}`);
+  const isCoffee =
+    data?.channel === 'coffee' || data?.youtube?.playlistKey === 'coffee';
+
+  if (isCoffee) {
+    const plId = config.playlists?.coffee;
+    if (plId) {
+      lines.push(`☕ More coffee recipes & brew science: https://www.youtube.com/playlist?list=${plId}`);
+    }
+    const activeCoffee = (config.coffeeAffiliates || []).map(formatLinkLine).filter(Boolean);
+    if (activeCoffee.length > 0) {
+      lines.push(...activeCoffee);
+    }
+  } else {
+    if (config.repoUrl) {
+      lines.push(`💻 Grab the full source code & setup guide here: ${config.repoUrl}`);
+    }
+    const activeProducts = (config.ctaTopLinks || [])
+      .slice(1)
+      .map(formatLinkLine)
+      .filter(Boolean);
+    if (activeProducts.length > 0) {
+      lines.push(...activeProducts);
+    }
   }
-  const activeProducts = (config.ctaTopLinks || [])
-    .slice(1)
-    .map(formatLinkLine)
-    .filter(Boolean);
-  if (activeProducts.length > 0) {
-    lines.push(...activeProducts);
-  }
+
   const question =
     data?.youtube?.pinnedQuestion ||
     config.defaultPinnedQuestion ||

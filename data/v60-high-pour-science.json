@@ -439,7 +439,7 @@
   "voiceoverScript": "Stop pouring your V60 close to the grounds. University of Pennsylvania physicists proved pouring higher mixes coffee far more evenly. Using a gooseneck kettle, hold your pour fifteen to twenty centimeters above the bed, never past thirty, or the stream splits into droplets. That unbroken laminar flow digs in, sparking mini avalanches inside the cone. Higher extraction means you can cut your dose by ten percent, twenty grams down to eighteen, with the same bold cup. Pause to screenshot these three rules, and follow for daily coffee tips.",
   "youtube": {
     "title": "Pour Your V60 Higher to Use 10% Fewer Beans #shorts",
-    "description": "Stop pouring your V60 inches from the coffee bed \u2014 physics says pouring higher gives better extraction with ~10% fewer beans.\n\nThe 3-step High-Pour V60 Rule:\n1. Use a gooseneck kettle for an unbroken laminar stream\n2. Pour from 15\u201320 cm above the bed (stay under 30 cm so it never breaks into droplets)\n3. Cut your dose ~10% (e.g., 20g \u2192 18g) for the same cup strength\n\nVerified Research (Physics of Fluids, 2025):\nPark, Young & Mathijssen \u2014 University of Pennsylvania\nhttps://doi.org/10.1063/5.0257924\n\nRecommended Setup:\n\u2615 Hario V60 Dripper\n\ud83e\uded7 Precision Gooseneck Kettle\n\u2699\ufe0f Burr Hand Grinder\n\u2696\ufe0f Brew Scale with Timer\n\n#shorts #specialtycoffee #pourover #v60 #coffeescience #homebarista",
+    "description": "Stop pouring your V60 inches from the coffee bed — physics says pouring higher gives better extraction with ~10% fewer beans.\n\nThe 3-step High-Pour V60 Rule:\n1. Use a gooseneck kettle for an unbroken laminar stream\n2. Pour from 15–20 cm above the bed (stay under 30 cm so it never breaks into droplets)\n3. Cut your dose ~10% (e.g., 20g → 18g) for the same cup strength\n\nVerified Research (Physics of Fluids, 2025):\nPark, Young & Mathijssen — University of Pennsylvania\nhttps://doi.org/10.1063/5.0257924\n\nRecommended Setup:\n☕ Hario V60 Dripper\n🫗 Precision Gooseneck Kettle\n⚙️ Burr Hand Grinder\n⚖️ Brew Scale with Timer\n\n#shorts #specialtycoffee #pourover #v60 #coffeescience #homebarista",
     "tags": [
       "shorts",
       "pour over coffee",
@@ -455,35 +455,38 @@
       "aawadallah"
     ],
     "playlistKey": "coffee",
-    "pinnedQuestion": "Do you pour low & gentle or high & steady? And what's your daily V60 ratio (15g, 18g, or 20g)?"
+    "pinnedQuestion": "Do you pour low & gentle or high & steady? And what's your daily V60 ratio (15g, 18g, or 20g)?",
+    "categoryId": "26",
+    "pinnedComment": "☕ More coffee recipes & brew science: https://www.youtube.com/playlist?list=PLJvjnAHZx7E8\n\n👇 Do you pour low & gentle or high & steady? And what's your daily V60 ratio (15g, 18g, or 20g)?"
   },
   "audioFile": "v60-high-pour-science.wav",
   "scenes": [
     {
       "id": "hook",
-      "startSec": 0.0,
-      "endSec": 9.0
+      "startSec": 0,
+      "endSec": 9
     },
     {
       "id": "height",
-      "startSec": 9.0,
-      "endSec": 17.0
+      "startSec": 9,
+      "endSec": 17
     },
     {
       "id": "avalanche",
-      "startSec": 17.0,
-      "endSec": 23.0
+      "startSec": 17,
+      "endSec": 23
     },
     {
       "id": "dose",
-      "startSec": 23.0,
-      "endSec": 31.0
+      "startSec": 23,
+      "endSec": 31
     },
     {
       "id": "outro",
-      "startSec": 31.0,
+      "startSec": 31,
       "endSec": 36.14
     }
   ],
-  "bgmFile": "v60-high-pour-science-bgm.wav"
+  "bgmFile": "v60-high-pour-science-bgm.wav",
+  "channel": "coffee"
 }
