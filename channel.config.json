@@ -1,6 +1,22 @@
 {
   "brandHandle": "@Aawadallah",
   "brandBadge": "A",
+  "channels": {
+    "tech": {
+      "label": "Tech & AI",
+      "brandHandle": "@Aawadallah",
+      "tokenFile": "credentials/token.json",
+      "defaultCategoryId": "28",
+      "playlistKey": "aiTips"
+    },
+    "coffee": {
+      "label": "Specialty Coffee",
+      "brandHandle": "",
+      "tokenFile": "credentials/token-coffee.json",
+      "defaultCategoryId": "26",
+      "playlistKey": "coffee"
+    }
+  },
   "repoUrl": "https://github.com/Aawadallah/shorts-pipeline",
   "ctaTopLinks": [
     {

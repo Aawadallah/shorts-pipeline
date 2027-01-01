@@ -9,7 +9,16 @@ import { buildPinnedComment, resolvePlaylistId } from './lib/channel_config.mjs'
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 const CREDENTIALS_PATH = path.join(ROOT, 'credentials', 'client_secret.json');
-const TOKEN_PATH = path.join(ROOT, 'credentials', 'token.json');
+const DEFAULT_TOKEN_PATH = path.join(ROOT, 'credentials', 'token.json');
+
+function resolveTokenPath(channel = 'default') {
+  const clean = String(channel || 'default').trim().toLowerCase();
+  if (!clean || clean === 'default' || clean === 'tech' || clean === 'ai') {
+    return DEFAULT_TOKEN_PATH;
+  }
+  const safe = clean.replace(/[^a-z0-9_-]/g, '');
+  return path.join(ROOT, 'credentials', `token-${safe}.json`);
+}
 
 // Full YouTube Studio scopes unlock: upload, metadata updates, custom thumbnails,
 // .srt caption uploads, and playlist assignment.
@@ -25,7 +34,7 @@ function openBrowser(url) {
   }
 }
 
-export async function authorize({ forceReauth = false } = {}) {
+export async function authorize({ forceReauth = false, channel = 'default' } = {}) {
   if (!fs.existsSync(CREDENTIALS_PATH)) {
     throw new Error(
       `Missing YouTube OAuth credentials at ${CREDENTIALS_PATH}.\n` +
@@ -33,6 +42,7 @@ export async function authorize({ forceReauth = false } = {}) {
     );
   }
 
+  const tokenPath = resolveTokenPath(channel);
   const raw = JSON.parse(fs.readFileSync(CREDENTIALS_PATH, 'utf8'));
   const creds = raw.installed || raw.web;
   const redirectUri = 'http://localhost:3847/oauth2callback';
@@ -44,16 +54,24 @@ export async function authorize({ forceReauth = false } = {}) {
 
   // Automatically save refreshed access tokens for future unattended runs
   oAuth2Client.on('tokens', (newTokens) => {
-    const existing = fs.existsSync(TOKEN_PATH)
-      ? JSON.parse(fs.readFileSync(TOKEN_PATH, 'utf8'))
+    const existing = fs.existsSync(tokenPath)
+      ? JSON.parse(fs.readFileSync(tokenPath, 'utf8'))
       : {};
-    fs.mkdirSync(path.dirname(TOKEN_PATH), { recursive: true });
-    fs.writeFileSync(TOKEN_PATH, JSON.stringify({ ...existing, ...newTokens }, null, 2));
+    fs.mkdirSync(path.dirname(tokenPath), { recursive: true });
+    fs.writeFileSync(tokenPath, JSON.stringify({ ...existing, ...newTokens }, null, 2));
   });
 
-  if (!forceReauth && fs.existsSync(TOKEN_PATH)) {
-    oAuth2Client.setCredentials(JSON.parse(fs.readFileSync(TOKEN_PATH, 'utf8')));
+  if (!forceReauth && fs.existsSync(tokenPath)) {
+    oAuth2Client.setCredentials(JSON.parse(fs.readFileSync(tokenPath, 'utf8')));
     return oAuth2Client;
+  }
+
+  if (!forceReauth && tokenPath !== DEFAULT_TOKEN_PATH) {
+    throw new Error(
+      `Missing OAuth token for channel "${channel}" at ${tokenPath}.\n` +
+        `Create the Brand Channel in YouTube (https://www.youtube.com/account), then authorize it once with:\n` +
+        `  node pipeline/5_upload.mjs --reauth --channel ${channel}`
+    );
   }
 
   const authUrl = oAuth2Client.generateAuthUrl({
@@ -62,7 +80,8 @@ export async function authorize({ forceReauth = false } = {}) {
     scope: SCOPES,
   });
 
-  console.log('\n[5/5 Upload] Opening browser for YouTube OAuth authorization...');
+  console.log(`\n[5/5 Upload] Opening browser for YouTube OAuth authorization (channel: ${channel})...`);
+  console.log('Pick the exact YouTube Channel / Brand Account you want to link.');
   console.log('If it does not open automatically, visit:\n', authUrl, '\n');
   openBrowser(authUrl);
 
@@ -88,9 +107,24 @@ export async function authorize({ forceReauth = false } = {}) {
 
   const { tokens } = await oAuth2Client.getToken(code);
   oAuth2Client.setCredentials(tokens);
-  fs.mkdirSync(path.dirname(TOKEN_PATH), { recursive: true });
-  fs.writeFileSync(TOKEN_PATH, JSON.stringify(tokens, null, 2));
-  console.log(`[5/5 Upload] Saved OAuth token (full Studio scopes) -> ${TOKEN_PATH}`);
+  fs.mkdirSync(path.dirname(tokenPath), { recursive: true });
+  fs.writeFileSync(tokenPath, JSON.stringify(tokens, null, 2));
+  console.log(`[5/5 Upload] Saved OAuth token (full Studio scopes) -> ${tokenPath}`);
+
+  // Confirm which exact channel / Brand Account was linked
+  try {
+    const yt = google.youtube({ version: 'v3', auth: oAuth2Client });
+    const me = await yt.channels.list({ part: ['snippet'], mine: true });
+    const ch = me.data.items?.[0];
+    if (ch) {
+      console.log(
+        `[5/5 Upload] Linked channel: "${ch.snippet?.title}" (${ch.snippet?.customUrl || ch.id})`
+      );
+    }
+  } catch {
+    // Non-fatal
+  }
+
   return oAuth2Client;
 }
 
@@ -181,9 +215,18 @@ async function attachPostUploadAssets(youtube, videoId, data) {
   }
 }
 
-export async function updateExistingVideo(inputJsonPath, videoId, { categoryId = '28' } = {}) {
+export async function updateExistingVideo(
+  inputJsonPath,
+  videoId,
+  { categoryId, channel } = {}
+) {
   const data = JSON.parse(fs.readFileSync(inputJsonPath, 'utf8'));
-  const auth = await authorize();
+  const resolvedChannel = channel || data.channel || 'default';
+  const resolvedCategoryId =
+    categoryId ||
+    data.youtube?.categoryId ||
+    (resolvedChannel === 'coffee' ? '26' : '28');
+  const auth = await authorize({ channel: resolvedChannel });
   const youtube = google.youtube({ version: 'v3', auth });
 
   const title = (data.youtube?.title || data.promptTitle || 'Updated Video')
@@ -192,12 +235,12 @@ export async function updateExistingVideo(inputJsonPath, videoId, { categoryId =
   const description = (data.youtube?.description || '').replace(/[<>]/g, '');
   const tags = Array.isArray(data.youtube?.tags) ? data.youtube.tags : [];
 
-  console.log(`[5/5 Update] Updating metadata for video ${videoId}...`);
+  console.log(`[5/5 Update] Updating metadata for video ${videoId} (channel: ${resolvedChannel})...`);
   await youtube.videos.update({
     part: ['snippet'],
     requestBody: {
       id: videoId,
-      snippet: { title, description, tags, categoryId },
+      snippet: { title, description, tags, categoryId: resolvedCategoryId },
     },
   });
   console.log(`[5/5 Update] Updated title/description/tags -> "${title}"`);
@@ -212,9 +255,14 @@ export async function updateExistingVideo(inputJsonPath, videoId, { categoryId =
 
 export async function uploadShort(
   inputJsonPath,
-  { privacy = 'private', categoryId = '28' } = {}
+  { privacy = 'private', categoryId, channel } = {}
 ) {
   const data = JSON.parse(fs.readFileSync(inputJsonPath, 'utf8'));
+  const resolvedChannel = channel || data.channel || 'default';
+  const resolvedCategoryId =
+    categoryId ||
+    data.youtube?.categoryId ||
+    (resolvedChannel === 'coffee' ? '26' : '28');
   const isLongform = data.composition === 'AiMoneyPipelineVideo' || data.format === 'longform';
   const suffix = !isLongform && data.style === 'neobrutalist' ? '-neo' : '';
   const preferredPath = path.join(ROOT, 'output', `${data.slug || 'short'}${suffix}.mp4`);
@@ -225,7 +273,7 @@ export async function uploadShort(
     throw new Error(`Rendered video not found at ${videoPath}. Run render first.`);
   }
 
-  const auth = await authorize();
+  const auth = await authorize({ channel: resolvedChannel });
   const youtube = google.youtube({ version: 'v3', auth });
 
   const title = (data.youtube?.title || data.promptTitle || 'New Video')
@@ -237,7 +285,9 @@ export async function uploadShort(
   );
   const tags = Array.isArray(data.youtube?.tags) ? data.youtube.tags : isLongform ? [] : ['shorts'];
 
-  console.log(`[5/5 Upload] Uploading "${title}" (${privacy})...`);
+  console.log(
+    `[5/5 Upload] Uploading "${title}" (${privacy}, channel: ${resolvedChannel}, cat: ${resolvedCategoryId})...`
+  );
   console.log(`             Tags (${tags.length}): ${tags.join(', ')}`);
 
   const res = await youtube.videos.insert({
@@ -247,7 +297,7 @@ export async function uploadShort(
         title,
         description,
         tags,
-        categoryId,
+        categoryId: resolvedCategoryId,
       },
       status: {
         privacyStatus: privacy,
@@ -272,20 +322,28 @@ export async function uploadShort(
   console.log(`\n             YouTube Studio: ${studioUrl}`);
   console.log(`             Watch URL:      ${watchUrl}`);
   console.log(`\n📌 Ready-to-pin comment:\n${pinned}\n`);
-  return { videoId, studioUrl, watchUrl, privacy, title, tags };
+  return { videoId, studioUrl, watchUrl, privacy, title, tags, channel: resolvedChannel };
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const args = process.argv.slice(2);
+  const channelIdx = args.indexOf('--channel');
+  const channel = channelIdx !== -1 ? args[channelIdx + 1] : undefined;
+
   if (args.includes('--reauth')) {
-    authorize({ forceReauth: true }).catch((err) => {
+    authorize({ forceReauth: true, channel: channel || 'default' }).catch((err) => {
       console.error(err.message);
       process.exit(1);
     });
   } else {
     const updateIdx = args.indexOf('--update');
     const updateVideoId = updateIdx !== -1 ? args[updateIdx + 1] : null;
-    const inputPath = args.find((a, i) => !a.startsWith('--') && (updateIdx === -1 || i !== updateIdx + 1));
+    const inputPath = args.find(
+      (a, i) =>
+        !a.startsWith('--') &&
+        (updateIdx === -1 || i !== updateIdx + 1) &&
+        (channelIdx === -1 || i !== channelIdx + 1)
+    );
     const privacy = args.includes('--public')
       ? 'public'
       : args.includes('--unlisted')
@@ -295,16 +353,16 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     if (!inputPath) {
       console.error(
         'Usage:\n' +
-          '  node pipeline/5_upload.mjs data/<slug>.json [--private|--unlisted|--public]\n' +
-          '  node pipeline/5_upload.mjs data/<slug>.json --update <videoId>\n' +
-          '  node pipeline/5_upload.mjs --reauth'
+          '  node pipeline/5_upload.mjs data/<slug>.json [--channel tech|coffee] [--private|--unlisted|--public]\n' +
+          '  node pipeline/5_upload.mjs data/<slug>.json --update <videoId> [--channel tech|coffee]\n' +
+          '  node pipeline/5_upload.mjs --reauth [--channel tech|coffee]'
       );
       process.exit(1);
     }
 
     const runner = updateVideoId
-      ? updateExistingVideo(path.resolve(inputPath), updateVideoId)
-      : uploadShort(path.resolve(inputPath), { privacy });
+      ? updateExistingVideo(path.resolve(inputPath), updateVideoId, { channel })
+      : uploadShort(path.resolve(inputPath), { privacy, channel });
 
     runner.catch((err) => {
       console.error(err.message);

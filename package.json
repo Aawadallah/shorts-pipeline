@@ -17,6 +17,8 @@
     "validate": "node pipeline/7_validate.mjs",
     "upload": "node pipeline/5_upload.mjs",
     "upload:reauth": "node pipeline/5_upload.mjs --reauth",
+    "upload:auth:tech": "node pipeline/5_upload.mjs --reauth --channel tech",
+    "upload:auth:coffee": "node pipeline/5_upload.mjs --reauth --channel coffee",
     "setup:whisper": "node pipeline/setup_whisper.mjs"
   },
   "dependencies": {
