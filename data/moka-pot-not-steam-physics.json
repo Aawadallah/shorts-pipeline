@@ -1,0 +1,617 @@
+{
+  "slug": "moka-pot-not-steam-physics",
+  "channel": "coffee",
+  "composition": "CoffeeShort",
+  "variant": "moka-pot-physics",
+  "lang": "en",
+  "style": "dark",
+  "showCaptions": true,
+  "brandHandle": "@BrewScienceLab2027",
+  "brandBadge": "B",
+  "headerPill": "COFFEE SCIENCE",
+  "voiceoverScript": "Steam doesn't push your moka pot coffee up. Trapped air does. Physicists in the American Journal of Physics measured what really happens inside the boiler. Before water even boils, a pocket of heated air and vapor expands to one point five to two bar of pressure. That pushes coffee upward starting around just seventy degrees Celsius. The second you hear loud steam sputtering, you're blasting spent grounds over one hundred degrees, which floods your cup with bitterness. For sweeter coffee, start with preheated seventy-degree water on low heat, and pull it off the burner the instant the stream turns pale. Pause to screenshot these three rules, and follow for daily coffee science.",
+  "scenes": [
+    {
+      "id": "hook",
+      "startSec": 0,
+      "endSec": 10
+    },
+    {
+      "id": "pressure",
+      "startSec": 10,
+      "endSec": 22
+    },
+    {
+      "id": "temp",
+      "startSec": 22,
+      "endSec": 29
+    },
+    {
+      "id": "fix",
+      "startSec": 29,
+      "endSec": 38
+    },
+    {
+      "id": "outro",
+      "startSec": 38,
+      "endSec": 43.11
+    }
+  ],
+  "youtube": {
+    "title": "Moka Pot Coffee Isn't Pushed Up by Steam #shorts",
+    "description": "Steam doesn't actually start your moka pot \u2014 expanding trapped air and vapor do, starting around just 70\u00b0C.\n\nThe 3-step Sweet Moka Pot Rule:\n1. Preheat boiler water to ~70\u00b0C (stops grounds baking on the stove)\n2. Brew over low, steady heat (smooth ~1.5\u20132.0 bar extraction)\n3. Pull it off the burner & cool the base the instant the stream turns pale (stops 100\u00b0C+ bitter steam sputtering)\n\nVerified Research:\n\u2022 Gianino (2007), American Journal of Physics \u2014 https://doi.org/10.1119/1.2358157\n\u2022 Navarini et al. (2009), Applied Thermal Engineering \u2014 https://doi.org/10.1016/j.applthermaleng.2008.05.014\n\nRecommended Coffee Setup:\n\u2615 AeroPress Coffee Maker\n\ud83e\uded7 Hario V60 Dripper\n\u2699\ufe0f Precision Hand Grinder\n\u2696\ufe0f Brew Scale with Timer\n\nMore brew science & recipes:\n\ud83d\udcfa https://www.youtube.com/playlist?list=PLJvjnAHZx7E8\n\n#shorts #mokapot #coffeescience #specialtycoffee #homebarista #espresso",
+    "tags": [
+      "shorts",
+      "moka pot",
+      "moka pot coffee",
+      "moka pot physics",
+      "moka pot espresso",
+      "moka pot tips",
+      "how to moka pot",
+      "coffee science",
+      "specialty coffee",
+      "home barista",
+      "coffee extraction",
+      "brew science lab"
+    ],
+    "categoryId": "26",
+    "playlistKey": "coffee",
+    "pinnedQuestion": "Do you start your Moka pot with COLD water or PREHEATED water? Drop your routine below!",
+    "pinnedComment": "\u2615 More coffee recipes & brew science: https://www.youtube.com/playlist?list=PLJvjnAHZx7E8\n\n\ud83d\udc47 Do you start your Moka pot with COLD water or PREHEATED water? Drop your routine below!"
+  },
+  "audioFile": "moka-pot-not-steam-physics.wav",
+  "durationInSeconds": 43.11,
+  "captions": [
+    {
+      "text": "Steam",
+      "startMs": 270,
+      "endMs": 360
+    },
+    {
+      "text": "doesn't",
+      "startMs": 360,
+      "endMs": 850
+    },
+    {
+      "text": "push",
+      "startMs": 850,
+      "endMs": 1050
+    },
+    {
+      "text": "your",
+      "startMs": 1050,
+      "endMs": 1310
+    },
+    {
+      "text": "moka",
+      "startMs": 1310,
+      "endMs": 1620
+    },
+    {
+      "text": "pot",
+      "startMs": 1620,
+      "endMs": 1820
+    },
+    {
+      "text": "coffee",
+      "startMs": 1820,
+      "endMs": 2400
+    },
+    {
+      "text": "up,",
+      "startMs": 2400,
+      "endMs": 2590
+    },
+    {
+      "text": "trapped",
+      "startMs": 2590,
+      "endMs": 2910
+    },
+    {
+      "text": "air",
+      "startMs": 2910,
+      "endMs": 3080
+    },
+    {
+      "text": "does.",
+      "startMs": 3080,
+      "endMs": 4000
+    },
+    {
+      "text": "Physicists",
+      "startMs": 4000,
+      "endMs": 4720
+    },
+    {
+      "text": "in",
+      "startMs": 4720,
+      "endMs": 4860
+    },
+    {
+      "text": "the",
+      "startMs": 4860,
+      "endMs": 5090
+    },
+    {
+      "text": "American",
+      "startMs": 5090,
+      "endMs": 5650
+    },
+    {
+      "text": "Journal",
+      "startMs": 5650,
+      "endMs": 6150
+    },
+    {
+      "text": "of",
+      "startMs": 6150,
+      "endMs": 6370
+    },
+    {
+      "text": "Physics",
+      "startMs": 6370,
+      "endMs": 6950
+    },
+    {
+      "text": "measured",
+      "startMs": 6950,
+      "endMs": 7000
+    },
+    {
+      "text": "what",
+      "startMs": 7000,
+      "endMs": 8000
+    },
+    {
+      "text": "really",
+      "startMs": 8000,
+      "endMs": 8230
+    },
+    {
+      "text": "happens",
+      "startMs": 8230,
+      "endMs": 8510
+    },
+    {
+      "text": "inside",
+      "startMs": 8510,
+      "endMs": 9020
+    },
+    {
+      "text": "the",
+      "startMs": 9020,
+      "endMs": 9330
+    },
+    {
+      "text": "boiler.",
+      "startMs": 9330,
+      "endMs": 10000
+    },
+    {
+      "text": "Before",
+      "startMs": 10000,
+      "endMs": 10620
+    },
+    {
+      "text": "water",
+      "startMs": 10620,
+      "endMs": 10990
+    },
+    {
+      "text": "even",
+      "startMs": 10990,
+      "endMs": 11340
+    },
+    {
+      "text": "boils,",
+      "startMs": 11340,
+      "endMs": 11990
+    },
+    {
+      "text": "a",
+      "startMs": 11990,
+      "endMs": 12330
+    },
+    {
+      "text": "pocket",
+      "startMs": 12330,
+      "endMs": 12430
+    },
+    {
+      "text": "of",
+      "startMs": 12430,
+      "endMs": 12540
+    },
+    {
+      "text": "heated",
+      "startMs": 12540,
+      "endMs": 12920
+    },
+    {
+      "text": "air",
+      "startMs": 12920,
+      "endMs": 13080
+    },
+    {
+      "text": "and",
+      "startMs": 13080,
+      "endMs": 13260
+    },
+    {
+      "text": "vapor",
+      "startMs": 13260,
+      "endMs": 13560
+    },
+    {
+      "text": "expands",
+      "startMs": 13560,
+      "endMs": 14000
+    },
+    {
+      "text": "to",
+      "startMs": 14000,
+      "endMs": 15000
+    },
+    {
+      "text": "1.5",
+      "startMs": 15000,
+      "endMs": 15600
+    },
+    {
+      "text": "to",
+      "startMs": 15600,
+      "endMs": 15740
+    },
+    {
+      "text": "2",
+      "startMs": 15740,
+      "endMs": 15890
+    },
+    {
+      "text": "bar",
+      "startMs": 15890,
+      "endMs": 16080
+    },
+    {
+      "text": "of",
+      "startMs": 16080,
+      "endMs": 16240
+    },
+    {
+      "text": "pressure.",
+      "startMs": 16240,
+      "endMs": 17000
+    },
+    {
+      "text": "That",
+      "startMs": 17000,
+      "endMs": 17750
+    },
+    {
+      "text": "pushes",
+      "startMs": 17750,
+      "endMs": 17830
+    },
+    {
+      "text": "coffee",
+      "startMs": 17830,
+      "endMs": 18200
+    },
+    {
+      "text": "upward,",
+      "startMs": 18200,
+      "endMs": 18920
+    },
+    {
+      "text": "starting",
+      "startMs": 18920,
+      "endMs": 19480
+    },
+    {
+      "text": "around",
+      "startMs": 19480,
+      "endMs": 20050
+    },
+    {
+      "text": "just",
+      "startMs": 20050,
+      "endMs": 20230
+    },
+    {
+      "text": "70",
+      "startMs": 20230,
+      "endMs": 20670
+    },
+    {
+      "text": "degrees",
+      "startMs": 20670,
+      "endMs": 21190
+    },
+    {
+      "text": "Celsius.",
+      "startMs": 21190,
+      "endMs": 22000
+    },
+    {
+      "text": "The",
+      "startMs": 22000,
+      "endMs": 22330
+    },
+    {
+      "text": "second",
+      "startMs": 22330,
+      "endMs": 22480
+    },
+    {
+      "text": "you",
+      "startMs": 22480,
+      "endMs": 22640
+    },
+    {
+      "text": "hear",
+      "startMs": 22640,
+      "endMs": 22850
+    },
+    {
+      "text": "loud",
+      "startMs": 22850,
+      "endMs": 23060
+    },
+    {
+      "text": "steam",
+      "startMs": 23060,
+      "endMs": 23360
+    },
+    {
+      "text": "sputtering,",
+      "startMs": 23360,
+      "endMs": 24000
+    },
+    {
+      "text": "you're",
+      "startMs": 24000,
+      "endMs": 24680
+    },
+    {
+      "text": "blasting",
+      "startMs": 24680,
+      "endMs": 24990
+    },
+    {
+      "text": "spent",
+      "startMs": 24990,
+      "endMs": 25400
+    },
+    {
+      "text": "grounds",
+      "startMs": 25400,
+      "endMs": 26000
+    },
+    {
+      "text": "over",
+      "startMs": 26000,
+      "endMs": 26200
+    },
+    {
+      "text": "100",
+      "startMs": 26200,
+      "endMs": 26630
+    },
+    {
+      "text": "degrees,",
+      "startMs": 26630,
+      "endMs": 27000
+    },
+    {
+      "text": "which",
+      "startMs": 27000,
+      "endMs": 27320
+    },
+    {
+      "text": "floods",
+      "startMs": 27320,
+      "endMs": 27620
+    },
+    {
+      "text": "your",
+      "startMs": 27620,
+      "endMs": 27840
+    },
+    {
+      "text": "cup",
+      "startMs": 27840,
+      "endMs": 28010
+    },
+    {
+      "text": "with",
+      "startMs": 28010,
+      "endMs": 28230
+    },
+    {
+      "text": "bitterness.",
+      "startMs": 28230,
+      "endMs": 29000
+    },
+    {
+      "text": "For",
+      "startMs": 29000,
+      "endMs": 29240
+    },
+    {
+      "text": "sweeter",
+      "startMs": 29240,
+      "endMs": 29930
+    },
+    {
+      "text": "coffee,",
+      "startMs": 29930,
+      "endMs": 30440
+    },
+    {
+      "text": "start",
+      "startMs": 30440,
+      "endMs": 31060
+    },
+    {
+      "text": "with",
+      "startMs": 31060,
+      "endMs": 31160
+    },
+    {
+      "text": "preheated",
+      "startMs": 31160,
+      "endMs": 31880
+    },
+    {
+      "text": "70",
+      "startMs": 31880,
+      "endMs": 32360
+    },
+    {
+      "text": "degree",
+      "startMs": 32360,
+      "endMs": 32840
+    },
+    {
+      "text": "water",
+      "startMs": 32840,
+      "endMs": 33240
+    },
+    {
+      "text": "on",
+      "startMs": 33240,
+      "endMs": 33400
+    },
+    {
+      "text": "low",
+      "startMs": 33400,
+      "endMs": 33630
+    },
+    {
+      "text": "heat,",
+      "startMs": 33630,
+      "endMs": 34000
+    },
+    {
+      "text": "and",
+      "startMs": 34000,
+      "endMs": 34230
+    },
+    {
+      "text": "pull",
+      "startMs": 34230,
+      "endMs": 34530
+    },
+    {
+      "text": "it",
+      "startMs": 34530,
+      "endMs": 34770
+    },
+    {
+      "text": "off",
+      "startMs": 34770,
+      "endMs": 34910
+    },
+    {
+      "text": "the",
+      "startMs": 34910,
+      "endMs": 35140
+    },
+    {
+      "text": "burner",
+      "startMs": 35140,
+      "endMs": 35600
+    },
+    {
+      "text": "the",
+      "startMs": 35600,
+      "endMs": 35890
+    },
+    {
+      "text": "instant",
+      "startMs": 35890,
+      "endMs": 36360
+    },
+    {
+      "text": "the",
+      "startMs": 36360,
+      "endMs": 36590
+    },
+    {
+      "text": "stream",
+      "startMs": 36590,
+      "endMs": 37020
+    },
+    {
+      "text": "turns",
+      "startMs": 37020,
+      "endMs": 37060
+    },
+    {
+      "text": "pale.",
+      "startMs": 37060,
+      "endMs": 38000
+    },
+    {
+      "text": "Pause",
+      "startMs": 38000,
+      "endMs": 38280
+    },
+    {
+      "text": "to",
+      "startMs": 38280,
+      "endMs": 38390
+    },
+    {
+      "text": "screenshot",
+      "startMs": 38390,
+      "endMs": 38970
+    },
+    {
+      "text": "these",
+      "startMs": 38970,
+      "endMs": 39260
+    },
+    {
+      "text": "three",
+      "startMs": 39260,
+      "endMs": 39550
+    },
+    {
+      "text": "rules,",
+      "startMs": 39550,
+      "endMs": 40260
+    },
+    {
+      "text": "and",
+      "startMs": 40260,
+      "endMs": 40270
+    },
+    {
+      "text": "follow",
+      "startMs": 40270,
+      "endMs": 40850
+    },
+    {
+      "text": "for",
+      "startMs": 40850,
+      "endMs": 41080
+    },
+    {
+      "text": "daily",
+      "startMs": 41080,
+      "endMs": 41530
+    },
+    {
+      "text": "coffee",
+      "startMs": 41530,
+      "endMs": 42060
+    },
+    {
+      "text": "science.",
+      "startMs": 42060,
+      "endMs": 43000
+    }
+  ],
+  "bgmFile": "moka-pot-not-steam-physics-bgm.wav"
+}
