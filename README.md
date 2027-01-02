@@ -10,14 +10,14 @@
 
 | Stage | Script / Command | Engine | Output |
 | --- | --- | --- | --- |
-| **0 · Demand, Outliers & Research** | [`pipeline/0_research.mjs`](pipeline/0_research.mjs) · `npm run niche` · `npm run outliers` | Live **YouTube Outliers (`views ÷ subs`)** + **Autocomplete/RPM scoring** + Gemini Search → Serper → GitHub/HN/Wikipedia | Verified facts + proven viral angles & keywords |
+| **0 · Demand, Outliers & Research** | [`pipeline/0_research.mjs`](pipeline/0_research.mjs) · `npm run niche` · `npm run outliers` · `npm run study` | Live **YouTube Outliers (`views ÷ subs`)** + **`yt-dlp` hook/transcript study** + **Autocomplete/RPM scoring** + Gemini Search → Serper → GitHub/HN/Wikipedia | Verified facts + proven viral angles & hook pacing |
 | **1 · Plan JSON** | [`pipeline/1_plan.mjs`](pipeline/1_plan.mjs) · `npm run plan` | LM Studio (Gemma 4 / Ollama) or Gemini + `channel.config.json` voice style guide & CTA links | `data/<slug>.json` (script, scenes, description, tags, pinned comment) |
 | **2 · Voiceover** | [`pipeline/2_voice.mjs`](pipeline/2_voice.mjs) · `npm run voice` | **Kokoro-82M** (`kokoro-js`, local CPU, `≤22`-word chunks + `160ms` pauses) · Edge/Gemini TTS for Arabic | `public/<slug>.wav` |
 | **3 · Captions + SRT** | [`pipeline/3_captions.mjs`](pipeline/3_captions.mjs) · `npm run captions` | **Whisper.cpp** (`ggml-base.en.bin` / `ggml-small.bin` AR) + BPE merging + SubRip exporter | Exact word JSON + `output/<slug>.srt` |
 | **+ Audio Bed** | [`pipeline/make_audio_bed.py`](pipeline/make_audio_bed.py) · `npm run bgm` | Pure Python stdlib synth (ambient pad + soft pulse + chapter chimes/whooshes) | `public/<slug>-bgm.wav` |
-| **4 · Render HD** | [`pipeline/4_render.mjs`](pipeline/4_render.mjs) · `npm run render:short` | **Remotion** (`React` + `TypeScript` → H.264 / AAC MP4 @ 30fps; CRF 18 for 1080p) | `output/<slug>.mp4` |
+| **4 · Render & Master HD** | [`pipeline/4_render.mjs`](pipeline/4_render.mjs) · `npm run master` | **Remotion** (H.264 CRF 18) + **FFmpeg `sidechaincompress` auto-ducking & 2-pass `-14 LUFS` `loudnorm`** (`+faststart`) | `output/<slug>.mp4` |
 | **5 · Thumbnail** | [`pipeline/6_thumbnail.mjs`](pipeline/6_thumbnail.mjs) · `npm run thumbnail` | Remotion `<Still id="YouTubeThumbnail" />` (`1280×720` JPEG `< 2 MB`) | `output/<slug>-thumb.jpg` |
-| **6 · Pre-Publish QA** | [`pipeline/7_validate.mjs`](pipeline/7_validate.mjs) · `npm run validate` | Checks title/tag limits, format hygiene, links, `.srt`, thumbnail size, `ffprobe` streams, A/V sync, audio peak/RMS/clipping | Pass/Warn/Fail QA scorecard |
+| **6 · Pre-Publish QA** | [`pipeline/7_validate.mjs`](pipeline/7_validate.mjs) · `npm run validate` | Checks title/tag limits, format hygiene, links, `.srt`, thumbnail size, `ffprobe` streams, **`ebur128` LUFS, `blackdetect`, `freezedetect`, `--sheet` contact sheet** | Pass/Warn/Fail QA scorecard |
 | **7 · Safe Upload** | [`pipeline/5_upload.mjs`](pipeline/5_upload.mjs) · `npm run upload` | **YouTube Data API v3** (`private` default) + auto thumbnail, `.srt` track, playlist assignment & `--update <videoId>` | Private YouTube draft + ready-to-pin comment |
 
 ---

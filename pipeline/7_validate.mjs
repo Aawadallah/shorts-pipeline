@@ -1,4 +1,4 @@
-import { execFileSync } from 'node:child_process';
+import { execFileSync, spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -6,14 +6,28 @@ import { fileURLToPath } from 'node:url';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 
-function findRemotionCompositorDir() {
+function resolveMediaTools() {
+  for (const dir of ['/opt/homebrew/bin', '/usr/local/bin']) {
+    const ff = path.join(dir, 'ffmpeg');
+    const fp = path.join(dir, 'ffprobe');
+    if (fs.existsSync(ff) && fs.existsSync(fp)) {
+      return { ffmpeg: ff, ffprobe: fp, env: process.env, isSystem: true };
+    }
+  }
   const candidates = [
     path.join(ROOT, 'node_modules', '@remotion', 'compositor-darwin-arm64'),
     path.join(ROOT, 'node_modules', '@remotion', 'compositor-darwin-x64'),
     path.join(ROOT, 'node_modules', '@remotion', 'compositor-linux-x64-gnu'),
     path.join(ROOT, 'node_modules', '@remotion', 'compositor-linux-arm64-gnu'),
   ];
-  return candidates.find((d) => fs.existsSync(path.join(d, 'ffprobe'))) || null;
+  const compDir = candidates.find((d) => fs.existsSync(path.join(d, 'ffprobe')));
+  if (!compDir) return null;
+  return {
+    ffmpeg: path.join(compDir, 'ffmpeg'),
+    ffprobe: path.join(compDir, 'ffprobe'),
+    env: { ...process.env, DYLD_LIBRARY_PATH: compDir, LD_LIBRARY_PATH: compDir },
+    isSystem: false,
+  };
 }
 
 function resolveVideoPath(data) {
@@ -47,12 +61,69 @@ function analyzeAudioWav(wavPath) {
     sumSq += s * s;
   }
   const rms = Math.sqrt(sumSq / Math.max(1, sampleCount));
-  const peakDb = 20 * Math.log10(Math.max(1e-9, peak / 32768));
-  const rmsDb = 20 * Math.log10(Math.max(1e-9, rms / 32768));
-  return { peakDb, rmsDb, clipped, sampleCount };
+  return {
+    peakDb: 20 * Math.log10(Math.max(1e-9, peak / 32768)),
+    rmsDb: 20 * Math.log10(Math.max(1e-9, rms / 32768)),
+    clipped,
+  };
 }
 
-export function validateVideo(inputJsonPath) {
+function runEbur128(tools, mp4Path) {
+  const res = spawnSync(
+    tools.ffmpeg,
+    ['-hide_banner', '-nostats', '-i', mp4Path, '-af', 'ebur128=peak=true', '-f', 'null', '-'],
+    { env: tools.env, encoding: 'utf8', maxBuffer: 10 * 1024 * 1024 }
+  );
+  const err = res.stderr || '';
+  const iMatch = err.match(/Integrated loudness:\s*\n\s*I:\s*([-\d.]+)\s*LUFS/);
+  const tpMatch = err.match(/True peak:\s*\n\s*Peak:\s*([-\d.]+)\s*dBFS/);
+  if (!iMatch) return null;
+  return {
+    lufs: Number(iMatch[1]),
+    truePeak: tpMatch ? Number(tpMatch[1]) : null,
+  };
+}
+
+function runBlackDetect(tools, mp4Path) {
+  const res = spawnSync(
+    tools.ffmpeg,
+    ['-hide_banner', '-nostats', '-i', mp4Path, '-vf', 'blackdetect=d=0.4:pix_th=0.05', '-an', '-f', 'null', '-'],
+    { env: tools.env, encoding: 'utf8', maxBuffer: 10 * 1024 * 1024 }
+  );
+  return (res.stderr || '').match(/black_start:[\d.]+\s+black_end:[\d.]+\s+black_duration:[\d.]+/g) || [];
+}
+
+function runFreezeDetect(tools, mp4Path) {
+  const res = spawnSync(
+    tools.ffmpeg,
+    ['-hide_banner', '-nostats', '-i', mp4Path, '-vf', 'freezedetect=n=0.003:d=8', '-an', '-f', 'null', '-'],
+    { env: tools.env, encoding: 'utf8', maxBuffer: 10 * 1024 * 1024 }
+  );
+  return (res.stderr || '').match(/freeze_duration:\s*[\d.]+/g) || [];
+}
+
+function generateContactSheet(tools, mp4Path, durationSec, isLongform, outPath) {
+  const cols = 3;
+  const rows = 2;
+  const total = cols * rows;
+  const fpsVal = (total / Math.max(1, durationSec - 0.5)).toFixed(4);
+  const tileW = isLongform ? 640 : 360;
+  spawnSync(
+    tools.ffmpeg,
+    [
+      '-y', '-hide_banner', '-loglevel', 'error',
+      '-i', mp4Path,
+      '-vf', `fps=${fpsVal},scale=${tileW}:-1,tile=${cols}x${rows}`,
+      '-frames:v', '1',
+      '-q:v', '3',
+      outPath,
+    ],
+    { env: tools.env }
+  );
+  return fs.existsSync(outPath) ? outPath : null;
+}
+
+export function validateVideo(inputJsonPath, { makeSheet = false } = {}) {
   const data = JSON.parse(fs.readFileSync(inputJsonPath, 'utf8'));
   const slug = data.slug || 'video';
   const isLongform = data.composition === 'AiMoneyPipelineVideo' || data.format === 'longform';
@@ -110,25 +181,27 @@ export function validateVideo(inputJsonPath) {
     add('WARN', 'Custom Thumbnail', `Missing thumbnail (run: npm run thumbnail -- ${path.relative(ROOT, inputJsonPath)})`);
   }
 
-  // 3. Video + Audio stream verification via ffprobe / ffmpeg
+  // 3. Video + Audio stream & deep FFmpeg checks
   const mp4Path = resolveVideoPath(data);
+  let sheetPath = null;
+
   if (!fs.existsSync(mp4Path)) {
     add('FAIL', 'Rendered MP4', `Not found at ${mp4Path}`);
   } else {
     const sizeMb = (fs.statSync(mp4Path).size / (1024 * 1024)).toFixed(1);
-    const compDir = findRemotionCompositorDir();
-    if (!compDir) {
-      add('WARN', 'Stream Probe', `MP4 exists (${sizeMb} MB), but Remotion ffprobe binary not found`);
+    const tools = resolveMediaTools();
+    if (!tools) {
+      add('WARN', 'Stream Probe', `MP4 exists (${sizeMb} MB), but ffprobe binary not found`);
     } else {
-      const env = { ...process.env, DYLD_LIBRARY_PATH: compDir, LD_LIBRARY_PATH: compDir };
       const probeJson = execFileSync(
-        path.join(compDir, 'ffprobe'),
+        tools.ffprobe,
         ['-v', 'error', '-print_format', 'json', '-show_format', '-show_streams', mp4Path],
-        { env, encoding: 'utf8' }
+        { env: tools.env, encoding: 'utf8' }
       );
       const probe = JSON.parse(probeJson);
       const v = probe.streams.find((s) => s.codec_type === 'video');
       const a = probe.streams.find((s) => s.codec_type === 'audio');
+      const durSec = Number(v?.duration || probe.format?.duration || 0);
 
       if (!v) {
         add('FAIL', 'Video Stream', 'No video stream found');
@@ -138,7 +211,7 @@ export function validateVideo(inputJsonPath) {
         add(
           actualRes === expectedRes ? 'PASS' : 'WARN',
           'Video Stream',
-          `${v.codec_name} ${actualRes} @ ${v.r_frame_rate} fps · ${Number(v.duration).toFixed(2)}s · ${sizeMb} MB`
+          `${v.codec_name} ${actualRes} @ ${v.r_frame_rate} fps · ${durSec.toFixed(2)}s · ${sizeMb} MB`
         );
       }
 
@@ -155,9 +228,9 @@ export function validateVideo(inputJsonPath) {
         const tmpWav = path.join(ROOT, 'output', `.${slug}-qa-audio.wav`);
         try {
           execFileSync(
-            path.join(compDir, 'ffmpeg'),
+            tools.ffmpeg,
             ['-y', '-v', 'error', '-i', mp4Path, '-vn', '-ac', '2', '-ar', '48000', '-f', 'wav', tmpWav],
-            { env }
+            { env: tools.env }
           );
           const stats = analyzeAudioWav(tmpWav);
           if (stats) {
@@ -169,12 +242,53 @@ export function validateVideo(inputJsonPath) {
                   : 'PASS';
             add(
               status,
-              'Audio Loudness',
-              `Peak ${stats.peakDb.toFixed(2)} dBFS · RMS ${stats.rmsDb.toFixed(2)} dBFS · ${stats.clipped} clipped samples`
+              'Audio Peaks',
+              `Peak ${stats.peakDb.toFixed(2)} dBFS · RMS ${stats.rmsDb.toFixed(2)} dBFS · ${stats.clipped} clipped`
             );
           }
         } finally {
           fs.rmSync(tmpWav, { force: true });
+        }
+
+        if (tools.isSystem) {
+          const ebu = runEbur128(tools, mp4Path);
+          if (ebu) {
+            const status =
+              ebu.truePeak !== null && ebu.truePeak > -0.1
+                ? 'FAIL'
+                : ebu.lufs < -17.5 || ebu.lufs > -10.0
+                  ? 'WARN'
+                  : 'PASS';
+            add(
+              status,
+              'Broadcast LUFS',
+              `${ebu.lufs.toFixed(1)} LUFS · TP ${ebu.truePeak !== null ? ebu.truePeak.toFixed(1) : '?'} dBTP (target -14 LUFS)`
+            );
+          }
+        }
+      }
+
+      if (tools.isSystem && v) {
+        const blacks = runBlackDetect(tools, mp4Path);
+        add(
+          blacks.length > 0 ? 'WARN' : 'PASS',
+          'Black Frames',
+          blacks.length > 0 ? `${blacks.length} black segment(s): ${blacks[0]}` : 'None detected'
+        );
+
+        const freezes = runFreezeDetect(tools, mp4Path);
+        add(
+          freezes.length > 0 ? 'WARN' : 'PASS',
+          'Freeze Frames',
+          freezes.length > 0 ? `${freezes.length} long static hold(s) (>8s)` : 'Dynamic throughout'
+        );
+
+        if (makeSheet && durSec > 1) {
+          const outSheet = path.join(ROOT, 'output', `${slug}-sheet.jpg`);
+          sheetPath = generateContactSheet(tools, mp4Path, durSec, isLongform, outSheet);
+          if (sheetPath) {
+            add('PASS', 'Contact Sheet', path.relative(ROOT, sheetPath));
+          }
         }
       }
     }
@@ -188,15 +302,17 @@ export function validateVideo(inputJsonPath) {
   const fails = checks.filter((c) => c.status === 'FAIL').length;
   const warns = checks.filter((c) => c.status === 'WARN').length;
   console.log(`\nSummary: ${checks.length - fails - warns} passed, ${warns} warnings, ${fails} failed.\n`);
-  return { checks, fails, warns, ok: fails === 0 };
+  return { checks, fails, warns, ok: fails === 0, sheetPath };
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const inputPath = process.argv[2];
+  const args = process.argv.slice(2);
+  const inputPath = args.find((a) => !a.startsWith('--'));
+  const makeSheet = args.includes('--sheet');
   if (!inputPath) {
-    console.error('Usage: npm run validate -- data/ai-money-pipeline-guide.json');
+    console.error('Usage: npm run validate -- data/<slug>.json [--sheet]');
     process.exit(1);
   }
-  const res = validateVideo(path.resolve(inputPath));
+  const res = validateVideo(path.resolve(inputPath), { makeSheet });
   if (!res.ok) process.exit(1);
 }

@@ -2,6 +2,7 @@ import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { masterVideo } from './lib/audio_master.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -62,6 +63,13 @@ export function renderShort(inputJsonPath, { style, showCaptions } = {}) {
 
   if (result.status !== 0) {
     throw new Error(`Remotion render failed with exit code ${result.status}`);
+  }
+
+  // Automatically studio-master audio (sidechain ducking + -14 LUFS + faststart)
+  try {
+    masterVideo(inputJsonPath, { videoPathOverride: outMp4 });
+  } catch (err) {
+    console.warn(`[4/5 Render] Mastering skipped: ${err.message}`);
   }
 
   console.log(`[4/5 Render] Done! Video saved to ${outMp4}`);
